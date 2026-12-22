@@ -8,6 +8,10 @@
 - 📱 تنزيل Android (APK): https://github.com/mohammadlap/LAQI/releases/download/v1.0.0/LAQI.apk
 - 💻 المستودع: https://github.com/mohammadlap/LAQI
 
+<p align="center">
+  <img src="docs/laqi-share-card.png" alt="بطاقة مشاركة لاقِي — رمز QR لتنزيل التطبيق ورمز لتجربته من المتصفح" width="420">
+</p>
+
 ## الميزات
 
 - بلاغات **مفقود / موجود** بصور متعددة وتصنيفات ولون وعلامة تجارية وتاريخ ومحافظة ومنطقة وموقع تقريبي على الخريطة.
