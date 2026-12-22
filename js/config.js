@@ -24,5 +24,15 @@ window.LAQI_CONFIG = {
   DEFAULT_LANG: 'ar',
   // مركز الخريطة الافتراضي: إدلب [خط العرض، خط الطول]
   DEFAULT_CENTER: [35.93, 36.63],
-  DEFAULT_ZOOM: 11
+  DEFAULT_ZOOM: 11,
+  // يُفعَّل بعد إعداد Google OAuth في Supabase
+  GOOGLE_AUTH_ENABLED: false,
+  // بيانات التواصل مع المطوّر (تظهر في تذييل الموقع والتطبيق)
+  DEVELOPER: {
+    name: 'محمد الشيخ',
+    whatsapp: '',
+    telegram: '',
+    facebook: '',
+    email: ''
+  }
 };

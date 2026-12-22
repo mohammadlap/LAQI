@@ -767,3 +767,13 @@ html[data-theme="dark"] .stat-card strong{color:var(--teal-300)}
   *,*::before,*::after{animation-duration:.01ms!important; animation-iteration-count:1!important;
     transition-duration:.01ms!important; scroll-behavior:auto!important}
 }
+
+.footer-contact{display:flex; flex-direction:column; gap:8px}
+.footer-contact>strong{font-weight:1000; color:var(--ink)}
+.footer-contact-links{display:flex; flex-wrap:wrap; gap:8px}
+.footer-contact-links a{padding:8px 16px; border-radius:99px; font-weight:900; color:var(--ink-2);
+  border:1px solid var(--line); background:var(--glass); transition:.25s}
+.footer-contact-links a:hover{transform:translateY(-2px); color:var(--teal-700); border-color:rgba(20,184,166,.5)}
+.footer-credit{margin-top:22px; padding-top:18px; border-top:1px solid var(--line);
+  text-align:center; font-weight:800; color:var(--ink-2)}
+.footer-credit strong{color:var(--teal-700); font-weight:1000}
