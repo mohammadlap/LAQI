@@ -5,8 +5,8 @@
 
 /* ================= i18n ================= */
 const I18N = {
-ar:{dir:'rtl',brand:'لاقِي',slogan:'لاقِي... لأن لكل مفقود صاحبًا يبحث عنه',home:'الرئيسية',reports:'البلاغات',map:'الخريطة',stories:'قصص النجاح',chats:'المحادثات',notifications:'الإشعارات',favorites:'المفضلة',profile:'حسابي',admin:'الإدارة',newReport:'بلاغ جديد',login:'تسجيل الدخول',register:'إنشاء حساب',logout:'تسجيل الخروج',logoutAll:'الخروج من كل الأجهزة',search:'ابحث عن غرض مفقود أو موجود…',searchBtn:'بحث',lost:'مفقود',found:'موجود',all:'الكل',nearMe:'القريبة مني',latest:'أحدث البلاغات',viewAll:'عرض الكل',howTitle:'كيف يعمل لاقِي؟',how1:'أنشئ بلاغًا',how1d:'صِف الغرض المفقود أو الموجود مع صورة وموقع تقريبي.',how2:'طابِق وتواصل',how2d:'نقترح البلاغات المتشابهة وتتواصل داخليًا دون كشف بياناتك.',how3:'استعِد بأمان',how3d:'تحقق من الملكية بأسئلة خاصة ثم أكّد الاستعادة من الطرفين.',statsReports:'بلاغ',statsRecovered:'غرض مستعاد',statsUsers:'مستخدم',title:'العنوان',description:'الوصف التفصيلي',category:'التصنيف',color:'اللون',brandName:'العلامة التجارية',eventDate:'تاريخ الفقد / العثور',governorate:'المحافظة',area:'المنطقة',photos:'الصور (حتى 5، كل صورة ≤ 5MB)',extra:'بيانات إضافية (اختياري)',verifyQ:'أسئلة التحقق من الملكية (اختياري — لا تُعرض للعامة في التفاصيل؟ تُعرض للطالب ليجيب عنها)',pickLocation:'حدّد الموقع التقريبي على الخريطة',approxNote:'نقرّب الإحداثيات قبل الحفظ فلا يُحفظ موقعك الدقيق أبدًا.',submit:'نشر البلاغ',save:'حفظ',cancel:'إلغاء',edit:'تعديل',del:'حذف',close:'إغلاق البلاغ',reopen:'إعادة فتح',markRecovered:'تعليم كمستعاد',active:'نشط',closed:'مغلق',recovered:'مستعاد',share:'مشاركة',fav:'حفظ في المفضلة',unfav:'إزالة من المفضلة',flag:'إبلاغ عن محتوى',startChat:'مراسلة صاحب البلاغ',requestRecovery:'طلب استعادة',matches:'بلاغات محتملة المطابقة',matchNote:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية.',similarity:'التشابه',email:'البريد الإلكتروني',password:'كلمة المرور',newPassword:'كلمة المرور الجديدة',name:'الاسم',bio:'نبذة',avatar:'الصورة الشخصية',google:'المتابعة عبر Google',googleSoon:'تسجيل الدخول عبر Google قيد التفعيل قريبًا — استخدم البريد الإلكتروني حاليًا.',forgot:'نسيت كلمة المرور؟',sendReset:'إرسال رابط الاستعادة',noAccount:'ليس لديك حساب؟',haveAccount:'لديك حساب؟',checkEmail:'تحقق من بريدك لتفعيل الحساب ثم سجّل الدخول.',resetSent:'أُرسل رابط استعادة كلمة المرور إلى بريدك.',welcome:'مرحبًا بعودتك',myReports:'بلاغاتي',filters:'تصفية',from:'من تاريخ',to:'إلى تاريخ',type:'النوع',apply:'تطبيق',reset:'تصفير',noResults:'لا نتائج مطابقة.',empty:'لا شيء هنا بعد.',loading:'جارٍ التحميل…',error:'حدث خطأ',loginRequired:'سجّل الدخول للمتابعة.',offline:'أنت غير متصل بالإنترنت — ستعمل بعض الميزات عند عودة الاتصال.',setupTitle:'إعداد Supabase مطلوب',setupBody:'لم يُربط المشروع بعد بقاعدة بيانات. أنشئ مشروع Supabase، شغّل supabase/schema.sql في SQL Editor، ثم املأ SUPABASE_URL و SUPABASE_ANON_KEY في js/config.js. التفاصيل في docs/EXTERNAL-SETUP.md. لا نعرض بيانات وهمية.',send:'إرسال',typeMessage:'اكتب رسالة…',attachImage:'إرفاق صورة',noChats:'لا محادثات بعد. ابدأ من صفحة بلاغ.',unread:'غير مقروء',markAllRead:'تعليم الكل كمقروء',recoveryTitle:'طلب استعادة',answers:'إجابات أسئلة التحقق',message:'رسالة لصاحب البلاغ',sendRequest:'إرسال الطلب',accept:'قبول',reject:'رفض',confirmReceived:'أؤكد الاستعادة',pending:'قيد الانتظار',accepted:'مقبول',rejected:'مرفوض',completed:'مكتمل',cancelled:'ملغي',incomingRequests:'طلبات استعادة واردة',myRequests:'طلباتي',storyTitle:'شارك قصة نجاح',consent:'أوافق صراحة على نشر قصتي بعد مراجعة الإدارة.',submitStory:'إرسال القصة',storyPending:'أُرسلت قصتك وستُنشر بعد موافقة الإدارة.',users:'المستخدمون',suspend:'إيقاف',activate:'تفعيل',suspended:'موقوف',flags:'بلاغات المحتوى',resolve:'حلّ',dismiss:'تجاهل',admins:'المشرفون',audit:'سجل العمليات',addCategory:'إضافة تصنيف',addArea:'إضافة منطقة',slug:'المعرّف (slug)',nameAr:'الاسم بالعربية',nameEn:'الاسم بالإنجليزية',icon:'أيقونة (رمز)',role:'الدور',userId:'معرّف المستخدم (UUID)',add:'إضافة',remove:'إزالة',distance:'يبعد',km:'كم',details:'التفاصيل',reportedOn:'نُشر',confirmDelete:'حذف نهائي؟ لا يمكن التراجع.',savedOk:'تم الحفظ بنجاح.',deletedOk:'تم الحذف.',imageTooBig:'صورة أكبر من 5MB أو نوع غير مدعوم.',maxPhotos:'الحد الأقصى 5 صور.',fillRequired:'املأ الحقول المطلوبة.',privacyNote:'لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',session:'الجلسة',published:'منشورة',approve:'اعتماد',rejectStory:'رفض',open:'مفتوح',resolved:'محلول',dismissed:'متجاهل',conversations:'المحادثات',requests:'طلبات الاستعادة',lostCount:'مفقودة',foundCount:'موجودة',recoveredCount:'مستعادة',flagReason:'سبب الإبلاغ',flagSent:'شكرًا، سيُراجع البلاغ.',ownReport:'هذا بلاغك',chatAbout:'محادثة حول',you:'أنت',setNewPassword:'تعيين كلمة مرور جديدة',updatePassword:'تحديث كلمة المرور',passwordUpdated:'حُدّثت كلمة المرور.',heroSub:'منصة خدمية للمفقودات والموجودات — تبدأ في إدلب، سوريا، وقابلة للتوسع لكل المناطق والدول.',ctaLost:'فقدت شيئًا',ctaFound:'وجدت شيئًا',or:'أو',ctaLostDesc:'انشر بلاغًا وسنطابقه مع الموجودات',ctaFoundDesc:'ساعد صاحبها بالعثور عليها',matchBreakdown:'تفصيل التشابه',catScore:'التصنيف',descScore:'الوصف',locScore:'الموقع',colorScore:'اللون',dateScore:'التاريخ',brandScore:'العلامة',editProfile:'تعديل البيانات',appearance:'المظهر',language:'اللغة',lightMode:'فاتح',darkMode:'داكن',activity:'نشاطي',accountSettings:'إعدادات الحساب',support:'الدعم والتواصل',contactDeveloper:'التواصل مع المطوّر',contactDeveloperSub:'واتساب · فيسبوك · إنستغرام',developerCredit:'برمجة وتطوير',whatsapp:'واتساب',facebook:'فيسبوك',instagram:'إنستغرام',telegram:'تيليغرام',privacyPolicy:'سياسة الخصوصية',verifiedEmail:'بريد مفعّل',memberSince:'عضو منذ',chooseContact:'اختر وسيلة التواصل المناسبة',developerRole:'مطوّر منصة لاقِي',recoveredMine:'استُعيدت',backToProfile:'عودة إلى حسابي'},
-en:{dir:'ltr',brand:'LAQI',slogan:'LAQI… because every lost item has an owner searching for it',home:'Home',reports:'Reports',map:'Map',stories:'Success stories',chats:'Chats',notifications:'Notifications',favorites:'Favorites',profile:'My account',admin:'Admin',newReport:'New report',login:'Sign in',register:'Create account',logout:'Sign out',logoutAll:'Sign out everywhere',search:'Search for a lost or found item…',searchBtn:'Search',lost:'Lost',found:'Found',all:'All',nearMe:'Near me',latest:'Latest reports',viewAll:'View all',howTitle:'How LAQI works',how1:'Post a report',how1d:'Describe the lost or found item with a photo and approximate location.',how2:'Match & chat',how2d:'We suggest similar reports; chat internally without exposing your details.',how3:'Recover safely',how3d:'Verify ownership with private questions, then both sides confirm.',statsReports:'Reports',statsRecovered:'Recovered items',statsUsers:'Users',title:'Title',description:'Detailed description',category:'Category',color:'Color',brandName:'Brand',eventDate:'Date lost / found',governorate:'Governorate',area:'Area',photos:'Photos (up to 5, each ≤ 5MB)',extra:'Extra details (optional)',verifyQ:'Ownership verification questions (optional — shown to the claimant to answer)',pickLocation:'Pick the approximate location on the map',approxNote:'Coordinates are rounded before saving; your exact location is never stored.',submit:'Publish report',save:'Save',cancel:'Cancel',edit:'Edit',del:'Delete',close:'Close report',reopen:'Reopen',markRecovered:'Mark recovered',active:'Active',closed:'Closed',recovered:'Recovered',share:'Share',fav:'Save to favorites',unfav:'Remove from favorites',flag:'Report content',startChat:'Message the reporter',requestRecovery:'Request recovery',matches:'Possible matches',matchNote:'Similarity is a helpful suggestion only, not proof of ownership.',similarity:'Similarity',email:'Email',password:'Password',newPassword:'New password',name:'Name',bio:'Bio',avatar:'Profile photo',google:'Continue with Google',googleSoon:'Google sign-in is being enabled soon — please use email for now.',forgot:'Forgot password?',sendReset:'Send reset link',noAccount:'No account yet?',haveAccount:'Already have an account?',checkEmail:'Check your email to confirm your account, then sign in.',resetSent:'A password reset link was sent to your email.',welcome:'Welcome back',myReports:'My reports',filters:'Filters',from:'From date',to:'To date',type:'Type',apply:'Apply',reset:'Reset',noResults:'No matching results.',empty:'Nothing here yet.',loading:'Loading…',error:'Something went wrong',loginRequired:'Please sign in to continue.',offline:'You are offline — some features resume when connection returns.',setupTitle:'Supabase setup required',setupBody:'This deployment is not connected to a database yet. Create a Supabase project, run supabase/schema.sql in the SQL Editor, then fill SUPABASE_URL and SUPABASE_ANON_KEY in js/config.js. See docs/EXTERNAL-SETUP.md. We never show fake data.',send:'Send',typeMessage:'Type a message…',attachImage:'Attach image',noChats:'No chats yet. Start from a report page.',unread:'Unread',markAllRead:'Mark all read',recoveryTitle:'Recovery request',answers:'Answers to verification questions',message:'Message to the reporter',sendRequest:'Send request',accept:'Accept',reject:'Reject',confirmReceived:'I confirm recovery',pending:'Pending',accepted:'Accepted',rejected:'Rejected',completed:'Completed',cancelled:'Cancelled',incomingRequests:'Incoming recovery requests',myRequests:'My requests',storyTitle:'Share a success story',consent:'I explicitly consent to publishing my story after admin review.',submitStory:'Submit story',storyPending:'Your story was sent and will be published after admin approval.',users:'Users',suspend:'Suspend',activate:'Activate',suspended:'Suspended',flags:'Content flags',resolve:'Resolve',dismiss:'Dismiss',admins:'Admins',audit:'Audit log',addCategory:'Add category',addArea:'Add area',slug:'Slug',nameAr:'Arabic name',nameEn:'English name',icon:'Icon (symbol)',role:'Role',userId:'User ID (UUID)',add:'Add',remove:'Remove',distance:'away',km:'km',details:'Details',reportedOn:'Posted',confirmDelete:'Delete permanently? This cannot be undone.',savedOk:'Saved successfully.',deletedOk:'Deleted.',imageTooBig:'Image over 5MB or unsupported type.',maxPhotos:'Maximum 5 photos.',fillRequired:'Please fill required fields.',privacyNote:'We never show your email, phone, or exact location to other users.',session:'Session',published:'Published',approve:'Approve',rejectStory:'Reject',open:'Open',resolved:'Resolved',dismissed:'Dismissed',conversations:'Conversations',requests:'Recovery requests',lostCount:'Lost',foundCount:'Found',recoveredCount:'Recovered',flagReason:'Reason for flagging',flagSent:'Thanks, this will be reviewed.',ownReport:'This is your report',chatAbout:'Chat about',you:'You',setNewPassword:'Set a new password',updatePassword:'Update password',passwordUpdated:'Password updated.',heroSub:'A community service for lost & found — starting in Idlib, Syria, ready to expand everywhere.',ctaLost:'I lost something',ctaFound:'I found something',or:'or',ctaLostDesc:'Post a report and we will match it with found items',ctaFoundDesc:'Help its owner find it',matchBreakdown:'Similarity breakdown',catScore:'Category',descScore:'Description',locScore:'Location',colorScore:'Color',dateScore:'Date',brandScore:'Brand',editProfile:'Edit details',appearance:'Appearance',language:'Language',lightMode:'Light',darkMode:'Dark',activity:'My activity',accountSettings:'Account settings',support:'Support & contact',contactDeveloper:'Contact the developer',contactDeveloperSub:'WhatsApp · Facebook · Instagram',developerCredit:'Designed & developed by',whatsapp:'WhatsApp',facebook:'Facebook',instagram:'Instagram',telegram:'Telegram',privacyPolicy:'Privacy policy',verifiedEmail:'Verified email',memberSince:'Member since',chooseContact:'Choose how to reach us',developerRole:'Developer of the LAQI platform',recoveredMine:'Recovered',backToProfile:'Back to my account'}
+ar:{dir:'rtl',brand:'لاقِي',slogan:'لاقِي... لأن لكل مفقود صاحبًا يبحث عنه',home:'الرئيسية',reports:'البلاغات',map:'الخريطة',stories:'قصص النجاح',chats:'المحادثات',notifications:'الإشعارات',favorites:'المفضلة',profile:'حسابي',admin:'الإدارة',newReport:'بلاغ جديد',login:'تسجيل الدخول',register:'إنشاء حساب',logout:'تسجيل الخروج',logoutAll:'الخروج من كل الأجهزة',search:'ابحث عن غرض مفقود أو موجود…',searchBtn:'بحث',lost:'مفقود',found:'موجود',all:'الكل',nearMe:'القريبة مني',latest:'أحدث البلاغات',viewAll:'عرض الكل',howTitle:'كيف يعمل لاقِي؟',how1:'أنشئ بلاغًا',how1d:'صِف الغرض المفقود أو الموجود مع صورة وموقع تقريبي.',how2:'طابِق وتواصل',how2d:'نقترح البلاغات المتشابهة وتتواصل داخليًا دون كشف بياناتك.',how3:'استعِد بأمان',how3d:'تحقق من الملكية بأسئلة خاصة ثم أكّد الاستعادة من الطرفين.',statsReports:'بلاغ',statsRecovered:'غرض مستعاد',statsUsers:'مستخدم',title:'العنوان',description:'الوصف التفصيلي',category:'التصنيف',color:'اللون',brandName:'العلامة التجارية',eventDate:'تاريخ الفقد / العثور',governorate:'المحافظة',area:'المنطقة',photos:'الصور (حتى 5، كل صورة ≤ 5MB)',extra:'بيانات إضافية (اختياري)',verifyQ:'أسئلة التحقق من الملكية (اختياري — لا تُعرض للعامة في التفاصيل؟ تُعرض للطالب ليجيب عنها)',pickLocation:'حدّد الموقع التقريبي على الخريطة',approxNote:'نقرّب الإحداثيات قبل الحفظ فلا يُحفظ موقعك الدقيق أبدًا.',submit:'نشر البلاغ',save:'حفظ',cancel:'إلغاء',edit:'تعديل',del:'حذف',close:'إغلاق البلاغ',reopen:'إعادة فتح',markRecovered:'تعليم كمستعاد',active:'نشط',closed:'مغلق',recovered:'مستعاد',share:'مشاركة',fav:'حفظ في المفضلة',unfav:'إزالة من المفضلة',flag:'إبلاغ عن محتوى',startChat:'مراسلة صاحب البلاغ',requestRecovery:'طلب استعادة',matches:'بلاغات محتملة المطابقة',matchNote:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية.',similarity:'التشابه',email:'البريد الإلكتروني',password:'كلمة المرور',newPassword:'كلمة المرور الجديدة',name:'الاسم',bio:'نبذة',avatar:'الصورة الشخصية',google:'المتابعة عبر Google',googleSoon:'تسجيل الدخول عبر Google قيد التفعيل قريبًا — استخدم البريد الإلكتروني حاليًا.',forgot:'نسيت كلمة المرور؟',sendReset:'إرسال رابط الاستعادة',noAccount:'ليس لديك حساب؟',haveAccount:'لديك حساب؟',checkEmail:'تحقق من بريدك لتفعيل الحساب ثم سجّل الدخول.',resetSent:'أُرسل رابط استعادة كلمة المرور إلى بريدك.',welcome:'مرحبًا بعودتك',myReports:'بلاغاتي',filters:'تصفية',from:'من تاريخ',to:'إلى تاريخ',type:'النوع',apply:'تطبيق',reset:'تصفير',noResults:'لا نتائج مطابقة.',empty:'لا شيء هنا بعد.',loading:'جارٍ التحميل…',error:'حدث خطأ',loginRequired:'سجّل الدخول للمتابعة.',offline:'أنت غير متصل بالإنترنت — ستعمل بعض الميزات عند عودة الاتصال.',setupTitle:'إعداد Supabase مطلوب',setupBody:'لم يُربط المشروع بعد بقاعدة بيانات. أنشئ مشروع Supabase، شغّل supabase/schema.sql في SQL Editor، ثم املأ SUPABASE_URL و SUPABASE_ANON_KEY في js/config.js. التفاصيل في docs/EXTERNAL-SETUP.md. لا نعرض بيانات وهمية.',send:'إرسال',typeMessage:'اكتب رسالة…',attachImage:'إرفاق صورة',noChats:'لا محادثات بعد. ابدأ من صفحة بلاغ.',unread:'غير مقروء',markAllRead:'تعليم الكل كمقروء',recoveryTitle:'طلب استعادة',answers:'إجابات أسئلة التحقق',message:'رسالة لصاحب البلاغ',sendRequest:'إرسال الطلب',accept:'قبول',reject:'رفض',confirmReceived:'أؤكد الاستعادة',pending:'قيد الانتظار',accepted:'مقبول',rejected:'مرفوض',completed:'مكتمل',cancelled:'ملغي',incomingRequests:'طلبات استعادة واردة',myRequests:'طلباتي',storyTitle:'شارك قصة نجاح',consent:'أوافق صراحة على نشر قصتي بعد مراجعة الإدارة.',submitStory:'إرسال القصة',storyPending:'أُرسلت قصتك وستُنشر بعد موافقة الإدارة.',users:'المستخدمون',suspend:'إيقاف',activate:'تفعيل',suspended:'موقوف',flags:'بلاغات المحتوى',resolve:'حلّ',dismiss:'تجاهل',admins:'المشرفون',audit:'سجل العمليات',addCategory:'إضافة تصنيف',addArea:'إضافة منطقة',slug:'المعرّف (slug)',nameAr:'الاسم بالعربية',nameEn:'الاسم بالإنجليزية',icon:'أيقونة (رمز)',role:'الدور',userId:'معرّف المستخدم (UUID)',add:'إضافة',remove:'إزالة',distance:'يبعد',km:'كم',details:'التفاصيل',reportedOn:'نُشر',confirmDelete:'حذف نهائي؟ لا يمكن التراجع.',savedOk:'تم الحفظ بنجاح.',deletedOk:'تم الحذف.',imageTooBig:'صورة أكبر من 5MB أو نوع غير مدعوم.',maxPhotos:'الحد الأقصى 5 صور.',fillRequired:'املأ الحقول المطلوبة.',privacyNote:'لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',session:'الجلسة',published:'منشورة',approve:'اعتماد',rejectStory:'رفض',open:'مفتوح',resolved:'محلول',dismissed:'متجاهل',conversations:'المحادثات',requests:'طلبات الاستعادة',lostCount:'مفقودة',foundCount:'موجودة',recoveredCount:'مستعادة',flagReason:'سبب الإبلاغ',flagSent:'شكرًا، سيُراجع البلاغ.',ownReport:'هذا بلاغك',chatAbout:'محادثة حول',you:'أنت',setNewPassword:'تعيين كلمة مرور جديدة',updatePassword:'تحديث كلمة المرور',passwordUpdated:'حُدّثت كلمة المرور.',heroSub:'منصة خدمية للمفقودات والموجودات — تبدأ في إدلب، سوريا، وقابلة للتوسع لكل المناطق والدول.',ctaLost:'فقدت شيئًا',ctaFound:'وجدت شيئًا',or:'أو',ctaLostDesc:'انشر بلاغًا وسنطابقه مع الموجودات',ctaFoundDesc:'ساعد صاحبها بالعثور عليها',matchBreakdown:'تفصيل التشابه',catScore:'التصنيف',descScore:'الوصف',locScore:'الموقع',colorScore:'اللون',dateScore:'التاريخ',brandScore:'العلامة',editProfile:'تعديل البيانات',appearance:'المظهر',language:'اللغة',lightMode:'فاتح',darkMode:'داكن',activity:'نشاطي',accountSettings:'إعدادات الحساب',support:'الدعم والتواصل',contactDeveloper:'التواصل مع المطوّر',contactDeveloperSub:'واتساب · فيسبوك · إنستغرام',developerCredit:'برمجة وتطوير',whatsapp:'واتساب',facebook:'فيسبوك',instagram:'إنستغرام',telegram:'تيليغرام',privacyPolicy:'سياسة الخصوصية',verifiedEmail:'بريد مفعّل',memberSince:'عضو منذ',chooseContact:'اختر وسيلة التواصل المناسبة',developerRole:'مطوّر منصة لاقِي',recoveredMine:'استُعيدت',backToProfile:'عودة إلى حسابي',brandLoc:'إدلب، سوريا',homeHeroTitle:'ضاع منك غرض؟ أو لقيت شيئًا؟',homeHeroSub:'ابحث فورًا أو أنشئ بلاغًا مجانيًا في دقيقة',searchPh:'ابحث: هاتف، محفظة، مفاتيح...',ctaLostSub:'أنشئ بلاغ فقد',ctaFoundSub:'ساعد صاحبه',categories:'التصنيفات',showAll:'عرض الكل',showLess:'إظهار أقل',statsCat:'تصنيف',emptyHomeTitle:'لا توجد بلاغات هنا بعد',emptyHomeSub:'كن أول من يضيف بلاغًا مفقودًا أو موجودًا لمساعدة الآخرين.',emptyHomeCta:'أضف أول بلاغ',noMatchTitle:'لا توجد نتائج مطابقة',noMatchSub:'جرّب تغيير التصنيف أو كلمات البحث.',step1Sub:'وصف وصورة وموقع تقريبي',step2Sub:'محادثة آمنة داخل التطبيق',step3Sub:'تحقق من الملكية وأكّد',privacyStrip:'خصوصيتك محمية: لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',justNow:'الآن',minutesAgo:'قبل {n} دقيقة',hoursAgo:'قبل {n} ساعة',daysAgo:'قبل {n} يوم',yesterday:'أمس'},
+en:{dir:'ltr',brand:'LAQI',slogan:'LAQI… because every lost item has an owner searching for it',home:'Home',reports:'Reports',map:'Map',stories:'Success stories',chats:'Chats',notifications:'Notifications',favorites:'Favorites',profile:'My account',admin:'Admin',newReport:'New report',login:'Sign in',register:'Create account',logout:'Sign out',logoutAll:'Sign out everywhere',search:'Search for a lost or found item…',searchBtn:'Search',lost:'Lost',found:'Found',all:'All',nearMe:'Near me',latest:'Latest reports',viewAll:'View all',howTitle:'How LAQI works',how1:'Post a report',how1d:'Describe the lost or found item with a photo and approximate location.',how2:'Match & chat',how2d:'We suggest similar reports; chat internally without exposing your details.',how3:'Recover safely',how3d:'Verify ownership with private questions, then both sides confirm.',statsReports:'Reports',statsRecovered:'Recovered items',statsUsers:'Users',title:'Title',description:'Detailed description',category:'Category',color:'Color',brandName:'Brand',eventDate:'Date lost / found',governorate:'Governorate',area:'Area',photos:'Photos (up to 5, each ≤ 5MB)',extra:'Extra details (optional)',verifyQ:'Ownership verification questions (optional — shown to the claimant to answer)',pickLocation:'Pick the approximate location on the map',approxNote:'Coordinates are rounded before saving; your exact location is never stored.',submit:'Publish report',save:'Save',cancel:'Cancel',edit:'Edit',del:'Delete',close:'Close report',reopen:'Reopen',markRecovered:'Mark recovered',active:'Active',closed:'Closed',recovered:'Recovered',share:'Share',fav:'Save to favorites',unfav:'Remove from favorites',flag:'Report content',startChat:'Message the reporter',requestRecovery:'Request recovery',matches:'Possible matches',matchNote:'Similarity is a helpful suggestion only, not proof of ownership.',similarity:'Similarity',email:'Email',password:'Password',newPassword:'New password',name:'Name',bio:'Bio',avatar:'Profile photo',google:'Continue with Google',googleSoon:'Google sign-in is being enabled soon — please use email for now.',forgot:'Forgot password?',sendReset:'Send reset link',noAccount:'No account yet?',haveAccount:'Already have an account?',checkEmail:'Check your email to confirm your account, then sign in.',resetSent:'A password reset link was sent to your email.',welcome:'Welcome back',myReports:'My reports',filters:'Filters',from:'From date',to:'To date',type:'Type',apply:'Apply',reset:'Reset',noResults:'No matching results.',empty:'Nothing here yet.',loading:'Loading…',error:'Something went wrong',loginRequired:'Please sign in to continue.',offline:'You are offline — some features resume when connection returns.',setupTitle:'Supabase setup required',setupBody:'This deployment is not connected to a database yet. Create a Supabase project, run supabase/schema.sql in the SQL Editor, then fill SUPABASE_URL and SUPABASE_ANON_KEY in js/config.js. See docs/EXTERNAL-SETUP.md. We never show fake data.',send:'Send',typeMessage:'Type a message…',attachImage:'Attach image',noChats:'No chats yet. Start from a report page.',unread:'Unread',markAllRead:'Mark all read',recoveryTitle:'Recovery request',answers:'Answers to verification questions',message:'Message to the reporter',sendRequest:'Send request',accept:'Accept',reject:'Reject',confirmReceived:'I confirm recovery',pending:'Pending',accepted:'Accepted',rejected:'Rejected',completed:'Completed',cancelled:'Cancelled',incomingRequests:'Incoming recovery requests',myRequests:'My requests',storyTitle:'Share a success story',consent:'I explicitly consent to publishing my story after admin review.',submitStory:'Submit story',storyPending:'Your story was sent and will be published after admin approval.',users:'Users',suspend:'Suspend',activate:'Activate',suspended:'Suspended',flags:'Content flags',resolve:'Resolve',dismiss:'Dismiss',admins:'Admins',audit:'Audit log',addCategory:'Add category',addArea:'Add area',slug:'Slug',nameAr:'Arabic name',nameEn:'English name',icon:'Icon (symbol)',role:'Role',userId:'User ID (UUID)',add:'Add',remove:'Remove',distance:'away',km:'km',details:'Details',reportedOn:'Posted',confirmDelete:'Delete permanently? This cannot be undone.',savedOk:'Saved successfully.',deletedOk:'Deleted.',imageTooBig:'Image over 5MB or unsupported type.',maxPhotos:'Maximum 5 photos.',fillRequired:'Please fill required fields.',privacyNote:'We never show your email, phone, or exact location to other users.',session:'Session',published:'Published',approve:'Approve',rejectStory:'Reject',open:'Open',resolved:'Resolved',dismissed:'Dismissed',conversations:'Conversations',requests:'Recovery requests',lostCount:'Lost',foundCount:'Found',recoveredCount:'Recovered',flagReason:'Reason for flagging',flagSent:'Thanks, this will be reviewed.',ownReport:'This is your report',chatAbout:'Chat about',you:'You',setNewPassword:'Set a new password',updatePassword:'Update password',passwordUpdated:'Password updated.',heroSub:'A community service for lost & found — starting in Idlib, Syria, ready to expand everywhere.',ctaLost:'Lost item',ctaFound:'Found item',or:'or',ctaLostDesc:'Post a report and we will match it with found items',ctaFoundDesc:'Help its owner find it',matchBreakdown:'Similarity breakdown',catScore:'Category',descScore:'Description',locScore:'Location',colorScore:'Color',dateScore:'Date',brandScore:'Brand',editProfile:'Edit details',appearance:'Appearance',language:'Language',lightMode:'Light',darkMode:'Dark',activity:'My activity',accountSettings:'Account settings',support:'Support & contact',contactDeveloper:'Contact the developer',contactDeveloperSub:'WhatsApp · Facebook · Instagram',developerCredit:'Designed & developed by',whatsapp:'WhatsApp',facebook:'Facebook',instagram:'Instagram',telegram:'Telegram',privacyPolicy:'Privacy policy',verifiedEmail:'Verified email',memberSince:'Member since',chooseContact:'Choose how to reach us',developerRole:'Developer of the LAQI platform',recoveredMine:'Recovered',backToProfile:'Back to my account',brandLoc:'Idlib, Syria',homeHeroTitle:'Lost something? Or found an item?',homeHeroSub:'Search fast or post a free report in under a minute',searchPh:'Search: phone, wallet, keys...',ctaLostSub:'Report lost',ctaFoundSub:'Help return it',categories:'Categories',showAll:'Show all',showLess:'Show less',statsCat:'categories',emptyHomeTitle:'No reports yet',emptyHomeSub:'Be the first to post a lost or found item to help your community.',emptyHomeCta:'Post first report',noMatchTitle:'No matching reports',noMatchSub:'Try clearing filters or using a different keyword.',step1Sub:'Photo, notes & rough area',step2Sub:'Private in-app messaging',step3Sub:'Verify & confirm handover',privacyStrip:'Your privacy is protected: email, phone, and exact location are never shown.',justNow:'Just now',minutesAgo:'{n}m ago',hoursAgo:'{n}h ago',daysAgo:'{n}d ago',yesterday:'Yesterday'}
 };
 let lang = localStorage.getItem('laqi_lang') || (window.LAQI_CONFIG && window.LAQI_CONFIG.DEFAULT_LANG) || 'ar';
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.ar[k] || k;
@@ -37,9 +37,9 @@ function requireAuth(){ if(!user){ toast(t('loginRequired')); location.hash='#/l
 /* ================= الثيم واللغة والشبكة ================= */
 function applyTheme(){ const th=localStorage.getItem('laqi_theme')|| (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
   document.documentElement.dataset.theme=th;
-  const m=$('meta[name=theme-color]'); if(m) m.content = th==='dark' ? '#071417' : '#07272b'; }
+  const m=$('meta[name=theme-color]'); if(m) m.content = th==='dark' ? '#0A1413' : '#08322D'; }
 function applyLang(){ document.documentElement.lang=lang; document.documentElement.dir=I18N[lang].dir;
-  const map={'app.name':'brand','app.offline':'offline','nav.home':'home','nav.reports':'reports','nav.map':'map','nav.stories':'stories','nav.chats':'chats','nav.account':'profile','nav.newReport':'newReport','nav.notifications':'notifications','nav.search':'searchBtn','nav.language':'profile','nav.theme':'profile','app.slogan':'slogan'};
+  const map={'app.name':'brand','app.offline':'offline','nav.home':'home','nav.reports':'reports','nav.map':'map','nav.stories':'stories','nav.chats':'chats','nav.account':'profile','nav.newReport':'newReport','nav.notifications':'notifications','nav.search':'searchBtn','nav.language':'profile','nav.theme':'profile','app.slogan':'slogan','app.location':'brandLoc'};
   $$('[data-i18n]').forEach(el=>{ el.textContent=t(map[el.dataset.i18n]||el.dataset.i18n); });
   $$('[data-i18n-aria]').forEach(el=>{ el.setAttribute('aria-label',t(map[el.dataset.i18nAria]||el.dataset.i18nAria)); });
   const b=$('#langBtn'); if(b) b.textContent = lang==='ar' ? 'EN' : 'عربي'; }
@@ -86,7 +86,11 @@ const ICON_PATHS={
   whatsapp:'<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 9.5c.5 2.5 3 5 5.5 5.5l1-1.5 2.5 1c-.3 1.5-1.5 2.5-3 2.5C10.5 16.5 7.5 13.5 7 9c0-1.5 1-2.7 2.5-3l1 2.5z"/>',
   facebook:'<path d="M15 4h2.5v3.5H15c-.6 0-1 .4-1 1V11h3.5l-.5 3.5h-3V21h-3.5v-6.5H8V11h2.5V8.5C10.5 6 12.5 4 15 4z"/>',
   instagram:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".7"/>',
-  send:'<path d="m21 3-9.5 9.5M21 3l-6.8 18-2.7-8.5L3 9.8z"/>'
+  send:'<path d="m21 3-9.5 9.5M21 3l-6.8 18-2.7-8.5L3 9.8z"/>',
+  searchX:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="m8.5 8.5 5 5M13.5 8.5l-5 5"/>',
+  pinCheck:'<path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><path d="m9 10 2 2 4-4"/>',
+  inbox:'<path d="M3 13h5l2 3h4l2-3h5"/><path d="M5 5h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>'
 };
 const icon=(name,cls='')=>`<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name]||ICON_PATHS.package}</svg>`;
 const CAT_ICONS={phones:'phone',bags:'wallet',documents:'file',keys:'key',jewelry:'gem',clothes:'shirt',animals:'paw',vehicles:'car',misc:'package'};
@@ -216,54 +220,148 @@ function matchHtml(m){
 }
 
 /* ================= الصفحات: الرئيسية والبحث ================= */
+/* وقت نسبي خفيف لبطاقات الرئيسية */
+function fmtRelative(d){
+  if(!d) return '';
+  const mins=Math.max(0,Math.round((Date.now()-new Date(d))/60000));
+  if(mins<2) return t('justNow');
+  if(mins<60) return t('minutesAgo').replace('{n}',mins);
+  const hrs=Math.round(mins/60);
+  if(hrs<24) return t('hoursAgo').replace('{n}',hrs);
+  const days=Math.round(hrs/24);
+  if(days===1) return t('yesterday');
+  if(days<30) return t('daysAgo').replace('{n}',days);
+  return fmtDate(d);
+}
+/* أسماء تصنيفات قصيرة لشبكة الرئيسية (الاسم الكامل من قاعدة البيانات) */
+const CAT_SHORT={phones:['هواتف','Phones'],bags:['محافظ','Wallets'],documents:['وثائق','Docs'],
+  keys:['مفاتيح','Keys'],jewelry:['مجوهرات','Jewelry'],clothes:['ملابس','Clothes'],
+  animals:['حيوانات','Pets'],vehicles:['مركبات','Vehicles'],misc:['متنوعة','Other']};
+const catShort=c=>{ const s=CAT_SHORT[c.slug]; return s?(lang==='ar'?s[0]:s[1]):(lang==='ar'?c.name_ar:c.name_en); };
+/* صف بلاغ مضغوط للرئيسية على مبدأ المرجع */
+function homeReportRow(r){
+  const place=[r.governorate, r.area_id?areaName(r.area_id):''].filter(Boolean).join(' · ');
+  const thumb=(r.images&&r.images[0])
+    ? `<img class="home-row-thumb" src="${esc(r.images[0])}" alt="" loading="lazy">`
+    : `<span class="home-row-ic ${r.type}">${catIcon(r.category_id)}</span>`;
+  return `<a class="home-row" href="#/report/${r.id}">
+    ${thumb}
+    <span class="home-row-main">
+      <span class="home-row-top">${typeBadge(r)}${statusBadge(r)}<span class="home-row-time">${fmtRelative(r.created_at)}</span></span>
+      <span class="home-row-title">${esc(r.title)}</span>
+      <span class="home-row-place">${icon('pin')}<span>${esc(place||'—')}</span></span>
+    </span>
+    <span class="home-row-chev">${icon('chev')}</span></a>`;
+}
 async function pageHome(){
   loading();
-  const [{data:latest},{count:total},{count:recovered}] = await Promise.all([
-    sb.from('reports').select('*').eq('status','active').order('created_at',{ascending:false}).limit(8),
+  const [{count:total},{count:recovered}] = await Promise.all([
     sb.from('reports').select('*',{count:'exact',head:true}),
     sb.from('reports').select('*',{count:'exact',head:true}).eq('status','recovered')]);
+  const state={type:'all',cat:null,showAllCats:false};
   $('#app').innerHTML=`
-  <section class="container"><div class="hero">
-    <div class="hero-content">
-      <span class="hero-kicker"><img src="assets/icon.svg" alt="" width="22" height="22"> ${t('brand')} · LAQI</span>
-      <h1>${t('slogan')}</h1><p class="hero-sub">${t('heroSub')}</p>
+  <div class="container home-wrap">
+    <section class="hero">
+      <div class="hero-head">
+        <h1>${t('homeHeroTitle')}</h1>
+        <p class="hero-sub">${t('homeHeroSub')}</p>
+      </div>
       <form id="heroSearch" class="hero-search">
-        <span class="search-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
-        <input name="q" type="search" placeholder="${t('search')}" aria-label="${t('searchBtn')}" enterkeyhint="search">
-        <button class="btn amber" type="submit">${t('searchBtn')}</button></form>
+        <span class="search-ic">${icon('search')}</span>
+        <input name="q" type="search" placeholder="${t('searchPh')}" aria-label="${t('searchBtn')}" enterkeyhint="search">
+        <button class="btn amber" type="submit">${t('searchBtn')}</button>
+      </form>
       <div class="cta-duo">
         <a class="cta-card lost-cta" href="#/new?type=lost">
-          <span class="cta-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v3l2 2"/></svg></span>
-          <span class="cta-text"><strong>${t('ctaLost')}</strong><small>${t('ctaLostDesc')}</small></span>
-          <span class="cta-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-7-7 7 7 7"/></svg></span></a>
+          <span class="cta-ic">${icon('searchX')}</span>
+          <span class="cta-text"><strong>${t('ctaLost')}</strong><small>${t('ctaLostSub')}</small></span></a>
         <a class="cta-card found-cta" href="#/new?type=found">
-          <span class="cta-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><path d="m9 10 2 2 4-4"/></svg></span>
-          <span class="cta-text"><strong>${t('ctaFound')}</strong><small>${t('ctaFoundDesc')}</small></span>
-          <span class="cta-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-7-7 7 7 7"/></svg></span></a>
+          <span class="cta-ic">${icon('pinCheck')}</span>
+          <span class="cta-text"><strong>${t('ctaFound')}</strong><small>${t('ctaFoundSub')}</small></span></a>
       </div>
       <div class="stats-row">
         <div class="stat"><strong>${total||0}</strong><span>${t('statsReports')}</span></div>
-        <div class="stat"><strong>${recovered||0}</strong><span>${t('statsRecovered')}</span></div>
-        <div class="stat"><strong>${categories.length}</strong><span>${t('category')}</span></div>
+        <div class="stat"><strong>${recovered||0}</strong><span>${t('recovered')}</span></div>
+        <div class="stat"><strong>${categories.length}</strong><span>${t('statsCat')}</span></div>
       </div>
-    </div></div></section>
-  <section class="container page">
-    <div class="section-head"><h2>${t('category')}</h2></div>
-    <div class="cat-grid">${categories.map(c=>`
-      <a class="cat-tile" href="#/reports?category=${c.id}">
-        <span class="cat-ic">${icon(CAT_ICONS[c.slug]||'package')}</span>
-        <span>${esc(lang==='ar'?c.name_ar:c.name_en)}</span></a>`).join('')}</div>
-    <div class="section-head"><h2>${t('latest')}</h2><a class="view-all" href="#/reports">${t('viewAll')}</a></div>
-    ${(latest&&latest.length)?`<div class="cards-grid">${latest.map(r=>reportCard(r)).join('')}</div>`:emptyState()}
-    <div class="section-head"><h2>${t('howTitle')}</h2></div>
-    <div class="steps-grid">
-      ${[1,2,3].map(i=>`<div class="card step-card"><span class="step-num">${i}</span>
-        <h3>${t('how'+i)}</h3><p class="muted">${t('how'+i+'d')}</p></div>`).join('')}
-    </div>
-    <div class="privacy-banner"><span class="privacy-ic">${icon('lock')}</span><p>${t('privacyNote')}</p></div>
-  </section>`;
+    </section>
+
+    <section class="home-section">
+      <div class="section-head"><h2>${t('categories')}</h2>
+        <button type="button" class="view-all link-btn" id="toggleCatsBtn"></button></div>
+      <div class="cat-grid" id="homeCatGrid"></div>
+    </section>
+
+    <section class="home-section" id="latestSection">
+      <div class="section-head"><h2>${t('latest')}</h2><a class="view-all" href="#/reports">${t('viewAll')}</a></div>
+      <div class="status-pills" role="tablist" aria-label="${t('type')}">
+        <button type="button" class="status-pill active" data-type="all">${t('all')}</button>
+        <button type="button" class="status-pill" data-type="lost">${t('lost')}</button>
+        <button type="button" class="status-pill" data-type="found">${t('found')}</button>
+        <button type="button" class="status-pill cat-filter-pill" id="clearCatBtn" hidden></button>
+      </div>
+      <div class="home-rows" id="homeRows" aria-live="polite"></div>
+    </section>
+
+    <section class="card how-card">
+      <div class="section-head in-card"><h2 class="gold-bar">${t('howTitle')}</h2></div>
+      <div class="steps-grid">
+        ${[1,2,3].map(i=>`<div class="step-cell">
+          <span class="step-num tone-${i}">${i}</span>
+          <h3>${t('how'+i)}</h3><p>${t('step'+i+'Sub')}</p></div>`).join('')}
+      </div>
+    </section>
+
+    <section class="privacy-banner">
+      <span class="privacy-ic">${icon('shield')}</span><p>${t('privacyStrip')}</p>
+    </section>
+  </div>`;
   $('#heroSearch').addEventListener('submit',e=>{e.preventDefault();
     location.hash='#/reports?q='+encodeURIComponent(new FormData(e.target).get('q')||'');});
+
+  const grid=$('#homeCatGrid'), toggleBtn=$('#toggleCatsBtn');
+  function renderCats(){
+    const list=state.showAllCats?categories:categories.slice(0,8);
+    grid.innerHTML=list.map(c=>`
+      <button type="button" class="cat-tile${state.cat===c.id?' active':''}" data-cat="${c.id}"
+        aria-pressed="${state.cat===c.id}" title="${esc(lang==='ar'?c.name_ar:c.name_en)}">
+        <span class="cat-ic">${icon(CAT_ICONS[c.slug]||'package')}</span>
+        <span class="cat-label">${esc(catShort(c))}</span></button>`).join('');
+    toggleBtn.textContent=state.showAllCats?t('showLess'):`${t('showAll')} (${categories.length})`;
+    toggleBtn.hidden=categories.length<=8;
+    $$('.cat-tile',grid).forEach(b=>b.addEventListener('click',()=>{
+      state.cat=state.cat===b.dataset.cat?null:b.dataset.cat;
+      renderCats(); renderRows();
+      $('#latestSection').scrollIntoView({behavior:'smooth',block:'start'});
+    }));
+  }
+  toggleBtn.addEventListener('click',()=>{state.showAllCats=!state.showAllCats;renderCats();});
+
+  const rowsEl=$('#homeRows'), clearBtn=$('#clearCatBtn');
+  async function renderRows(){
+    $$('.status-pill[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type===state.type));
+    const cat=categories.find(c=>c.id===state.cat);
+    clearBtn.hidden=!cat;
+    if(cat) clearBtn.innerHTML=`${esc(catShort(cat))} ${icon('x')}`;
+    rowsEl.innerHTML=`<div class="home-rows-loading"><span class="spinner sm"></span></div>`;
+    let q=sb.from('reports').select('*').eq('status','active')
+      .order('created_at',{ascending:false}).limit(8);
+    if(state.type!=='all') q=q.eq('type',state.type);
+    if(state.cat) q=q.eq('category_id',state.cat);
+    const {data,error}=await q;
+    if(error){ rowsEl.innerHTML=emptyState(t('error')); return; }
+    if(data&&data.length){ rowsEl.innerHTML=data.map(homeReportRow).join(''); return; }
+    rowsEl.innerHTML=(state.type==='all'&&!state.cat)
+      ? `<div class="empty-state home-empty"><div class="empty-icon">${icon('inbox')}</div>
+           <h3>${t('emptyHomeTitle')}</h3><p>${t('emptyHomeSub')}</p>
+           <a class="btn primary" href="#/new?type=lost">${icon('plus')} ${t('emptyHomeCta')}</a></div>`
+      : `<div class="empty-state home-empty compact"><h3>${t('noMatchTitle')}</h3><p>${t('noMatchSub')}</p></div>`;
+  }
+  $$('.status-pill[data-type]').forEach(b=>b.addEventListener('click',()=>{
+    state.type=b.dataset.type; renderRows(); }));
+  clearBtn.addEventListener('click',()=>{ state.cat=null; renderCats(); renderRows(); });
+  renderCats();
+  await renderRows();
 }
 
 function filterForm(p){
