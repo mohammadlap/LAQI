@@ -18,8 +18,8 @@
  * admin key that bypasses RLS and belongs only on a secure server.
  */
 window.LAQI_CONFIG = {
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: '',
+  SUPABASE_URL: 'https://ybucajflapxyllcmsmaz.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_UBTtCn1TXGGgALFMMgFDZg_dv_gAXit',
   APP_NAME: 'LAQI',
   DEFAULT_LANG: 'ar',
   // مركز الخريطة الافتراضي: إدلب [خط العرض، خط الطول]
