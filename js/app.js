@@ -5,8 +5,8 @@
 
 /* ================= i18n ================= */
 const I18N = {
-ar:{dir:'rtl',brand:'لاقِي',slogan:'لاقِي... لأن لكل مفقود صاحبًا يبحث عنه',home:'الرئيسية',reports:'البلاغات',map:'الخريطة',stories:'قصص النجاح',chats:'المحادثات',notifications:'الإشعارات',favorites:'المفضلة',profile:'حسابي',admin:'الإدارة',newReport:'بلاغ جديد',login:'تسجيل الدخول',register:'إنشاء حساب',logout:'تسجيل الخروج',logoutAll:'الخروج من كل الأجهزة',search:'ابحث عن غرض مفقود أو موجود…',searchBtn:'بحث',lost:'مفقود',found:'موجود',all:'الكل',nearMe:'القريبة مني',latest:'أحدث البلاغات',viewAll:'عرض الكل',howTitle:'كيف يعمل لاقِي؟',how1:'أنشئ بلاغًا',how1d:'صِف الغرض المفقود أو الموجود مع صورة وموقع تقريبي.',how2:'طابِق وتواصل',how2d:'نقترح البلاغات المتشابهة وتتواصل داخليًا دون كشف بياناتك.',how3:'استعِد بأمان',how3d:'تحقق من الملكية بأسئلة خاصة ثم أكّد الاستعادة من الطرفين.',statsReports:'بلاغ',statsRecovered:'غرض مستعاد',statsUsers:'مستخدم',title:'العنوان',description:'الوصف التفصيلي',category:'التصنيف',color:'اللون',brandName:'العلامة التجارية',eventDate:'تاريخ الفقد / العثور',governorate:'المحافظة',area:'المنطقة',photos:'الصور (حتى 5، كل صورة ≤ 5MB)',extra:'بيانات إضافية (اختياري)',verifyQ:'أسئلة التحقق من الملكية (اختياري — لا تُعرض للعامة في التفاصيل؟ تُعرض للطالب ليجيب عنها)',pickLocation:'حدّد الموقع التقريبي على الخريطة',approxNote:'نقرّب الإحداثيات قبل الحفظ فلا يُحفظ موقعك الدقيق أبدًا.',submit:'نشر البلاغ',save:'حفظ',cancel:'إلغاء',edit:'تعديل',del:'حذف',close:'إغلاق البلاغ',reopen:'إعادة فتح',markRecovered:'تعليم كمستعاد',active:'نشط',closed:'مغلق',recovered:'مستعاد',share:'مشاركة',fav:'حفظ في المفضلة',unfav:'إزالة من المفضلة',flag:'إبلاغ عن محتوى',startChat:'مراسلة صاحب البلاغ',requestRecovery:'طلب استعادة',matches:'بلاغات محتملة المطابقة',matchNote:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية.',similarity:'التشابه',email:'البريد الإلكتروني',password:'كلمة المرور',newPassword:'كلمة المرور الجديدة',name:'الاسم',bio:'نبذة',avatar:'الصورة الشخصية',google:'المتابعة عبر Google',googleSoon:'تسجيل الدخول عبر Google قيد التفعيل قريبًا — استخدم البريد الإلكتروني حاليًا.',forgot:'نسيت كلمة المرور؟',sendReset:'إرسال رابط الاستعادة',noAccount:'ليس لديك حساب؟',haveAccount:'لديك حساب؟',checkEmail:'تحقق من بريدك لتفعيل الحساب ثم سجّل الدخول.',resetSent:'أُرسل رابط استعادة كلمة المرور إلى بريدك.',welcome:'مرحبًا بعودتك',myReports:'بلاغاتي',filters:'تصفية',from:'من تاريخ',to:'إلى تاريخ',type:'النوع',apply:'تطبيق',reset:'تصفير',noResults:'لا نتائج مطابقة.',empty:'لا شيء هنا بعد.',loading:'جارٍ التحميل…',error:'حدث خطأ',loginRequired:'سجّل الدخول للمتابعة.',offline:'أنت غير متصل بالإنترنت — ستعمل بعض الميزات عند عودة الاتصال.',setupTitle:'إعداد Supabase مطلوب',setupBody:'لم يُربط المشروع بعد بقاعدة بيانات. أنشئ مشروع Supabase، شغّل supabase/schema.sql في SQL Editor، ثم املأ SUPABASE_URL و SUPABASE_ANON_KEY في js/config.js. التفاصيل في docs/EXTERNAL-SETUP.md. لا نعرض بيانات وهمية.',send:'إرسال',typeMessage:'اكتب رسالة…',attachImage:'إرفاق صورة',noChats:'لا محادثات بعد. ابدأ من صفحة بلاغ.',unread:'غير مقروء',markAllRead:'تعليم الكل كمقروء',recoveryTitle:'طلب استعادة',answers:'إجابات أسئلة التحقق',message:'رسالة لصاحب البلاغ',sendRequest:'إرسال الطلب',accept:'قبول',reject:'رفض',confirmReceived:'أؤكد الاستعادة',pending:'قيد الانتظار',accepted:'مقبول',rejected:'مرفوض',completed:'مكتمل',cancelled:'ملغي',incomingRequests:'طلبات استعادة واردة',myRequests:'طلباتي',storyTitle:'شارك قصة نجاح',consent:'أوافق صراحة على نشر قصتي بعد مراجعة الإدارة.',submitStory:'إرسال القصة',storyPending:'أُرسلت قصتك وستُنشر بعد موافقة الإدارة.',users:'المستخدمون',suspend:'إيقاف',activate:'تفعيل',suspended:'موقوف',flags:'بلاغات المحتوى',resolve:'حلّ',dismiss:'تجاهل',admins:'المشرفون',audit:'سجل العمليات',addCategory:'إضافة تصنيف',addArea:'إضافة منطقة',slug:'المعرّف (slug)',nameAr:'الاسم بالعربية',nameEn:'الاسم بالإنجليزية',icon:'أيقونة (رمز)',role:'الدور',userId:'معرّف المستخدم (UUID)',add:'إضافة',remove:'إزالة',distance:'يبعد',km:'كم',details:'التفاصيل',reportedOn:'نُشر',confirmDelete:'حذف نهائي؟ لا يمكن التراجع.',savedOk:'تم الحفظ بنجاح.',deletedOk:'تم الحذف.',imageTooBig:'صورة أكبر من 5MB أو نوع غير مدعوم.',maxPhotos:'الحد الأقصى 5 صور.',fillRequired:'املأ الحقول المطلوبة.',privacyNote:'لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',session:'الجلسة',published:'منشورة',approve:'اعتماد',rejectStory:'رفض',open:'مفتوح',resolved:'محلول',dismissed:'متجاهل',conversations:'المحادثات',requests:'طلبات الاستعادة',lostCount:'مفقودة',foundCount:'موجودة',recoveredCount:'مستعادة',flagReason:'سبب الإبلاغ',flagSent:'شكرًا، سيُراجع البلاغ.',ownReport:'هذا بلاغك',chatAbout:'محادثة حول',you:'أنت',setNewPassword:'تعيين كلمة مرور جديدة',updatePassword:'تحديث كلمة المرور',passwordUpdated:'حُدّثت كلمة المرور.',heroSub:'منصة خدمية للمفقودات والموجودات — تبدأ في إدلب، سوريا، وقابلة للتوسع لكل المناطق والدول.',ctaLost:'فقدت شيئًا',ctaFound:'وجدت شيئًا',or:'أو',ctaLostDesc:'انشر بلاغًا وسنطابقه مع الموجودات',ctaFoundDesc:'ساعد صاحبها بالعثور عليها',matchBreakdown:'تفصيل التشابه',catScore:'التصنيف',descScore:'الوصف',locScore:'الموقع',colorScore:'اللون',dateScore:'التاريخ',brandScore:'العلامة'},
-en:{dir:'ltr',brand:'LAQI',slogan:'LAQI… because every lost item has an owner searching for it',home:'Home',reports:'Reports',map:'Map',stories:'Success stories',chats:'Chats',notifications:'Notifications',favorites:'Favorites',profile:'My account',admin:'Admin',newReport:'New report',login:'Sign in',register:'Create account',logout:'Sign out',logoutAll:'Sign out everywhere',search:'Search for a lost or found item…',searchBtn:'Search',lost:'Lost',found:'Found',all:'All',nearMe:'Near me',latest:'Latest reports',viewAll:'View all',howTitle:'How LAQI works',how1:'Post a report',how1d:'Describe the lost or found item with a photo and approximate location.',how2:'Match & chat',how2d:'We suggest similar reports; chat internally without exposing your details.',how3:'Recover safely',how3d:'Verify ownership with private questions, then both sides confirm.',statsReports:'Reports',statsRecovered:'Recovered items',statsUsers:'Users',title:'Title',description:'Detailed description',category:'Category',color:'Color',brandName:'Brand',eventDate:'Date lost / found',governorate:'Governorate',area:'Area',photos:'Photos (up to 5, each ≤ 5MB)',extra:'Extra details (optional)',verifyQ:'Ownership verification questions (optional — shown to the claimant to answer)',pickLocation:'Pick the approximate location on the map',approxNote:'Coordinates are rounded before saving; your exact location is never stored.',submit:'Publish report',save:'Save',cancel:'Cancel',edit:'Edit',del:'Delete',close:'Close report',reopen:'Reopen',markRecovered:'Mark recovered',active:'Active',closed:'Closed',recovered:'Recovered',share:'Share',fav:'Save to favorites',unfav:'Remove from favorites',flag:'Report content',startChat:'Message the reporter',requestRecovery:'Request recovery',matches:'Possible matches',matchNote:'Similarity is a helpful suggestion only, not proof of ownership.',similarity:'Similarity',email:'Email',password:'Password',newPassword:'New password',name:'Name',bio:'Bio',avatar:'Profile photo',google:'Continue with Google',googleSoon:'Google sign-in is being enabled soon — please use email for now.',forgot:'Forgot password?',sendReset:'Send reset link',noAccount:'No account yet?',haveAccount:'Already have an account?',checkEmail:'Check your email to confirm your account, then sign in.',resetSent:'A password reset link was sent to your email.',welcome:'Welcome back',myReports:'My reports',filters:'Filters',from:'From date',to:'To date',type:'Type',apply:'Apply',reset:'Reset',noResults:'No matching results.',empty:'Nothing here yet.',loading:'Loading…',error:'Something went wrong',loginRequired:'Please sign in to continue.',offline:'You are offline — some features resume when connection returns.',setupTitle:'Supabase setup required',setupBody:'This deployment is not connected to a database yet. Create a Supabase project, run supabase/schema.sql in the SQL Editor, then fill SUPABASE_URL and SUPABASE_ANON_KEY in js/config.js. See docs/EXTERNAL-SETUP.md. We never show fake data.',send:'Send',typeMessage:'Type a message…',attachImage:'Attach image',noChats:'No chats yet. Start from a report page.',unread:'Unread',markAllRead:'Mark all read',recoveryTitle:'Recovery request',answers:'Answers to verification questions',message:'Message to the reporter',sendRequest:'Send request',accept:'Accept',reject:'Reject',confirmReceived:'I confirm recovery',pending:'Pending',accepted:'Accepted',rejected:'Rejected',completed:'Completed',cancelled:'Cancelled',incomingRequests:'Incoming recovery requests',myRequests:'My requests',storyTitle:'Share a success story',consent:'I explicitly consent to publishing my story after admin review.',submitStory:'Submit story',storyPending:'Your story was sent and will be published after admin approval.',users:'Users',suspend:'Suspend',activate:'Activate',suspended:'Suspended',flags:'Content flags',resolve:'Resolve',dismiss:'Dismiss',admins:'Admins',audit:'Audit log',addCategory:'Add category',addArea:'Add area',slug:'Slug',nameAr:'Arabic name',nameEn:'English name',icon:'Icon (symbol)',role:'Role',userId:'User ID (UUID)',add:'Add',remove:'Remove',distance:'away',km:'km',details:'Details',reportedOn:'Posted',confirmDelete:'Delete permanently? This cannot be undone.',savedOk:'Saved successfully.',deletedOk:'Deleted.',imageTooBig:'Image over 5MB or unsupported type.',maxPhotos:'Maximum 5 photos.',fillRequired:'Please fill required fields.',privacyNote:'We never show your email, phone, or exact location to other users.',session:'Session',published:'Published',approve:'Approve',rejectStory:'Reject',open:'Open',resolved:'Resolved',dismissed:'Dismissed',conversations:'Conversations',requests:'Recovery requests',lostCount:'Lost',foundCount:'Found',recoveredCount:'Recovered',flagReason:'Reason for flagging',flagSent:'Thanks, this will be reviewed.',ownReport:'This is your report',chatAbout:'Chat about',you:'You',setNewPassword:'Set a new password',updatePassword:'Update password',passwordUpdated:'Password updated.',heroSub:'A community service for lost & found — starting in Idlib, Syria, ready to expand everywhere.',ctaLost:'I lost something',ctaFound:'I found something',or:'or',ctaLostDesc:'Post a report and we will match it with found items',ctaFoundDesc:'Help its owner find it',matchBreakdown:'Similarity breakdown',catScore:'Category',descScore:'Description',locScore:'Location',colorScore:'Color',dateScore:'Date',brandScore:'Brand'}
+ar:{dir:'rtl',brand:'لاقِي',slogan:'لاقِي... لأن لكل مفقود صاحبًا يبحث عنه',home:'الرئيسية',reports:'البلاغات',map:'الخريطة',stories:'قصص النجاح',chats:'المحادثات',notifications:'الإشعارات',favorites:'المفضلة',profile:'حسابي',admin:'الإدارة',newReport:'بلاغ جديد',login:'تسجيل الدخول',register:'إنشاء حساب',logout:'تسجيل الخروج',logoutAll:'الخروج من كل الأجهزة',search:'ابحث عن غرض مفقود أو موجود…',searchBtn:'بحث',lost:'مفقود',found:'موجود',all:'الكل',nearMe:'القريبة مني',latest:'أحدث البلاغات',viewAll:'عرض الكل',howTitle:'كيف يعمل لاقِي؟',how1:'أنشئ بلاغًا',how1d:'صِف الغرض المفقود أو الموجود مع صورة وموقع تقريبي.',how2:'طابِق وتواصل',how2d:'نقترح البلاغات المتشابهة وتتواصل داخليًا دون كشف بياناتك.',how3:'استعِد بأمان',how3d:'تحقق من الملكية بأسئلة خاصة ثم أكّد الاستعادة من الطرفين.',statsReports:'بلاغ',statsRecovered:'غرض مستعاد',statsUsers:'مستخدم',title:'العنوان',description:'الوصف التفصيلي',category:'التصنيف',color:'اللون',brandName:'العلامة التجارية',eventDate:'تاريخ الفقد / العثور',governorate:'المحافظة',area:'المنطقة',photos:'الصور (حتى 5، كل صورة ≤ 5MB)',extra:'بيانات إضافية (اختياري)',verifyQ:'أسئلة التحقق من الملكية (اختياري — لا تُعرض للعامة في التفاصيل؟ تُعرض للطالب ليجيب عنها)',pickLocation:'حدّد الموقع التقريبي على الخريطة',approxNote:'نقرّب الإحداثيات قبل الحفظ فلا يُحفظ موقعك الدقيق أبدًا.',submit:'نشر البلاغ',save:'حفظ',cancel:'إلغاء',edit:'تعديل',del:'حذف',close:'إغلاق البلاغ',reopen:'إعادة فتح',markRecovered:'تعليم كمستعاد',active:'نشط',closed:'مغلق',recovered:'مستعاد',share:'مشاركة',fav:'حفظ في المفضلة',unfav:'إزالة من المفضلة',flag:'إبلاغ عن محتوى',startChat:'مراسلة صاحب البلاغ',requestRecovery:'طلب استعادة',matches:'بلاغات محتملة المطابقة',matchNote:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية.',similarity:'التشابه',email:'البريد الإلكتروني',password:'كلمة المرور',newPassword:'كلمة المرور الجديدة',name:'الاسم',bio:'نبذة',avatar:'الصورة الشخصية',google:'المتابعة عبر Google',googleSoon:'تسجيل الدخول عبر Google قيد التفعيل قريبًا — استخدم البريد الإلكتروني حاليًا.',forgot:'نسيت كلمة المرور؟',sendReset:'إرسال رابط الاستعادة',noAccount:'ليس لديك حساب؟',haveAccount:'لديك حساب؟',checkEmail:'تحقق من بريدك لتفعيل الحساب ثم سجّل الدخول.',resetSent:'أُرسل رابط استعادة كلمة المرور إلى بريدك.',welcome:'مرحبًا بعودتك',myReports:'بلاغاتي',filters:'تصفية',from:'من تاريخ',to:'إلى تاريخ',type:'النوع',apply:'تطبيق',reset:'تصفير',noResults:'لا نتائج مطابقة.',empty:'لا شيء هنا بعد.',loading:'جارٍ التحميل…',error:'حدث خطأ',loginRequired:'سجّل الدخول للمتابعة.',offline:'أنت غير متصل بالإنترنت — ستعمل بعض الميزات عند عودة الاتصال.',setupTitle:'إعداد Supabase مطلوب',setupBody:'لم يُربط المشروع بعد بقاعدة بيانات. أنشئ مشروع Supabase، شغّل supabase/schema.sql في SQL Editor، ثم املأ SUPABASE_URL و SUPABASE_ANON_KEY في js/config.js. التفاصيل في docs/EXTERNAL-SETUP.md. لا نعرض بيانات وهمية.',send:'إرسال',typeMessage:'اكتب رسالة…',attachImage:'إرفاق صورة',noChats:'لا محادثات بعد. ابدأ من صفحة بلاغ.',unread:'غير مقروء',markAllRead:'تعليم الكل كمقروء',recoveryTitle:'طلب استعادة',answers:'إجابات أسئلة التحقق',message:'رسالة لصاحب البلاغ',sendRequest:'إرسال الطلب',accept:'قبول',reject:'رفض',confirmReceived:'أؤكد الاستعادة',pending:'قيد الانتظار',accepted:'مقبول',rejected:'مرفوض',completed:'مكتمل',cancelled:'ملغي',incomingRequests:'طلبات استعادة واردة',myRequests:'طلباتي',storyTitle:'شارك قصة نجاح',consent:'أوافق صراحة على نشر قصتي بعد مراجعة الإدارة.',submitStory:'إرسال القصة',storyPending:'أُرسلت قصتك وستُنشر بعد موافقة الإدارة.',users:'المستخدمون',suspend:'إيقاف',activate:'تفعيل',suspended:'موقوف',flags:'بلاغات المحتوى',resolve:'حلّ',dismiss:'تجاهل',admins:'المشرفون',audit:'سجل العمليات',addCategory:'إضافة تصنيف',addArea:'إضافة منطقة',slug:'المعرّف (slug)',nameAr:'الاسم بالعربية',nameEn:'الاسم بالإنجليزية',icon:'أيقونة (رمز)',role:'الدور',userId:'معرّف المستخدم (UUID)',add:'إضافة',remove:'إزالة',distance:'يبعد',km:'كم',details:'التفاصيل',reportedOn:'نُشر',confirmDelete:'حذف نهائي؟ لا يمكن التراجع.',savedOk:'تم الحفظ بنجاح.',deletedOk:'تم الحذف.',imageTooBig:'صورة أكبر من 5MB أو نوع غير مدعوم.',maxPhotos:'الحد الأقصى 5 صور.',fillRequired:'املأ الحقول المطلوبة.',privacyNote:'لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',session:'الجلسة',published:'منشورة',approve:'اعتماد',rejectStory:'رفض',open:'مفتوح',resolved:'محلول',dismissed:'متجاهل',conversations:'المحادثات',requests:'طلبات الاستعادة',lostCount:'مفقودة',foundCount:'موجودة',recoveredCount:'مستعادة',flagReason:'سبب الإبلاغ',flagSent:'شكرًا، سيُراجع البلاغ.',ownReport:'هذا بلاغك',chatAbout:'محادثة حول',you:'أنت',setNewPassword:'تعيين كلمة مرور جديدة',updatePassword:'تحديث كلمة المرور',passwordUpdated:'حُدّثت كلمة المرور.',heroSub:'منصة خدمية للمفقودات والموجودات — تبدأ في إدلب، سوريا، وقابلة للتوسع لكل المناطق والدول.',ctaLost:'فقدت شيئًا',ctaFound:'وجدت شيئًا',or:'أو',ctaLostDesc:'انشر بلاغًا وسنطابقه مع الموجودات',ctaFoundDesc:'ساعد صاحبها بالعثور عليها',matchBreakdown:'تفصيل التشابه',catScore:'التصنيف',descScore:'الوصف',locScore:'الموقع',colorScore:'اللون',dateScore:'التاريخ',brandScore:'العلامة',editProfile:'تعديل البيانات',appearance:'المظهر',language:'اللغة',lightMode:'فاتح',darkMode:'داكن',activity:'نشاطي',accountSettings:'إعدادات الحساب',support:'الدعم والتواصل',contactDeveloper:'التواصل مع المطوّر',contactDeveloperSub:'واتساب · فيسبوك · إنستغرام',developerCredit:'برمجة وتطوير',whatsapp:'واتساب',facebook:'فيسبوك',instagram:'إنستغرام',telegram:'تيليغرام',privacyPolicy:'سياسة الخصوصية',verifiedEmail:'بريد مفعّل',memberSince:'عضو منذ',chooseContact:'اختر وسيلة التواصل المناسبة',developerRole:'مطوّر منصة لاقِي',recoveredMine:'استُعيدت',backToProfile:'عودة إلى حسابي'},
+en:{dir:'ltr',brand:'LAQI',slogan:'LAQI… because every lost item has an owner searching for it',home:'Home',reports:'Reports',map:'Map',stories:'Success stories',chats:'Chats',notifications:'Notifications',favorites:'Favorites',profile:'My account',admin:'Admin',newReport:'New report',login:'Sign in',register:'Create account',logout:'Sign out',logoutAll:'Sign out everywhere',search:'Search for a lost or found item…',searchBtn:'Search',lost:'Lost',found:'Found',all:'All',nearMe:'Near me',latest:'Latest reports',viewAll:'View all',howTitle:'How LAQI works',how1:'Post a report',how1d:'Describe the lost or found item with a photo and approximate location.',how2:'Match & chat',how2d:'We suggest similar reports; chat internally without exposing your details.',how3:'Recover safely',how3d:'Verify ownership with private questions, then both sides confirm.',statsReports:'Reports',statsRecovered:'Recovered items',statsUsers:'Users',title:'Title',description:'Detailed description',category:'Category',color:'Color',brandName:'Brand',eventDate:'Date lost / found',governorate:'Governorate',area:'Area',photos:'Photos (up to 5, each ≤ 5MB)',extra:'Extra details (optional)',verifyQ:'Ownership verification questions (optional — shown to the claimant to answer)',pickLocation:'Pick the approximate location on the map',approxNote:'Coordinates are rounded before saving; your exact location is never stored.',submit:'Publish report',save:'Save',cancel:'Cancel',edit:'Edit',del:'Delete',close:'Close report',reopen:'Reopen',markRecovered:'Mark recovered',active:'Active',closed:'Closed',recovered:'Recovered',share:'Share',fav:'Save to favorites',unfav:'Remove from favorites',flag:'Report content',startChat:'Message the reporter',requestRecovery:'Request recovery',matches:'Possible matches',matchNote:'Similarity is a helpful suggestion only, not proof of ownership.',similarity:'Similarity',email:'Email',password:'Password',newPassword:'New password',name:'Name',bio:'Bio',avatar:'Profile photo',google:'Continue with Google',googleSoon:'Google sign-in is being enabled soon — please use email for now.',forgot:'Forgot password?',sendReset:'Send reset link',noAccount:'No account yet?',haveAccount:'Already have an account?',checkEmail:'Check your email to confirm your account, then sign in.',resetSent:'A password reset link was sent to your email.',welcome:'Welcome back',myReports:'My reports',filters:'Filters',from:'From date',to:'To date',type:'Type',apply:'Apply',reset:'Reset',noResults:'No matching results.',empty:'Nothing here yet.',loading:'Loading…',error:'Something went wrong',loginRequired:'Please sign in to continue.',offline:'You are offline — some features resume when connection returns.',setupTitle:'Supabase setup required',setupBody:'This deployment is not connected to a database yet. Create a Supabase project, run supabase/schema.sql in the SQL Editor, then fill SUPABASE_URL and SUPABASE_ANON_KEY in js/config.js. See docs/EXTERNAL-SETUP.md. We never show fake data.',send:'Send',typeMessage:'Type a message…',attachImage:'Attach image',noChats:'No chats yet. Start from a report page.',unread:'Unread',markAllRead:'Mark all read',recoveryTitle:'Recovery request',answers:'Answers to verification questions',message:'Message to the reporter',sendRequest:'Send request',accept:'Accept',reject:'Reject',confirmReceived:'I confirm recovery',pending:'Pending',accepted:'Accepted',rejected:'Rejected',completed:'Completed',cancelled:'Cancelled',incomingRequests:'Incoming recovery requests',myRequests:'My requests',storyTitle:'Share a success story',consent:'I explicitly consent to publishing my story after admin review.',submitStory:'Submit story',storyPending:'Your story was sent and will be published after admin approval.',users:'Users',suspend:'Suspend',activate:'Activate',suspended:'Suspended',flags:'Content flags',resolve:'Resolve',dismiss:'Dismiss',admins:'Admins',audit:'Audit log',addCategory:'Add category',addArea:'Add area',slug:'Slug',nameAr:'Arabic name',nameEn:'English name',icon:'Icon (symbol)',role:'Role',userId:'User ID (UUID)',add:'Add',remove:'Remove',distance:'away',km:'km',details:'Details',reportedOn:'Posted',confirmDelete:'Delete permanently? This cannot be undone.',savedOk:'Saved successfully.',deletedOk:'Deleted.',imageTooBig:'Image over 5MB or unsupported type.',maxPhotos:'Maximum 5 photos.',fillRequired:'Please fill required fields.',privacyNote:'We never show your email, phone, or exact location to other users.',session:'Session',published:'Published',approve:'Approve',rejectStory:'Reject',open:'Open',resolved:'Resolved',dismissed:'Dismissed',conversations:'Conversations',requests:'Recovery requests',lostCount:'Lost',foundCount:'Found',recoveredCount:'Recovered',flagReason:'Reason for flagging',flagSent:'Thanks, this will be reviewed.',ownReport:'This is your report',chatAbout:'Chat about',you:'You',setNewPassword:'Set a new password',updatePassword:'Update password',passwordUpdated:'Password updated.',heroSub:'A community service for lost & found — starting in Idlib, Syria, ready to expand everywhere.',ctaLost:'I lost something',ctaFound:'I found something',or:'or',ctaLostDesc:'Post a report and we will match it with found items',ctaFoundDesc:'Help its owner find it',matchBreakdown:'Similarity breakdown',catScore:'Category',descScore:'Description',locScore:'Location',colorScore:'Color',dateScore:'Date',brandScore:'Brand',editProfile:'Edit details',appearance:'Appearance',language:'Language',lightMode:'Light',darkMode:'Dark',activity:'My activity',accountSettings:'Account settings',support:'Support & contact',contactDeveloper:'Contact the developer',contactDeveloperSub:'WhatsApp · Facebook · Instagram',developerCredit:'Designed & developed by',whatsapp:'WhatsApp',facebook:'Facebook',instagram:'Instagram',telegram:'Telegram',privacyPolicy:'Privacy policy',verifiedEmail:'Verified email',memberSince:'Member since',chooseContact:'Choose how to reach us',developerRole:'Developer of the LAQI platform',recoveredMine:'Recovered',backToProfile:'Back to my account'}
 };
 let lang = localStorage.getItem('laqi_lang') || (window.LAQI_CONFIG && window.LAQI_CONFIG.DEFAULT_LANG) || 'ar';
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.ar[k] || k;
@@ -37,7 +37,7 @@ function requireAuth(){ if(!user){ toast(t('loginRequired')); location.hash='#/l
 /* ================= الثيم واللغة والشبكة ================= */
 function applyTheme(){ const th=localStorage.getItem('laqi_theme')|| (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
   document.documentElement.dataset.theme=th;
-  const m=$('meta[name=theme-color]'); if(m) m.content = th==='dark' ? '#0b2423' : '#0e7c7b'; }
+  const m=$('meta[name=theme-color]'); if(m) m.content = th==='dark' ? '#071417' : '#07272b'; }
 function applyLang(){ document.documentElement.lang=lang; document.documentElement.dir=I18N[lang].dir;
   const map={'app.name':'brand','app.offline':'offline','nav.home':'home','nav.reports':'reports','nav.map':'map','nav.stories':'stories','nav.chats':'chats','nav.account':'profile','nav.newReport':'newReport','nav.notifications':'notifications','nav.search':'searchBtn','nav.language':'profile','nav.theme':'profile','app.slogan':'slogan'};
   $$('[data-i18n]').forEach(el=>{ el.textContent=t(map[el.dataset.i18n]||el.dataset.i18n); });
@@ -45,6 +45,51 @@ function applyLang(){ document.documentElement.lang=lang; document.documentEleme
   const b=$('#langBtn'); if(b) b.textContent = lang==='ar' ? 'EN' : 'عربي'; }
 function applyOffline(){ const b=$('#offlineBanner'); if(b){ b.hidden=navigator.onLine; const sp=b.querySelector('span'); if(sp) sp.textContent=t('offline'); } }
 addEventListener('online',applyOffline); addEventListener('offline',applyOffline);
+
+
+/* ================= أيقونات SVG خطية موحّدة ================= */
+const ICON_PATHS={
+  pin:'<path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/>',
+  calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+  lock:'<rect x="4" y="11" width="16" height="10" rx="3"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.4"/>',
+  star:'<path d="m12 3.6 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>',
+  chat:'<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>',
+  flag:'<path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5"/>',
+  share:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.6M8.2 13.2l7.6 4.6"/>',
+  bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+  target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>',
+  check:'<path d="m4.5 12.5 5 5 10-11"/>',
+  x:'<path d="M6 6l12 12M18 6L6 18"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".6"/>',
+  camera:'<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/>',
+  shield:'<path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/>',
+  file:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',
+  key:'<circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M17 6l3 3M14.5 8.5l2.5 2.5"/>',
+  phone:'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
+  wallet:'<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16.5 15h.01"/>',
+  gem:'<path d="M7 3h10l4 6-9 12L3 9z"/><path d="M3 9h18M12 21 8.5 9 12 3l3.5 6z"/>',
+  shirt:'<path d="M8 4 3 7l2 4 2-1v10h10V10l2 1 2-4-5-3a4 4 0 0 1-8 0z"/>',
+  paw:'<circle cx="6" cy="10" r="1.8"/><circle cx="10" cy="6.5" r="1.9"/><circle cx="14.5" cy="6.5" r="1.9"/><circle cx="18" cy="10" r="1.8"/><path d="M12 11c3 0 5.5 2.4 5.5 5 0 1.9-1.5 3-3.4 3-1.3 0-2.9 0-4.2 0-1.9 0-3.4-1.1-3.4-3 0-2.6 2.5-5 5.5-5z"/>',
+  car:'<path d="M5 16 6.5 8.5A2 2 0 0 1 8.5 7h7a2 2 0 0 1 2 1.5L19 16"/><path d="M4 16h16v4h-2.5M4 20h2.5M9.5 20h5"/><circle cx="7.5" cy="17.5" r=".6"/><circle cx="16.5" cy="17.5" r=".6"/>',
+  package:'<path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="M4 7l8 4 8-4M12 11v10"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/>',
+  edit:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+  moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/>',
+  headset:'<path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="7" rx="2"/><rect x="17" y="13" width="4" height="7" rx="2"/><path d="M19 20a3 3 0 0 1-3 2h-3"/>',
+  logout:'<path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="m16 17 5-5-5-5M21 12H9"/>',
+  chev:'<path d="m14.5 5.5-6.5 6.5 6.5 6.5"/>',
+  list:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+  hand:'<path d="M8 12V6a1.5 1.5 0 0 1 3 0v5V4.5a1.5 1.5 0 0 1 3 0V11V5a1.5 1.5 0 0 1 3 0v7a7 7 0 0 1-7 7h-.6a7 7 0 0 1-5.6-3.2L2.6 12a1.6 1.6 0 0 1 2.7-1.6L7 12.5"/>',
+  heart:'<path d="M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8 3.8c0 5.7-8 10.7-8 10.7z"/>',
+  whatsapp:'<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 9.5c.5 2.5 3 5 5.5 5.5l1-1.5 2.5 1c-.3 1.5-1.5 2.5-3 2.5C10.5 16.5 7.5 13.5 7 9c0-1.5 1-2.7 2.5-3l1 2.5z"/>',
+  facebook:'<path d="M15 4h2.5v3.5H15c-.6 0-1 .4-1 1V11h3.5l-.5 3.5h-3V21h-3.5v-6.5H8V11h2.5V8.5C10.5 6 12.5 4 15 4z"/>',
+  instagram:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".7"/>',
+  send:'<path d="m21 3-9.5 9.5M21 3l-6.8 18-2.7-8.5L3 9.8z"/>'
+};
+const icon=(name,cls='')=>`<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name]||ICON_PATHS.package}</svg>`;
+const CAT_ICONS={phones:'phone',bags:'wallet',documents:'file',keys:'key',jewelry:'gem',clothes:'shirt',animals:'paw',vehicles:'car',misc:'package'};
 
 /* ================= تحميل مرجعي ================= */
 async function loadRefs(){
@@ -54,7 +99,7 @@ async function loadRefs(){
   categories = c.data||[]; areas = a.data||[];
 }
 const catName = id => { const c=categories.find(x=>x.id===id); return c ? (lang==='ar'?c.name_ar:c.name_en) : '—'; };
-const catIcon = id => { const c=categories.find(x=>x.id===id); return c ? (c.icon||'📦') : '📦'; };
+const catIcon = id => { const c=categories.find(x=>x.id===id); return icon(CAT_ICONS[c?.slug]||'package'); };
 const areaName = id => { const a=areas.find(x=>x.id===id); return a ? (lang==='ar'?a.name_ar:a.name_en) : ''; };
 const governorates = () => [...new Set(areas.map(a=>a.governorate))];
 async function loadSaved(){ savedIds=new Set(); if(!user) return;
@@ -177,11 +222,8 @@ async function pageHome(){
     sb.from('reports').select('*').eq('status','active').order('created_at',{ascending:false}).limit(8),
     sb.from('reports').select('*',{count:'exact',head:true}),
     sb.from('reports').select('*',{count:'exact',head:true}).eq('status','recovered')]);
-  const palette=['#0e7c7b','#f59e0b','#6366f1','#ec4899','#0ea5e9','#22c55e','#a855f7','#f43f5e','#14b8a6'];
   $('#app').innerHTML=`
   <section class="container"><div class="hero">
-    <span class="hero-orb h1" aria-hidden="true"></span><span class="hero-orb h2" aria-hidden="true"></span>
-    <span class="hero-orb h3" aria-hidden="true"></span>
     <div class="hero-content">
       <span class="hero-kicker"><img src="assets/icon.svg" alt="" width="22" height="22"> ${t('brand')} · LAQI</span>
       <h1>${t('slogan')}</h1><p class="hero-sub">${t('heroSub')}</p>
@@ -207,9 +249,9 @@ async function pageHome(){
     </div></div></section>
   <section class="container page">
     <div class="section-head"><h2>${t('category')}</h2></div>
-    <div class="cat-grid">${categories.map((c,i)=>`
-      <a class="cat-tile" href="#/reports?category=${c.id}" style="--tile:${palette[i%palette.length]}">
-        <span class="cat-ic">${c.icon||'📦'}</span>
+    <div class="cat-grid">${categories.map(c=>`
+      <a class="cat-tile" href="#/reports?category=${c.id}">
+        <span class="cat-ic">${icon(CAT_ICONS[c.slug]||'package')}</span>
         <span>${esc(lang==='ar'?c.name_ar:c.name_en)}</span></a>`).join('')}</div>
     <div class="section-head"><h2>${t('latest')}</h2><a class="view-all" href="#/reports">${t('viewAll')}</a></div>
     ${(latest&&latest.length)?`<div class="cards-grid">${latest.map(r=>reportCard(r)).join('')}</div>`:emptyState()}
@@ -218,7 +260,7 @@ async function pageHome(){
       ${[1,2,3].map(i=>`<div class="card step-card"><span class="step-num">${i}</span>
         <h3>${t('how'+i)}</h3><p class="muted">${t('how'+i+'d')}</p></div>`).join('')}
     </div>
-    <div class="privacy-banner"><span class="privacy-ic">🔒</span><p>${t('privacyNote')}</p></div>
+    <div class="privacy-banner"><span class="privacy-ic">${icon('lock')}</span><p>${t('privacyNote')}</p></div>
   </section>`;
   $('#heroSearch').addEventListener('submit',e=>{e.preventDefault();
     location.hash='#/reports?q='+encodeURIComponent(new FormData(e.target).get('q')||'');});
@@ -229,7 +271,7 @@ function filterForm(p){
   return `<form id="filters" class="card pad filters">
     <div class="field grow"><label>${t('searchBtn')}</label><input name="q" type="search" value="${esc(p.get('q')||'')}" placeholder="${t('search')}"></div>
     <div class="field"><label>${t('type')}</label>${sel('type',[{v:'lost',label:t('lost')},{v:'found',label:t('found')}],p.get('type'))}</div>
-    <div class="field"><label>${t('category')}</label>${sel('category',categories.map(c=>({v:c.id,label:(c.icon||'')+' '+(lang==='ar'?c.name_ar:c.name_en)})),p.get('category'))}</div>
+    <div class="field"><label>${t('category')}</label>${sel('category',categories.map(c=>({v:c.id,label:(lang==='ar'?c.name_ar:c.name_en)})),p.get('category'))}</div>
     <div class="field"><label>${t('governorate')}</label>${sel('governorate',governorates().map(g=>({v:g,label:g})),p.get('governorate'))}</div>
     <div class="field"><label>${t('area')}</label>${sel('area',areas.map(a=>({v:a.id,label:(lang==='ar'?a.name_ar:a.name_en)+' — '+a.governorate})),p.get('area'))}</div>
     <div class="field"><label>${t('color')}</label><input name="color" value="${esc(p.get('color')||'')}"></div>
@@ -238,7 +280,7 @@ function filterForm(p){
     <div class="field"><label>${t('to')}</label><input name="to" type="date" value="${esc(p.get('to')||'')}"></div>
     <div class="row gap"><button class="btn primary" type="submit">${t('apply')}</button>
     <a class="btn ghost" href="#/reports">${t('reset')}</a>
-    <button class="btn amber" type="button" id="nearBtn">📍 ${t('nearMe')}</button></div></form>`;
+    <button class="btn amber" type="button" id="nearBtn">${icon('pin')} ${t('nearMe')}</button></div></form>`;
 }
 async function queryReports(p){
   let q=sb.from('reports').select('*').eq('status','active').order('created_at',{ascending:false}).limit(100);
@@ -283,7 +325,7 @@ async function pageMap(){
   const {data}=await sb.from('reports').select('*').eq('status','active')
     .not('approx_lat','is',null).order('created_at',{ascending:false}).limit(300);
   $('#app').innerHTML=`<section class="container page"><div class="row between wrap">
-    <h1>${t('map')}</h1><button class="btn amber" id="nearMapBtn">📍 ${t('nearMe')}</button></div>
+    <h1>${t('map')}</h1><button class="btn amber" id="nearMapBtn">${icon('pin')} ${t('nearMe')}</button></div>
     <p class="muted small">${t('approxNote')}</p><div id="map" class="map"></div>
     <div id="nearList" class="mt"></div></section>`;
   if(!window.L){ $('#map').innerHTML=emptyState(t('error')); return; }
@@ -334,11 +376,11 @@ async function pageReport(id){
       ${r.approx_lat!=null?`<div id="miniMap" class="map small-map"></div><p class="muted small">${t('approxNote')}</p>`:''}
     </div>
     <div class="row gap wrap mt">
-      <button class="btn ghost" id="shareBtn">↗ ${t('share')}</button>
-      ${user&&!mine?`<button class="btn ghost" id="favBtn">${saved?'★ '+t('unfav'):'☆ '+t('fav')}</button>
-      <button class="btn primary" id="chatBtn">💬 ${t('startChat')}</button>
+      <button class="btn ghost" id="shareBtn">${icon('share')} ${t('share')}</button>
+      ${user&&!mine?`<button class="btn ghost" id="favBtn">${icon('star')} ${saved?t('unfav'):t('fav')}</button>
+      <button class="btn primary" id="chatBtn">${icon('chat')} ${t('startChat')}</button>
       ${r.status==='active'?`<button class="btn amber" id="recoverBtn">${t('requestRecovery')}</button>`:''}
-      <button class="btn ghost danger-text" id="flagBtn">⚑ ${t('flag')}</button>`:''}
+      <button class="btn ghost danger-text" id="flagBtn">${icon('flag')} ${t('flag')}</button>`:''}
       ${mine?`<span class="chip">${t('ownReport')}</span>
       <a class="btn ghost" href="#/edit/${r.id}">${t('edit')}</a>
       ${r.status==='active'?`<button class="btn ghost" id="closeBtn">${t('close')}</button>
@@ -424,7 +466,7 @@ async function pageReportForm(params, editId){
         </div></div>
       <div class="field"><label>${t('title')} *</label><input name="title" required maxlength="120" value="${esc(r?.title||'')}"></div>
       <div class="field"><label>${t('category')} *</label><select name="category_id" required>
-        ${categories.map(c=>`<option value="${c.id}" ${r?.category_id===c.id?'selected':''}>${c.icon||''} ${esc(lang==='ar'?c.name_ar:c.name_en)}</option>`).join('')}</select></div>
+        ${categories.map(c=>`<option value="${c.id}" ${r?.category_id===c.id?'selected':''}>${esc(lang==='ar'?c.name_ar:c.name_en)}</option>`).join('')}</select></div>
       <div class="field"><label>${t('description')} *</label><textarea name="description" required rows="4">${esc(r?.description||'')}</textarea></div>
       <div class="form-grid">
         <div class="field"><label>${t('color')}</label><input name="color" value="${esc(r?.color||'')}"></div>
@@ -456,7 +498,7 @@ async function pageReportForm(params, editId){
     m.on('click',e=>{ lat=roundCoord(e.latlng.lat); lng=roundCoord(e.latlng.lng);
       if(marker) marker.setLatLng([lat,lng]); else marker=L.marker([lat,lng]).addTo(m); });
     const geoBtn=document.createElement('button'); geoBtn.type='button'; geoBtn.className='btn ghost sm';
-    geoBtn.textContent='📍 '+t('nearMe');
+    geoBtn.innerHTML=icon('pin')+' '+t('nearMe');
     geoBtn.onclick=()=>navigator.geolocation?.getCurrentPosition(p=>{
       lat=roundCoord(p.coords.latitude); lng=roundCoord(p.coords.longitude);
       m.setView([lat,lng],13); if(marker)marker.setLatLng([lat,lng]); else marker=L.marker([lat,lng]).addTo(m);
@@ -490,8 +532,6 @@ async function pageReportForm(params, editId){
 /* ================= المصادقة ================= */
 function authShell(inner){ $('#app').innerHTML=`<section class="container auth-page">
   <div class="auth-hero">
-    <span class="hero-orb h1" aria-hidden="true"></span><span class="hero-orb h2" aria-hidden="true"></span>
-    <span class="hero-orb h3" aria-hidden="true"></span>
     <div class="auth-brand">
       <span class="auth-logo-tile"><img src="assets/icon.svg" alt="LAQI" class="auth-logo"></span>
       <h1>${t('brand')} <span class="auth-latin">LAQI</span></h1>
@@ -499,7 +539,7 @@ function authShell(inner){ $('#app').innerHTML=`<section class="container auth-p
     </div>
   </div>
   <div class="card auth-card">${inner}
-  <p class="privacy-line"><span>🔒</span> ${t('privacyNote')}</p></div></section>`; }
+  <p class="privacy-line"><span class="privacy-ic">${icon('lock')}</span> ${t('privacyNote')}</p></div></section>`; }
 const inputWrap=(icon,input)=>`<div class="input-wrap"><span class="input-ic">${icon}</span>${input}</div>`;
 const ICON_MAIL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>', ICON_LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="3"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.4" fill="currentColor"/></svg>', ICON_USER='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>';
 function googleBtn(){ return `<div class="divider"><span>${t('or')}</span></div>
@@ -561,10 +601,13 @@ function pageResetPassword(){
 /* ================= الملف الشخصي والمفضلة ================= */
 async function pageProfile(){
   if(!requireAuth()) return; loading();
-  const [{data:mine},{data:reqIn},{data:reqOut}] = await Promise.all([
+  const [{data:mine},{data:reqIn},{data:reqOut},{count:convCount}] = await Promise.all([
     sb.from('reports').select('*').eq('user_id',user.id).order('created_at',{ascending:false}),
     sb.from('recovery_requests').select('*,reports(title)').eq('owner_id',user.id).order('created_at',{ascending:false}),
-    sb.from('recovery_requests').select('*,reports(title)').eq('requester_id',user.id).order('created_at',{ascending:false})]);
+    sb.from('recovery_requests').select('*,reports(title)').eq('requester_id',user.id).order('created_at',{ascending:false}),
+    sb.from('conversations').select('*',{count:'exact',head:true}).or(`user_a.eq.${user.id},user_b.eq.${user.id}`)]);
+  const myReports=mine||[];
+  const recoveredMine=myReports.filter(r=>r.status==='recovered').length;
   const reqRow=(q,incoming)=>`<div class="card pad">
     <div class="row between wrap"><a href="#/report/${q.report_id}"><strong>${esc(q.reports?.title||'')}</strong></a>
     <span class="badge status-${q.status}">${t(q.status)}</span></div>
@@ -576,15 +619,97 @@ async function pageProfile(){
     ${q.status==='accepted'&&!((incoming&&q.owner_confirmed)||(!incoming&&q.requester_confirmed))?
       `<button class="btn amber sm" data-confirm="${q.id}" data-side="${incoming?'owner':'requester'}">${t('confirmReceived')}</button>`:''}
     </div></div>`;
-  $('#app').innerHTML=`<section class="container page">
-    <div class="card pad profile-head">
-      ${profile?.avatar_url?`<img class="avatar lg" src="${esc(profile.avatar_url)}" alt="">`:`<div class="avatar lg placeholder">${esc((profile?.display_name||'؟')[0])}</div>`}
-      <div><h1>${esc(profile?.display_name||'')}</h1>
-      <p class="muted">${esc(profile?.bio||'')}</p>
-      ${profile?.is_suspended?`<span class="badge lost">${t('suspended')}</span>`:''}
-      ${adminRole?`<span class="badge found">${t('admin')}: ${esc(adminRole)}</span>`:''}</div>
+  const d=cfg.DEVELOPER||{};
+  const devRows=[];
+  if(d.whatsapp) devRows.push({ic:'whatsapp',label:t('whatsapp'),sub:'+963 944 349 692',href:`https://wa.me/${String(d.whatsapp).replace(/[^0-9]/g,'')}`,cls:'wa'});
+  if(d.facebook) devRows.push({ic:'facebook',label:t('facebook'),sub:d.name||'',href:d.facebook,cls:'fb'});
+  if(d.instagram) devRows.push({ic:'instagram',label:t('instagram'),sub:d.instagram,href:`https://www.instagram.com/${String(d.instagram).replace(/^@/,'')}`,cls:'ig'});
+  if(d.telegram) devRows.push({ic:'send',label:t('telegram'),sub:d.telegram,href:`https://t.me/${String(d.telegram).replace(/^@/,'')}`,cls:'tg'});
+  if(d.email) devRows.push({ic:'send',label:t('email'),sub:d.email,href:`mailto:${d.email}`,cls:'mail'});
+  const displayName=profile?.display_name||user.email?.split('@')[0]||'';
+  const place=[profile?.governorate,profile?.area_id?areaName(profile.area_id):''].filter(Boolean).join(' — ');
+  const row=(ic,label,sub,attrs='')=>`<button type="button" class="menu-row" ${attrs}>
+      <span class="menu-ic">${icon(ic)}</span>
+      <span class="menu-txt"><strong>${label}</strong>${sub?`<small>${sub}</small>`:''}</span>
+      <span class="menu-chev">${icon('chev')}</span></button>`;
+  const linkRow=(ic,label,sub,href,badge='')=>`<a class="menu-row" href="${href}">
+      <span class="menu-ic">${icon(ic)}</span>
+      <span class="menu-txt"><strong>${label}</strong>${sub?`<small>${sub}</small>`:''}</span>
+      ${badge}<span class="menu-chev">${icon('chev')}</span></a>`;
+  const isDark=document.documentElement.dataset.theme==='dark';
+  $('#app').innerHTML=`<section class="container page narrow profile-page">
+    <div class="profile-hero">
+      <div class="profile-hero-top">
+        <span class="profile-avatar-wrap">
+          ${profile?.avatar_url?`<img class="avatar xl" src="${esc(profile.avatar_url)}" alt="">`:`<span class="avatar xl placeholder">${esc((displayName||'؟')[0])}</span>`}
+          <span class="profile-avatar-badge">${icon('check')}</span>
+        </span>
+        <div class="profile-hero-info">
+          <h1>${esc(displayName)}</h1>
+          <p class="profile-email" dir="ltr">${esc(user.email||'')}</p>
+          <div class="profile-badges">
+            ${user.email_confirmed_at?`<span class="pill pill-gold">${icon('check')} ${t('verifiedEmail')}</span>`:''}
+            ${adminRole?`<span class="pill pill-light">${t('admin')}: ${esc(adminRole)}</span>`:''}
+            ${profile?.is_suspended?`<span class="pill pill-danger">${t('suspended')}</span>`:''}
+            ${place?`<span class="pill pill-light">${icon('pin')} ${esc(place)}</span>`:''}
+          </div>
+          ${profile?.bio?`<p class="profile-bio">${esc(profile.bio)}</p>`:''}
+        </div>
+      </div>
+      <div class="profile-stats">
+        <div><strong>${myReports.length}</strong><span>${t('myReports')}</span></div>
+        <div><strong>${recoveredMine}</strong><span>${t('recoveredMine')}</span></div>
+        <div><strong>${savedIds.size}</strong><span>${t('favorites')}</span></div>
+        <div><strong>${convCount||0}</strong><span>${t('chats')}</span></div>
+      </div>
     </div>
-    <form id="profileForm" class="card pad mt">
+
+    <h2 class="group-title">${t('activity')}</h2>
+    <div class="card menu-card">
+      ${row('list',t('myReports'),`${myReports.length} ${t('statsReports')}`,'data-scroll="myReportsSection"')}
+      ${linkRow('star',t('favorites'),'', '#/favorites')}
+      ${linkRow('chat',t('chats'),'', '#/chats')}
+      ${linkRow('bell',t('notifications'),'', '#/notifications', unreadCount?`<span class="menu-badge">${unreadCount>99?'99+':unreadCount}</span>`:'')}
+      ${row('hand',t('requests'),`${(reqIn||[]).length+(reqOut||[]).length}`,'data-scroll="requestsSection"')}
+      ${linkRow('heart',t('stories'),'', '#/stories')}
+      ${adminRole?linkRow('shield',t('admin'),esc(adminRole),'#/admin'):''}
+    </div>
+
+    <h2 class="group-title">${t('accountSettings')}</h2>
+    <div class="card menu-card">
+      ${row('edit',t('editProfile'),esc(displayName),'data-scroll="editProfileSection"')}
+      ${row('moon',t('appearance'),isDark?t('darkMode'):t('lightMode'),'id="profileThemeBtn"')}
+      ${row('globe',t('language'),lang==='ar'?'العربية':'English','id="profileLangBtn"')}
+      <a class="menu-row" href="privacy.html">
+        <span class="menu-ic">${icon('shield')}</span>
+        <span class="menu-txt"><strong>${t('privacyPolicy')}</strong></span>
+        <span class="menu-chev">${icon('chev')}</span></a>
+    </div>
+
+    <h2 class="group-title">${t('support')}</h2>
+    <div class="card menu-card">
+      ${row('headset',t('contactDeveloper'),t('contactDeveloperSub'),'data-scroll="developerSection"')}
+    </div>
+
+    <div id="developerSection" class="developer-card">
+      <div class="developer-head">
+        <img src="assets/icon.svg" alt="" width="72" height="72">
+        <div><h2>${esc(d.name||'محمد الشيخ')}</h2>
+        <p>${t('developerRole')}</p>
+        <p class="developer-credit">${t('developerCredit')}: <strong>${esc(d.name||'محمد الشيخ')}</strong></p></div>
+      </div>
+      <p class="muted small">${t('chooseContact')}</p>
+      <div class="developer-rows">
+        ${devRows.map(r=>`<a class="menu-row dev-row" href="${esc(r.href)}" target="_blank" rel="noopener">
+          <span class="menu-ic dev-ic ${r.cls}">${icon(r.ic)}</span>
+          <span class="menu-txt"><strong>${r.label}</strong><small dir="auto">${esc(r.sub)}</small></span>
+          <span class="menu-chev">${icon('chev')}</span></a>`).join('')}
+      </div>
+    </div>
+
+    <div id="editProfileSection">
+    <h2 class="group-title">${t('editProfile')}</h2>
+    <form id="profileForm" class="card pad">
       <div class="form-grid">
         <div class="field"><label>${t('name')}</label><input name="display_name" value="${esc(profile?.display_name||'')}" required></div>
         <div class="field"><label>${t('governorate')}</label><select name="governorate">
@@ -595,17 +720,32 @@ async function pageProfile(){
       </div>
       <div class="field"><label>${t('bio')}</label><textarea name="bio" rows="2">${esc(profile?.bio||'')}</textarea></div>
       <button class="btn primary">${t('save')}</button></form>
-    <div class="card pad mt"><h3>${t('session')}</h3>
-      <div class="row gap wrap"><button class="btn ghost" id="logoutBtn">${t('logout')}</button>
-      <button class="btn danger" id="logoutAllBtn">${t('logoutAll')}</button>
-      ${adminRole?`<a class="btn amber" href="#/admin">${t('admin')}</a>`:''}</div></div>
-    <h2>${t('incomingRequests')}</h2>
+    </div>
+
+    <div id="requestsSection">
+    <h2 class="group-title">${t('incomingRequests')}</h2>
     ${(reqIn&&reqIn.length)?reqIn.map(q=>reqRow(q,true)).join(''):emptyState()}
-    <h2>${t('myRequests')}</h2>
+    <h2 class="group-title">${t('myRequests')}</h2>
     ${(reqOut&&reqOut.length)?reqOut.map(q=>reqRow(q,false)).join(''):emptyState()}
-    <div class="row between"><h2>${t('myReports')}</h2><a class="btn primary sm" href="#/new">+ ${t('newReport')}</a></div>
-    ${(mine&&mine.length)?`<div class="cards-grid">${mine.map(r=>reportCard(r)).join('')}</div>`:emptyState()}
+    </div>
+
+    <div id="myReportsSection">
+    <div class="row between section-head-row"><h2 class="group-title">${t('myReports')}</h2><a class="btn primary sm" href="#/new">${icon('list')} ${t('newReport')}</a></div>
+    ${(myReports.length)?`<div class="cards-grid profile-reports">${myReports.map(r=>reportCard(r)).join('')}</div>`:emptyState()}
+    </div>
+
+    <div class="card pad session-card"><h3>${t('session')}</h3>
+      <div class="row gap wrap">
+      <button class="btn danger-outline" id="logoutAllBtn">${t('logoutAll')}</button></div></div>
+    <button type="button" class="signout-bar" id="logoutBtn">${icon('logout')} ${t('logout')}</button>
   </section>`;
+  $$('[data-scroll]').forEach(b=>b.addEventListener('click',()=>{
+    document.getElementById(b.dataset.scroll)?.scrollIntoView({behavior:'smooth',block:'start'}); }));
+  $('#profileThemeBtn').addEventListener('click',()=>{
+    const cur=document.documentElement.dataset.theme==='dark'?'light':'dark';
+    localStorage.setItem('laqi_theme',cur); applyTheme(); pageProfile(); });
+  $('#profileLangBtn').addEventListener('click',()=>{
+    lang=lang==='ar'?'en':'ar'; localStorage.setItem('laqi_lang',lang); applyLang(); pageProfile(); });
   $('#profileForm').addEventListener('submit',async e=>{e.preventDefault(); const fd=new FormData(e.target);
     try{ let avatar_url=profile?.avatar_url||null;
       const f=fd.get('avatar');
@@ -630,7 +770,7 @@ async function pageFavorites(){
   const {data}=await sb.from('saved_reports').select('reports(*)').eq('user_id',user.id)
     .order('created_at',{ascending:false});
   const list=(data||[]).map(x=>x.reports).filter(Boolean);
-  $('#app').innerHTML=`<section class="container page"><h1>★ ${t('favorites')}</h1>
+  $('#app').innerHTML=`<section class="container page"><h1>${t('favorites')}</h1>
     ${list.length?`<div class="cards-grid">${list.map(r=>reportCard(r)).join('')}</div>`:emptyState()}</section>`;
 }
 
@@ -639,12 +779,12 @@ async function pageNotifications(){
   if(!requireAuth()) return; loading();
   const {data}=await sb.from('notifications').select('*').eq('user_id',user.id)
     .order('created_at',{ascending:false}).limit(100);
-  const icons={match:'🎯',message:'💬',recovery_request:'🤲',recovery_accepted:'✅',recovery_rejected:'✖',report_status:'🔔',system:'ℹ'};
+  const icons={match:'target',message:'chat',recovery_request:'hand',recovery_accepted:'check',recovery_rejected:'x',report_status:'bell',system:'info'};
   $('#app').innerHTML=`<section class="container page narrow">
     <div class="row between"><h1>${t('notifications')}</h1>
     <button class="btn ghost sm" id="readAll">${t('markAllRead')}</button></div>
     ${(data&&data.length)?data.map(n=>`<a class="card pad notif-row ${n.is_read?'':'unread-row'}" href="${esc(n.link||'#/notifications')}" data-notif="${n.id}">
-      <span class="notif-icon">${icons[n.type]||'🔔'}</span>
+      <span class="notif-icon">${icon(icons[n.type]||'bell')}</span>
       <span class="grow"><strong>${esc(n.title||'')}</strong><br><span class="muted">${esc(n.body||'')}</span>
       <br><small class="muted">${fmtDate(n.created_at)}</small></span>
       ${n.is_read?'':'<span class="dot"></span>'}</a>`).join(''):emptyState()}
@@ -659,7 +799,7 @@ async function pageStories(){
   loading();
   const {data}=await sb.from('success_stories').select('*').eq('status','published')
     .order('created_at',{ascending:false}).limit(50);
-  $('#app').innerHTML=`<section class="container page"><h1>🎉 ${t('stories')}</h1>
+  $('#app').innerHTML=`<section class="container page"><h1>${t('stories')}</h1>
     ${(data&&data.length)?`<div class="cards-grid">${data.map(s=>`<article class="card story-card">
       ${s.image_url?`<img class="report-img" src="${esc(s.image_url)}" alt="" loading="lazy">`:''}
       <div class="pad"><h3>${esc(s.title)}</h3><p>${esc(s.body)}</p>
@@ -713,10 +853,10 @@ async function pageChats(){
         ${other?.avatar_url?`<img class="avatar" src="${esc(other.avatar_url)}" alt="">`:`<div class="avatar placeholder">${esc((other?.display_name||'؟')[0])}</div>`}
         <span class="grow"><strong>${esc(other?.display_name||'')}</strong>
         <br><span class="muted small">${t('chatAbout')}: ${esc(c.reports?.title||'')}</span>
-        <br><span class="muted">${last?esc(last.body||'📷'):''}</span></span>
+        <br><span class="muted">${last?esc(last.body||t('attachImage')):''}</span></span>
         ${unread?`<span class="badge lost">${unread}</span>`:''}
       </a>`).join(''):emptyState(t('noChats'))}
-    <p class="muted small">🔒 ${t('privacyNote')}</p></section>`;
+    <p class="muted small privacy-note">${icon('lock')} ${t('privacyNote')}</p></section>`;
 }
 let chatChannel=null;
 async function pageChat(id){
@@ -734,11 +874,11 @@ async function pageChat(id){
     </div>
     <div id="msgs" class="chat-wrap"></div>
     <form id="composer" class="composer">
-      <label class="btn ghost icon-btn" title="${t('attachImage')}">📷
+      <label class="btn ghost icon-btn attach-btn" title="${t('attachImage')}">${icon('camera')}
         <input type="file" id="chatPhoto" accept="image/*" hidden></label>
       <input name="body" placeholder="${t('typeMessage')}" autocomplete="off" class="grow">
       <button class="btn primary">${t('send')}</button></form>
-    <p class="muted small">🔒 ${t('privacyNote')}</p></section>`;
+    <p class="muted small privacy-note">${icon('lock')} ${t('privacyNote')}</p></section>`;
   const box=$('#msgs'); const seen=new Set();
   const render=m=>{ if(seen.has(m.id))return; seen.add(m.id);
     const mine=m.sender_id===user.id;
@@ -802,7 +942,7 @@ async function pageAdmin(){
     sb.from('admin_roles').select('*'),
     sb.from('audit_logs').select('*').order('created_at',{ascending:false}).limit(50)]);
   const stat=(v,l)=>`<div class="card stat-card"><strong>${v}</strong><span>${l}</span></div>`;
-  $('#app').innerHTML=`<section class="container page"><h1>🛡 ${t('admin')}</h1>
+  $('#app').innerHTML=`<section class="container page"><h1>${t('admin')}</h1>
     <div class="stats-grid">${stat(users,t('users'))}${stat(repTotal,t('reports'))}${stat(lost,t('lostCount'))}
     ${stat(found,t('foundCount'))}${stat(recovered,t('recoveredCount'))}${stat(convs,t('conversations'))}
     ${stat(reqs,t('requests'))}${stat(flags,t('flags'))}${stat(stories,t('stories'))}</div>
@@ -847,9 +987,9 @@ async function pageAdmin(){
         <div class="field"><label>${t('slug')}</label><input name="slug" required pattern="[a-z0-9-]+"></div>
         <div class="field"><label>${t('nameAr')}</label><input name="name_ar" required></div>
         <div class="field"><label>${t('nameEn')}</label><input name="name_en" required></div>
-        <div class="field"><label>${t('icon')}</label><input name="icon" maxlength="4" placeholder="📦"></div>
+        <div class="field"><label>${t('icon')}</label><input name="icon" maxlength="4" placeholder=""></div>
         <button class="btn primary">${t('add')}</button>
-        <div class="chips mt">${categories.map(c=>`<span class="chip">${c.icon||''} ${esc(c.name_ar)}
+        <div class="chips mt">${categories.map(c=>`<span class="chip">${esc(c.name_ar)}
           <button type="button" class="chip-x" data-del-cat="${c.id}" title="${t('del')}">✕</button></span>`).join('')}</div>
       </form>
       <form id="areaForm" class="card pad"><h3>${t('addArea')}</h3>
@@ -912,7 +1052,7 @@ async function pageAdmin(){
     if(error)throw error; await audit('remove_admin','admin_role',b.dataset.delAdmin); pageAdmin(); });
   $('#catForm').addEventListener('submit',async e=>{e.preventDefault(); const fd=new FormData(e.target);
     const {data,error}=await sb.from('categories').insert({slug:fd.get('slug'),name_ar:fd.get('name_ar'),
-      name_en:fd.get('name_en'),icon:fd.get('icon')||'📦',sort_order:categories.length+1}).select().single();
+      name_en:fd.get('name_en'),icon:fd.get('icon')||'',sort_order:categories.length+1}).select().single();
     if(error) return fail(error); await audit('add_category','category',data.id);
     await loadRefs(); pageAdmin(); });
   $('#areaForm').addEventListener('submit',async e=>{e.preventDefault(); const fd=new FormData(e.target);
@@ -951,7 +1091,7 @@ function subscribeNotifications(){
   realtimeChannels.push(sb.channel('notif-'+user.id)
     .on('postgres_changes',{event:'INSERT',schema:'public',table:'notifications',
       filter:'user_id=eq.'+user.id},payload=>{
-        refreshUnread(); toast('🔔 '+(payload.new.title||'')+' '+(payload.new.body||''));
+        refreshUnread(); toast((payload.new.title||'')+' '+(payload.new.body||''));
       }).subscribe());
 }
 
@@ -999,20 +1139,8 @@ async function route(){
   }catch(e){ fail(e); }
   window.scrollTo({top:0});
 }
-function renderDeveloperContact(){
-  const box=$('#developerContactLinks'); if(!box) return;
-  const d=window.LAQI_CONFIG?.DEVELOPER||{};
-  const links=[];
-  if(d.whatsapp) links.push(`<a href="https://wa.me/${String(d.whatsapp).replace(/[^0-9]/g,'')}" target="_blank" rel="noopener">واتساب <span dir="ltr">+963 944 349 692</span></a>`);
-  if(d.telegram) links.push(`<a href="https://t.me/${String(d.telegram).replace(/^@/,'')}" target="_blank" rel="noopener">تيليغرام</a>`);
-  if(d.facebook) links.push(`<a href="${d.facebook}" target="_blank" rel="noopener">فيسبوك · محمد الشيخ</a>`);
-  if(d.instagram) links.push(`<a href="https://www.instagram.com/${String(d.instagram).replace(/^@/,'')}" target="_blank" rel="noopener">إنستغرام <span dir="ltr">${d.instagram}</span></a>`);
-  if(d.email) links.push(`<a href="mailto:${d.email}">البريد الإلكتروني</a>`);
-  box.innerHTML=links.join('');
-  const wrap=$('#developerContact'); if(wrap) wrap.style.display=links.length?'':'none';
-}
 async function init(){
-  applyTheme(); applyLang(); applyOffline(); renderDeveloperContact();
+  applyTheme(); applyLang(); applyOffline();
   const tb=$('#themeBtn'); if(tb) tb.addEventListener('click',()=>{
     const cur=document.documentElement.dataset.theme==='dark'?'light':'dark';
     localStorage.setItem('laqi_theme',cur); applyTheme(); });
