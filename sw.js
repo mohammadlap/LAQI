@@ -8,7 +8,7 @@
  */
 'use strict';
 
-var CACHE_NAME = 'laqi-v1';
+var CACHE_NAME = 'laqi-v2';
 
 // ملفات هيكل التطبيق التي تُخزَّن عند التثبيت
 var APP_SHELL = [
@@ -73,20 +73,18 @@ self.addEventListener('fetch', function (event) {
     return;
   }
 
-  // بقية ملفات نفس الأصل: cache-first ثم الشبكة (مع تحديث الكاش)
+  // ملفات التطبيق: الشبكة أولًا حتى تصل التحديثات فورًا، والكاش للعمل دون اتصال
   event.respondWith(
-    caches.match(request, { ignoreSearch: true }).then(function (cached) {
-      var network = fetch(request).then(function (response) {
-        if (response && response.ok) {
-          var copy = response.clone();
-          caches.open(CACHE_NAME).then(function (cache) {
-            cache.put(request, copy);
-          });
-        }
-        return response;
-      }).catch(function () { return cached; });
-
-      return cached || network;
+    fetch(request).then(function (response) {
+      if (response && response.ok) {
+        var copy = response.clone();
+        caches.open(CACHE_NAME).then(function (cache) {
+          cache.put(request, copy);
+        });
+      }
+      return response;
+    }).catch(function () {
+      return caches.match(request, { ignoreSearch: true });
     })
   );
 });
