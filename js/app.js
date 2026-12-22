@@ -5,8 +5,8 @@
 
 /* ================= i18n ================= */
 const I18N = {
-ar:{dir:'rtl',brand:'لاقِي',slogan:'لاقِي... لأن لكل مفقود صاحبًا يبحث عنه',home:'الرئيسية',reports:'البلاغات',map:'الخريطة',stories:'قصص النجاح',chats:'المحادثات',notifications:'الإشعارات',favorites:'المفضلة',profile:'حسابي',admin:'الإدارة',newReport:'بلاغ جديد',login:'تسجيل الدخول',register:'إنشاء حساب',logout:'تسجيل الخروج',logoutAll:'الخروج من كل الأجهزة',search:'ابحث عن غرض مفقود أو موجود…',searchBtn:'بحث',lost:'مفقود',found:'موجود',all:'الكل',nearMe:'القريبة مني',latest:'أحدث البلاغات',viewAll:'عرض الكل',howTitle:'كيف يعمل لاقِي؟',how1:'أنشئ بلاغًا',how1d:'صِف الغرض المفقود أو الموجود مع صورة وموقع تقريبي.',how2:'طابِق وتواصل',how2d:'نقترح البلاغات المتشابهة وتتواصل داخليًا دون كشف بياناتك.',how3:'استعِد بأمان',how3d:'تحقق من الملكية بأسئلة خاصة ثم أكّد الاستعادة من الطرفين.',statsReports:'بلاغ',statsRecovered:'غرض مستعاد',statsUsers:'مستخدم',title:'العنوان',description:'الوصف التفصيلي',category:'التصنيف',color:'اللون',brandName:'العلامة التجارية',eventDate:'تاريخ الفقد / العثور',governorate:'المحافظة',area:'المنطقة',photos:'الصور (حتى 5، كل صورة ≤ 5MB)',extra:'بيانات إضافية (اختياري)',verifyQ:'أسئلة التحقق من الملكية (اختياري — لا تُعرض للعامة في التفاصيل؟ تُعرض للطالب ليجيب عنها)',pickLocation:'حدّد الموقع التقريبي على الخريطة',approxNote:'نقرّب الإحداثيات قبل الحفظ فلا يُحفظ موقعك الدقيق أبدًا.',submit:'نشر البلاغ',save:'حفظ',cancel:'إلغاء',edit:'تعديل',del:'حذف',close:'إغلاق البلاغ',reopen:'إعادة فتح',markRecovered:'تعليم كمستعاد',active:'نشط',closed:'مغلق',recovered:'مستعاد',share:'مشاركة',fav:'حفظ في المفضلة',unfav:'إزالة من المفضلة',flag:'إبلاغ عن محتوى',startChat:'مراسلة صاحب البلاغ',requestRecovery:'طلب استعادة',matches:'بلاغات محتملة المطابقة',matchNote:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية.',similarity:'التشابه',email:'البريد الإلكتروني',password:'كلمة المرور',newPassword:'كلمة المرور الجديدة',name:'الاسم',bio:'نبذة',avatar:'الصورة الشخصية',google:'المتابعة عبر Google',googleSoon:'تسجيل الدخول عبر Google قيد التفعيل قريبًا — استخدم البريد الإلكتروني حاليًا.',forgot:'نسيت كلمة المرور؟',sendReset:'إرسال رابط الاستعادة',noAccount:'ليس لديك حساب؟',haveAccount:'لديك حساب؟',checkEmail:'تحقق من بريدك لتفعيل الحساب ثم سجّل الدخول.',resetSent:'أُرسل رابط استعادة كلمة المرور إلى بريدك.',welcome:'مرحبًا بعودتك',myReports:'بلاغاتي',filters:'تصفية',from:'من تاريخ',to:'إلى تاريخ',type:'النوع',apply:'تطبيق',reset:'تصفير',noResults:'لا نتائج مطابقة.',empty:'لا شيء هنا بعد.',loading:'جارٍ التحميل…',error:'حدث خطأ',loginRequired:'سجّل الدخول للمتابعة.',offline:'أنت غير متصل بالإنترنت — ستعمل بعض الميزات عند عودة الاتصال.',setupTitle:'إعداد Supabase مطلوب',setupBody:'لم يُربط المشروع بعد بقاعدة بيانات. أنشئ مشروع Supabase، شغّل supabase/schema.sql في SQL Editor، ثم املأ SUPABASE_URL و SUPABASE_ANON_KEY في js/config.js. التفاصيل في docs/EXTERNAL-SETUP.md. لا نعرض بيانات وهمية.',send:'إرسال',typeMessage:'اكتب رسالة…',attachImage:'إرفاق صورة',noChats:'لا محادثات بعد. ابدأ من صفحة بلاغ.',unread:'غير مقروء',markAllRead:'تعليم الكل كمقروء',recoveryTitle:'طلب استعادة',answers:'إجابات أسئلة التحقق',message:'رسالة لصاحب البلاغ',sendRequest:'إرسال الطلب',accept:'قبول',reject:'رفض',confirmReceived:'أؤكد الاستعادة',pending:'قيد الانتظار',accepted:'مقبول',rejected:'مرفوض',completed:'مكتمل',cancelled:'ملغي',incomingRequests:'طلبات استعادة واردة',myRequests:'طلباتي',storyTitle:'شارك قصة نجاح',consent:'أوافق صراحة على نشر قصتي بعد مراجعة الإدارة.',submitStory:'إرسال القصة',storyPending:'أُرسلت قصتك وستُنشر بعد موافقة الإدارة.',users:'المستخدمون',suspend:'إيقاف',activate:'تفعيل',suspended:'موقوف',flags:'بلاغات المحتوى',resolve:'حلّ',dismiss:'تجاهل',admins:'المشرفون',audit:'سجل العمليات',addCategory:'إضافة تصنيف',addArea:'إضافة منطقة',slug:'المعرّف (slug)',nameAr:'الاسم بالعربية',nameEn:'الاسم بالإنجليزية',icon:'أيقونة (رمز)',role:'الدور',userId:'معرّف المستخدم (UUID)',add:'إضافة',remove:'إزالة',distance:'يبعد',km:'كم',details:'التفاصيل',reportedOn:'نُشر',confirmDelete:'حذف نهائي؟ لا يمكن التراجع.',savedOk:'تم الحفظ بنجاح.',deletedOk:'تم الحذف.',imageTooBig:'صورة أكبر من 5MB أو نوع غير مدعوم.',maxPhotos:'الحد الأقصى 5 صور.',fillRequired:'املأ الحقول المطلوبة.',privacyNote:'لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',session:'الجلسة',published:'منشورة',approve:'اعتماد',rejectStory:'رفض',open:'مفتوح',resolved:'محلول',dismissed:'متجاهل',conversations:'المحادثات',requests:'طلبات الاستعادة',lostCount:'مفقودة',foundCount:'موجودة',recoveredCount:'مستعادة',flagReason:'سبب الإبلاغ',flagSent:'شكرًا، سيُراجع البلاغ.',ownReport:'هذا بلاغك',chatAbout:'محادثة حول',you:'أنت',setNewPassword:'تعيين كلمة مرور جديدة',updatePassword:'تحديث كلمة المرور',passwordUpdated:'حُدّثت كلمة المرور.',heroSub:'منصة خدمية للمفقودات والموجودات — تبدأ في إدلب، سوريا، وقابلة للتوسع لكل المناطق والدول.',ctaLost:'فقدت شيئًا',ctaFound:'وجدت شيئًا',or:'أو',ctaLostDesc:'انشر بلاغًا وسنطابقه مع الموجودات',ctaFoundDesc:'ساعد صاحبها بالعثور عليها',matchBreakdown:'تفصيل التشابه',catScore:'التصنيف',descScore:'الوصف',locScore:'الموقع',colorScore:'اللون',dateScore:'التاريخ',brandScore:'العلامة',editProfile:'تعديل البيانات',appearance:'المظهر',language:'اللغة',lightMode:'فاتح',darkMode:'داكن',activity:'نشاطي',accountSettings:'إعدادات الحساب',support:'الدعم والتواصل',contactDeveloper:'التواصل مع المطوّر',contactDeveloperSub:'واتساب · فيسبوك · إنستغرام',developerCredit:'برمجة وتطوير',whatsapp:'واتساب',facebook:'فيسبوك',instagram:'إنستغرام',telegram:'تيليغرام',privacyPolicy:'سياسة الخصوصية',verifiedEmail:'بريد مفعّل',memberSince:'عضو منذ',chooseContact:'اختر وسيلة التواصل المناسبة',developerRole:'مطوّر منصة لاقِي',recoveredMine:'استُعيدت',backToProfile:'عودة إلى حسابي',brandLoc:'إدلب، سوريا',homeHeroTitle:'ضاع منك غرض؟ أو لقيت شيئًا؟',homeHeroSub:'ابحث فورًا أو أنشئ بلاغًا مجانيًا في دقيقة',searchPh:'ابحث: هاتف، محفظة، مفاتيح...',ctaLostSub:'أنشئ بلاغ فقد',ctaFoundSub:'ساعد صاحبه',categories:'التصنيفات',showAll:'عرض الكل',showLess:'إظهار أقل',statsCat:'تصنيف',emptyHomeTitle:'لا توجد بلاغات هنا بعد',emptyHomeSub:'كن أول من يضيف بلاغًا مفقودًا أو موجودًا لمساعدة الآخرين.',emptyHomeCta:'أضف أول بلاغ',noMatchTitle:'لا توجد نتائج مطابقة',noMatchSub:'جرّب تغيير التصنيف أو كلمات البحث.',step1Sub:'وصف وصورة وموقع تقريبي',step2Sub:'محادثة آمنة داخل التطبيق',step3Sub:'تحقق من الملكية وأكّد',privacyStrip:'خصوصيتك محمية: لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',justNow:'الآن',minutesAgo:'قبل {n} دقيقة',hoursAgo:'قبل {n} ساعة',daysAgo:'قبل {n} يوم',yesterday:'أمس'},
-en:{dir:'ltr',brand:'LAQI',slogan:'LAQI… because every lost item has an owner searching for it',home:'Home',reports:'Reports',map:'Map',stories:'Success stories',chats:'Chats',notifications:'Notifications',favorites:'Favorites',profile:'My account',admin:'Admin',newReport:'New report',login:'Sign in',register:'Create account',logout:'Sign out',logoutAll:'Sign out everywhere',search:'Search for a lost or found item…',searchBtn:'Search',lost:'Lost',found:'Found',all:'All',nearMe:'Near me',latest:'Latest reports',viewAll:'View all',howTitle:'How LAQI works',how1:'Post a report',how1d:'Describe the lost or found item with a photo and approximate location.',how2:'Match & chat',how2d:'We suggest similar reports; chat internally without exposing your details.',how3:'Recover safely',how3d:'Verify ownership with private questions, then both sides confirm.',statsReports:'Reports',statsRecovered:'Recovered items',statsUsers:'Users',title:'Title',description:'Detailed description',category:'Category',color:'Color',brandName:'Brand',eventDate:'Date lost / found',governorate:'Governorate',area:'Area',photos:'Photos (up to 5, each ≤ 5MB)',extra:'Extra details (optional)',verifyQ:'Ownership verification questions (optional — shown to the claimant to answer)',pickLocation:'Pick the approximate location on the map',approxNote:'Coordinates are rounded before saving; your exact location is never stored.',submit:'Publish report',save:'Save',cancel:'Cancel',edit:'Edit',del:'Delete',close:'Close report',reopen:'Reopen',markRecovered:'Mark recovered',active:'Active',closed:'Closed',recovered:'Recovered',share:'Share',fav:'Save to favorites',unfav:'Remove from favorites',flag:'Report content',startChat:'Message the reporter',requestRecovery:'Request recovery',matches:'Possible matches',matchNote:'Similarity is a helpful suggestion only, not proof of ownership.',similarity:'Similarity',email:'Email',password:'Password',newPassword:'New password',name:'Name',bio:'Bio',avatar:'Profile photo',google:'Continue with Google',googleSoon:'Google sign-in is being enabled soon — please use email for now.',forgot:'Forgot password?',sendReset:'Send reset link',noAccount:'No account yet?',haveAccount:'Already have an account?',checkEmail:'Check your email to confirm your account, then sign in.',resetSent:'A password reset link was sent to your email.',welcome:'Welcome back',myReports:'My reports',filters:'Filters',from:'From date',to:'To date',type:'Type',apply:'Apply',reset:'Reset',noResults:'No matching results.',empty:'Nothing here yet.',loading:'Loading…',error:'Something went wrong',loginRequired:'Please sign in to continue.',offline:'You are offline — some features resume when connection returns.',setupTitle:'Supabase setup required',setupBody:'This deployment is not connected to a database yet. Create a Supabase project, run supabase/schema.sql in the SQL Editor, then fill SUPABASE_URL and SUPABASE_ANON_KEY in js/config.js. See docs/EXTERNAL-SETUP.md. We never show fake data.',send:'Send',typeMessage:'Type a message…',attachImage:'Attach image',noChats:'No chats yet. Start from a report page.',unread:'Unread',markAllRead:'Mark all read',recoveryTitle:'Recovery request',answers:'Answers to verification questions',message:'Message to the reporter',sendRequest:'Send request',accept:'Accept',reject:'Reject',confirmReceived:'I confirm recovery',pending:'Pending',accepted:'Accepted',rejected:'Rejected',completed:'Completed',cancelled:'Cancelled',incomingRequests:'Incoming recovery requests',myRequests:'My requests',storyTitle:'Share a success story',consent:'I explicitly consent to publishing my story after admin review.',submitStory:'Submit story',storyPending:'Your story was sent and will be published after admin approval.',users:'Users',suspend:'Suspend',activate:'Activate',suspended:'Suspended',flags:'Content flags',resolve:'Resolve',dismiss:'Dismiss',admins:'Admins',audit:'Audit log',addCategory:'Add category',addArea:'Add area',slug:'Slug',nameAr:'Arabic name',nameEn:'English name',icon:'Icon (symbol)',role:'Role',userId:'User ID (UUID)',add:'Add',remove:'Remove',distance:'away',km:'km',details:'Details',reportedOn:'Posted',confirmDelete:'Delete permanently? This cannot be undone.',savedOk:'Saved successfully.',deletedOk:'Deleted.',imageTooBig:'Image over 5MB or unsupported type.',maxPhotos:'Maximum 5 photos.',fillRequired:'Please fill required fields.',privacyNote:'We never show your email, phone, or exact location to other users.',session:'Session',published:'Published',approve:'Approve',rejectStory:'Reject',open:'Open',resolved:'Resolved',dismissed:'Dismissed',conversations:'Conversations',requests:'Recovery requests',lostCount:'Lost',foundCount:'Found',recoveredCount:'Recovered',flagReason:'Reason for flagging',flagSent:'Thanks, this will be reviewed.',ownReport:'This is your report',chatAbout:'Chat about',you:'You',setNewPassword:'Set a new password',updatePassword:'Update password',passwordUpdated:'Password updated.',heroSub:'A community service for lost & found — starting in Idlib, Syria, ready to expand everywhere.',ctaLost:'Lost item',ctaFound:'Found item',or:'or',ctaLostDesc:'Post a report and we will match it with found items',ctaFoundDesc:'Help its owner find it',matchBreakdown:'Similarity breakdown',catScore:'Category',descScore:'Description',locScore:'Location',colorScore:'Color',dateScore:'Date',brandScore:'Brand',editProfile:'Edit details',appearance:'Appearance',language:'Language',lightMode:'Light',darkMode:'Dark',activity:'My activity',accountSettings:'Account settings',support:'Support & contact',contactDeveloper:'Contact the developer',contactDeveloperSub:'WhatsApp · Facebook · Instagram',developerCredit:'Designed & developed by',whatsapp:'WhatsApp',facebook:'Facebook',instagram:'Instagram',telegram:'Telegram',privacyPolicy:'Privacy policy',verifiedEmail:'Verified email',memberSince:'Member since',chooseContact:'Choose how to reach us',developerRole:'Developer of the LAQI platform',recoveredMine:'Recovered',backToProfile:'Back to my account',brandLoc:'Idlib, Syria',homeHeroTitle:'Lost something? Or found an item?',homeHeroSub:'Search fast or post a free report in under a minute',searchPh:'Search: phone, wallet, keys...',ctaLostSub:'Report lost',ctaFoundSub:'Help return it',categories:'Categories',showAll:'Show all',showLess:'Show less',statsCat:'categories',emptyHomeTitle:'No reports yet',emptyHomeSub:'Be the first to post a lost or found item to help your community.',emptyHomeCta:'Post first report',noMatchTitle:'No matching reports',noMatchSub:'Try clearing filters or using a different keyword.',step1Sub:'Photo, notes & rough area',step2Sub:'Private in-app messaging',step3Sub:'Verify & confirm handover',privacyStrip:'Your privacy is protected: email, phone, and exact location are never shown.',justNow:'Just now',minutesAgo:'{n}m ago',hoursAgo:'{n}h ago',daysAgo:'{n}d ago',yesterday:'Yesterday'}
+ar:{dir:'rtl',brand:'لاقِي',slogan:'لاقِي... لأن لكل مفقود صاحبًا يبحث عنه',home:'الرئيسية',reports:'البلاغات',map:'الخريطة',stories:'قصص النجاح',chats:'المحادثات',notifications:'الإشعارات',favorites:'المفضلة',profile:'حسابي',admin:'الإدارة',newReport:'بلاغ جديد',login:'تسجيل الدخول',register:'إنشاء حساب',logout:'تسجيل الخروج',logoutAll:'الخروج من كل الأجهزة',search:'ابحث عن غرض مفقود أو موجود…',searchBtn:'بحث',lost:'مفقود',found:'موجود',all:'الكل',nearMe:'القريبة مني',latest:'أحدث البلاغات',viewAll:'عرض الكل',howTitle:'كيف يعمل لاقِي؟',how1:'أنشئ بلاغًا',how1d:'صِف الغرض المفقود أو الموجود مع صورة وموقع تقريبي.',how2:'طابِق وتواصل',how2d:'نقترح البلاغات المتشابهة وتتواصل داخليًا دون كشف بياناتك.',how3:'استعِد بأمان',how3d:'تحقق من الملكية بأسئلة خاصة ثم أكّد الاستعادة من الطرفين.',statsReports:'بلاغ',statsRecovered:'غرض مستعاد',statsUsers:'مستخدم',title:'العنوان',description:'الوصف التفصيلي',category:'التصنيف',color:'اللون',brandName:'العلامة التجارية',eventDate:'تاريخ الفقد / العثور',governorate:'المحافظة',area:'المنطقة',photos:'الصور (حتى 5، كل صورة ≤ 5MB)',extra:'بيانات إضافية (اختياري)',verifyQ:'أسئلة التحقق من الملكية (اختياري — لا تُعرض للعامة في التفاصيل؟ تُعرض للطالب ليجيب عنها)',pickLocation:'حدّد الموقع التقريبي على الخريطة',approxNote:'نقرّب الإحداثيات قبل الحفظ فلا يُحفظ موقعك الدقيق أبدًا.',submit:'نشر البلاغ',save:'حفظ',cancel:'إلغاء',edit:'تعديل',del:'حذف',close:'إغلاق البلاغ',reopen:'إعادة فتح',markRecovered:'تعليم كمستعاد',active:'نشط',closed:'مغلق',recovered:'مستعاد',share:'مشاركة',fav:'حفظ في المفضلة',unfav:'إزالة من المفضلة',flag:'إبلاغ عن محتوى',startChat:'مراسلة صاحب البلاغ',requestRecovery:'طلب استعادة',matches:'بلاغات محتملة المطابقة',matchNote:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية.',similarity:'التشابه',email:'البريد الإلكتروني',password:'كلمة المرور',newPassword:'كلمة المرور الجديدة',name:'الاسم',bio:'نبذة',avatar:'الصورة الشخصية',google:'المتابعة عبر Google',googleSoon:'تسجيل الدخول عبر Google قيد التفعيل قريبًا — استخدم البريد الإلكتروني حاليًا.',forgot:'نسيت كلمة المرور؟',sendReset:'إرسال رابط الاستعادة',noAccount:'ليس لديك حساب؟',haveAccount:'لديك حساب؟',checkEmail:'تحقق من بريدك لتفعيل الحساب ثم سجّل الدخول.',resetSent:'أُرسل رابط استعادة كلمة المرور إلى بريدك.',welcome:'مرحبًا بعودتك',myReports:'بلاغاتي',filters:'تصفية',from:'من تاريخ',to:'إلى تاريخ',type:'النوع',apply:'تطبيق',reset:'تصفير',noResults:'لا نتائج مطابقة.',empty:'لا شيء هنا بعد.',loading:'جارٍ التحميل…',error:'حدث خطأ',loginRequired:'سجّل الدخول للمتابعة.',offline:'أنت غير متصل بالإنترنت — ستعمل بعض الميزات عند عودة الاتصال.',setupTitle:'إعداد Supabase مطلوب',setupBody:'لم يُربط المشروع بعد بقاعدة بيانات. أنشئ مشروع Supabase، شغّل supabase/schema.sql في SQL Editor، ثم املأ SUPABASE_URL و SUPABASE_ANON_KEY في js/config.js. التفاصيل في docs/EXTERNAL-SETUP.md. لا نعرض بيانات وهمية.',send:'إرسال',typeMessage:'اكتب رسالة…',attachImage:'إرفاق صورة',noChats:'لا محادثات بعد. ابدأ من صفحة بلاغ.',unread:'غير مقروء',markAllRead:'تعليم الكل كمقروء',recoveryTitle:'طلب استعادة',answers:'إجابات أسئلة التحقق',message:'رسالة لصاحب البلاغ',sendRequest:'إرسال الطلب',accept:'قبول',reject:'رفض',confirmReceived:'أؤكد الاستعادة',pending:'قيد الانتظار',accepted:'مقبول',rejected:'مرفوض',completed:'مكتمل',cancelled:'ملغي',incomingRequests:'طلبات استعادة واردة',myRequests:'طلباتي',storyTitle:'شارك قصة نجاح',consent:'أوافق صراحة على نشر قصتي بعد مراجعة الإدارة.',submitStory:'إرسال القصة',storyPending:'أُرسلت قصتك وستُنشر بعد موافقة الإدارة.',users:'المستخدمون',suspend:'إيقاف',activate:'تفعيل',suspended:'موقوف',flags:'بلاغات المحتوى',resolve:'حلّ',dismiss:'تجاهل',admins:'المشرفون',audit:'سجل العمليات',addCategory:'إضافة تصنيف',addArea:'إضافة منطقة',slug:'المعرّف (slug)',nameAr:'الاسم بالعربية',nameEn:'الاسم بالإنجليزية',icon:'أيقونة (رمز)',role:'الدور',userId:'معرّف المستخدم (UUID)',add:'إضافة',remove:'إزالة',distance:'يبعد',km:'كم',details:'التفاصيل',reportedOn:'نُشر',confirmDelete:'حذف نهائي؟ لا يمكن التراجع.',savedOk:'تم الحفظ بنجاح.',deletedOk:'تم الحذف.',imageTooBig:'صورة أكبر من 5MB أو نوع غير مدعوم.',maxPhotos:'الحد الأقصى 5 صور.',fillRequired:'املأ الحقول المطلوبة.',privacyNote:'لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',session:'الجلسة',published:'منشورة',approve:'اعتماد',rejectStory:'رفض',open:'مفتوح',resolved:'محلول',dismissed:'متجاهل',conversations:'المحادثات',requests:'طلبات الاستعادة',lostCount:'مفقودة',foundCount:'موجودة',recoveredCount:'مستعادة',flagReason:'سبب الإبلاغ',flagSent:'شكرًا، سيُراجع البلاغ.',ownReport:'هذا بلاغك',chatAbout:'محادثة حول',you:'أنت',setNewPassword:'تعيين كلمة مرور جديدة',updatePassword:'تحديث كلمة المرور',passwordUpdated:'حُدّثت كلمة المرور.',heroSub:'منصة خدمية للمفقودات والموجودات — تبدأ في إدلب، سوريا، وقابلة للتوسع لكل المناطق والدول.',ctaLost:'فقدت شيئًا',ctaFound:'وجدت شيئًا',or:'أو',ctaLostDesc:'انشر بلاغًا وسنطابقه مع الموجودات',ctaFoundDesc:'ساعد صاحبها بالعثور عليها',matchBreakdown:'تفصيل التشابه',catScore:'التصنيف',descScore:'الوصف',locScore:'الموقع',colorScore:'اللون',dateScore:'التاريخ',brandScore:'العلامة',editProfile:'تعديل البيانات',appearance:'المظهر',language:'اللغة',lightMode:'فاتح',darkMode:'داكن',activity:'نشاطي',accountSettings:'إعدادات الحساب',support:'الدعم والتواصل',contactDeveloper:'التواصل مع المطوّر',contactDeveloperSub:'واتساب · فيسبوك · إنستغرام',developerCredit:'برمجة وتطوير',whatsapp:'واتساب',facebook:'فيسبوك',instagram:'إنستغرام',telegram:'تيليغرام',privacyPolicy:'سياسة الخصوصية',verifiedEmail:'بريد مفعّل',memberSince:'عضو منذ',chooseContact:'اختر وسيلة التواصل المناسبة',developerRole:'مطوّر منصة لاقِي',recoveredMine:'استُعيدت',backToProfile:'عودة إلى حسابي',brandLoc:'إدلب، سوريا',homeHeroTitle:'ضاع منك غرض؟ أو لقيت شيئًا؟',homeHeroSub:'ابحث فورًا أو أنشئ بلاغًا مجانيًا في دقيقة',searchPh:'ابحث: هاتف، محفظة، مفاتيح...',ctaLostSub:'أنشئ بلاغ فقد',ctaFoundSub:'ساعد صاحبه',categories:'التصنيفات',showAll:'عرض الكل',showLess:'إظهار أقل',statsCat:'تصنيف',emptyHomeTitle:'لا توجد بلاغات هنا بعد',emptyHomeSub:'كن أول من يضيف بلاغًا مفقودًا أو موجودًا لمساعدة الآخرين.',emptyHomeCta:'أضف أول بلاغ',noMatchTitle:'لا توجد نتائج مطابقة',noMatchSub:'جرّب تغيير التصنيف أو كلمات البحث.',step1Sub:'وصف وصورة وموقع تقريبي',step2Sub:'محادثة آمنة داخل التطبيق',step3Sub:'تحقق من الملكية وأكّد',privacyStrip:'خصوصيتك محمية: لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',justNow:'الآن',minutesAgo:'قبل {n} دقيقة',hoursAgo:'قبل {n} ساعة',daysAgo:'قبل {n} يوم',yesterday:'أمس',adminPanelSub:'إدارة المستخدمين والبلاغات والمحتوى من مكان واحد',searchUsers:'ابحث بالاسم أو المحافظة أو المنطقة…',editUser:'تعديل المستخدم',activeAccount:'نشط',makeAdmin:'ترقية لمشرف',removeAdminRole:'إزالة الإشراف',confirmSuspend:'إيقاف هذا المستخدم؟ لن يتمكن من استخدام حسابه حتى إعادة تفعيله.',confirmMakeAdmin:'ترقية هذا المستخدم إلى مشرف؟',confirmRemoveAdmin:'إزالة صلاحية الإشراف عن هذا المستخدم؟',noUsersFound:'لا مستخدمين مطابقين لبحثك.'},
+en:{dir:'ltr',brand:'LAQI',slogan:'LAQI… because every lost item has an owner searching for it',home:'Home',reports:'Reports',map:'Map',stories:'Success stories',chats:'Chats',notifications:'Notifications',favorites:'Favorites',profile:'My account',admin:'Admin',newReport:'New report',login:'Sign in',register:'Create account',logout:'Sign out',logoutAll:'Sign out everywhere',search:'Search for a lost or found item…',searchBtn:'Search',lost:'Lost',found:'Found',all:'All',nearMe:'Near me',latest:'Latest reports',viewAll:'View all',howTitle:'How LAQI works',how1:'Post a report',how1d:'Describe the lost or found item with a photo and approximate location.',how2:'Match & chat',how2d:'We suggest similar reports; chat internally without exposing your details.',how3:'Recover safely',how3d:'Verify ownership with private questions, then both sides confirm.',statsReports:'Reports',statsRecovered:'Recovered items',statsUsers:'Users',title:'Title',description:'Detailed description',category:'Category',color:'Color',brandName:'Brand',eventDate:'Date lost / found',governorate:'Governorate',area:'Area',photos:'Photos (up to 5, each ≤ 5MB)',extra:'Extra details (optional)',verifyQ:'Ownership verification questions (optional — shown to the claimant to answer)',pickLocation:'Pick the approximate location on the map',approxNote:'Coordinates are rounded before saving; your exact location is never stored.',submit:'Publish report',save:'Save',cancel:'Cancel',edit:'Edit',del:'Delete',close:'Close report',reopen:'Reopen',markRecovered:'Mark recovered',active:'Active',closed:'Closed',recovered:'Recovered',share:'Share',fav:'Save to favorites',unfav:'Remove from favorites',flag:'Report content',startChat:'Message the reporter',requestRecovery:'Request recovery',matches:'Possible matches',matchNote:'Similarity is a helpful suggestion only, not proof of ownership.',similarity:'Similarity',email:'Email',password:'Password',newPassword:'New password',name:'Name',bio:'Bio',avatar:'Profile photo',google:'Continue with Google',googleSoon:'Google sign-in is being enabled soon — please use email for now.',forgot:'Forgot password?',sendReset:'Send reset link',noAccount:'No account yet?',haveAccount:'Already have an account?',checkEmail:'Check your email to confirm your account, then sign in.',resetSent:'A password reset link was sent to your email.',welcome:'Welcome back',myReports:'My reports',filters:'Filters',from:'From date',to:'To date',type:'Type',apply:'Apply',reset:'Reset',noResults:'No matching results.',empty:'Nothing here yet.',loading:'Loading…',error:'Something went wrong',loginRequired:'Please sign in to continue.',offline:'You are offline — some features resume when connection returns.',setupTitle:'Supabase setup required',setupBody:'This deployment is not connected to a database yet. Create a Supabase project, run supabase/schema.sql in the SQL Editor, then fill SUPABASE_URL and SUPABASE_ANON_KEY in js/config.js. See docs/EXTERNAL-SETUP.md. We never show fake data.',send:'Send',typeMessage:'Type a message…',attachImage:'Attach image',noChats:'No chats yet. Start from a report page.',unread:'Unread',markAllRead:'Mark all read',recoveryTitle:'Recovery request',answers:'Answers to verification questions',message:'Message to the reporter',sendRequest:'Send request',accept:'Accept',reject:'Reject',confirmReceived:'I confirm recovery',pending:'Pending',accepted:'Accepted',rejected:'Rejected',completed:'Completed',cancelled:'Cancelled',incomingRequests:'Incoming recovery requests',myRequests:'My requests',storyTitle:'Share a success story',consent:'I explicitly consent to publishing my story after admin review.',submitStory:'Submit story',storyPending:'Your story was sent and will be published after admin approval.',users:'Users',suspend:'Suspend',activate:'Activate',suspended:'Suspended',flags:'Content flags',resolve:'Resolve',dismiss:'Dismiss',admins:'Admins',audit:'Audit log',addCategory:'Add category',addArea:'Add area',slug:'Slug',nameAr:'Arabic name',nameEn:'English name',icon:'Icon (symbol)',role:'Role',userId:'User ID (UUID)',add:'Add',remove:'Remove',distance:'away',km:'km',details:'Details',reportedOn:'Posted',confirmDelete:'Delete permanently? This cannot be undone.',savedOk:'Saved successfully.',deletedOk:'Deleted.',imageTooBig:'Image over 5MB or unsupported type.',maxPhotos:'Maximum 5 photos.',fillRequired:'Please fill required fields.',privacyNote:'We never show your email, phone, or exact location to other users.',session:'Session',published:'Published',approve:'Approve',rejectStory:'Reject',open:'Open',resolved:'Resolved',dismissed:'Dismissed',conversations:'Conversations',requests:'Recovery requests',lostCount:'Lost',foundCount:'Found',recoveredCount:'Recovered',flagReason:'Reason for flagging',flagSent:'Thanks, this will be reviewed.',ownReport:'This is your report',chatAbout:'Chat about',you:'You',setNewPassword:'Set a new password',updatePassword:'Update password',passwordUpdated:'Password updated.',heroSub:'A community service for lost & found — starting in Idlib, Syria, ready to expand everywhere.',ctaLost:'Lost item',ctaFound:'Found item',or:'or',ctaLostDesc:'Post a report and we will match it with found items',ctaFoundDesc:'Help its owner find it',matchBreakdown:'Similarity breakdown',catScore:'Category',descScore:'Description',locScore:'Location',colorScore:'Color',dateScore:'Date',brandScore:'Brand',editProfile:'Edit details',appearance:'Appearance',language:'Language',lightMode:'Light',darkMode:'Dark',activity:'My activity',accountSettings:'Account settings',support:'Support & contact',contactDeveloper:'Contact the developer',contactDeveloperSub:'WhatsApp · Facebook · Instagram',developerCredit:'Designed & developed by',whatsapp:'WhatsApp',facebook:'Facebook',instagram:'Instagram',telegram:'Telegram',privacyPolicy:'Privacy policy',verifiedEmail:'Verified email',memberSince:'Member since',chooseContact:'Choose how to reach us',developerRole:'Developer of the LAQI platform',recoveredMine:'Recovered',backToProfile:'Back to my account',brandLoc:'Idlib, Syria',homeHeroTitle:'Lost something? Or found an item?',homeHeroSub:'Search fast or post a free report in under a minute',searchPh:'Search: phone, wallet, keys...',ctaLostSub:'Report lost',ctaFoundSub:'Help return it',categories:'Categories',showAll:'Show all',showLess:'Show less',statsCat:'categories',emptyHomeTitle:'No reports yet',emptyHomeSub:'Be the first to post a lost or found item to help your community.',emptyHomeCta:'Post first report',noMatchTitle:'No matching reports',noMatchSub:'Try clearing filters or using a different keyword.',step1Sub:'Photo, notes & rough area',step2Sub:'Private in-app messaging',step3Sub:'Verify & confirm handover',privacyStrip:'Your privacy is protected: email, phone, and exact location are never shown.',justNow:'Just now',minutesAgo:'{n}m ago',hoursAgo:'{n}h ago',daysAgo:'{n}d ago',yesterday:'Yesterday',adminPanelSub:'Manage users, reports, and content in one place',searchUsers:'Search by name, governorate, or area…',editUser:'Edit user',activeAccount:'Active',makeAdmin:'Make admin',removeAdminRole:'Remove admin',confirmSuspend:'Suspend this user? They will not be able to use their account until reactivated.',confirmMakeAdmin:'Promote this user to admin?',confirmRemoveAdmin:'Remove admin access from this user?',noUsersFound:'No users match your search.'}
 };
 let lang = localStorage.getItem('laqi_lang') || (window.LAQI_CONFIG && window.LAQI_CONFIG.DEFAULT_LANG) || 'ar';
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.ar[k] || k;
@@ -1018,12 +1018,13 @@ async function audit(action,targetType,targetId,details){
   await sb.from('audit_logs').insert({admin_id:user.id,action,target_type:targetType,
     target_id:String(targetId||''),details:details||{}});
 }
+let adminUserQuery='';
 async function pageAdmin(){
   if(!requireAuth()) return;
   if(!adminRole){ toast(t('error'),'error'); location.hash='#/'; return; }
   loading();
   const cnt=async(q)=>{const {count}=await q; return count||0;};
-  const [users,repTotal,lost,found,recovered,convs,reqs,flags,stories,allReports,profiles,flagRows,storyRows,admins,logs]=await Promise.all([
+  const [users,repTotal,lost,found,recovered,convs,reqs,flags,stories,allReports,profiles,flagRows,storyRows,admins,logs,reportOwners]=await Promise.all([
     cnt(sb.from('profiles').select('*',{count:'exact',head:true})),
     cnt(sb.from('reports').select('*',{count:'exact',head:true})),
     cnt(sb.from('reports').select('*',{count:'exact',head:true}).eq('type','lost')),
@@ -1034,93 +1035,294 @@ async function pageAdmin(){
     cnt(sb.from('reports_flags').select('*',{count:'exact',head:true}).eq('status','open')),
     cnt(sb.from('success_stories').select('*',{count:'exact',head:true}).eq('status','pending')),
     sb.from('reports').select('*').order('created_at',{ascending:false}).limit(50),
-    sb.from('profiles').select('*').order('created_at',{ascending:false}).limit(100),
+    sb.from('profiles').select('*').order('created_at',{ascending:false}).limit(200),
     sb.from('reports_flags').select('*,reports(title)').order('created_at',{ascending:false}).limit(50),
     sb.from('success_stories').select('*').order('created_at',{ascending:false}).limit(50),
     sb.from('admin_roles').select('*'),
-    sb.from('audit_logs').select('*').order('created_at',{ascending:false}).limit(50)]);
-  const stat=(v,l)=>`<div class="card stat-card"><strong>${v}</strong><span>${l}</span></div>`;
-  $('#app').innerHTML=`<section class="container page"><h1>${t('admin')}</h1>
-    <div class="stats-grid">${stat(users,t('users'))}${stat(repTotal,t('reports'))}${stat(lost,t('lostCount'))}
-    ${stat(found,t('foundCount'))}${stat(recovered,t('recoveredCount'))}${stat(convs,t('conversations'))}
-    ${stat(reqs,t('requests'))}${stat(flags,t('flags'))}${stat(stories,t('stories'))}</div>
+    sb.from('audit_logs').select('*').order('created_at',{ascending:false}).limit(50),
+    sb.from('reports').select('user_id').limit(10000)]);
+  const profileRows=profiles.data||[];
+  const adminMap=new Map((admins.data||[]).map(a=>[a.user_id,a.role]));
+  const profileMap=new Map(profileRows.map(p=>[p.id,p]));
+  const reportCounts=new Map();
+  (reportOwners.data||[]).forEach(r=>reportCounts.set(r.user_id,(reportCounts.get(r.user_id)||0)+1));
+  const avatarOf=(p,cls='')=>p?.avatar_url
+    ? `<img class="avatar ${cls}" src="${esc(p.avatar_url)}" alt="">`
+    : `<span class="avatar ${cls} placeholder">${esc(((p?.display_name||'؟').trim()||'؟')[0])}</span>`;
+  const roleBadge=p=>{ const r=adminMap.get(p.id); if(!r) return '';
+    return `<span class="badge ${r==='superadmin'?'badge-super':'badge-admin'}">${icon('shield')} ${esc(r)}</span>`; };
+  const placeOf=p=>[p.governorate,p.area_id?areaName(p.area_id):''].filter(Boolean).join(' — ');
+  const stat=(v,l,ic,cls='')=>`<div class="card admin-stat ${cls}"><span class="admin-stat-ic">${icon(ic)}</span><strong>${v}</strong><span>${l}</span></div>`;
+  const sectionHead=(title,sub='')=>`<div class="section-head admin-section-head"><h2>${title}</h2>${sub?`<span class="admin-section-sub">${sub}</span>`:''}</div>`;
 
-    <h2>${t('users')}</h2><div class="table-wrap"><table class="table">
-      <tr><th>${t('name')}</th><th>${t('governorate')}</th><th>${t('reportedOn')}</th><th></th></tr>
-      ${(profiles.data||[]).map(p=>`<tr><td>${esc(p.display_name||'')} ${p.is_suspended?`<span class="badge lost">${t('suspended')}</span>`:''}<br><small class="muted">${p.id}</small></td>
-        <td>${esc(p.governorate||'')}</td><td>${fmtDate(p.created_at)}</td>
-        <td>${p.id!==user.id?`<button class="btn sm ${p.is_suspended?'primary':'danger'}" data-suspend="${p.id}" data-val="${p.is_suspended?'0':'1'}">${p.is_suspended?t('activate'):t('suspend')}</button>`:''}</td></tr>`).join('')}
-    </table></div>
+  const userRow=p=>{
+    const isSelf=p.id===user.id, role=adminMap.get(p.id);
+    const place=placeOf(p);
+    return `<article class="admin-user ${p.is_suspended?'is-suspended':''}">
+      <div class="admin-user-main">
+        ${avatarOf(p)}
+        <div class="admin-user-info">
+          <div class="admin-user-name"><strong>${esc(p.display_name||t('users'))}</strong>
+            ${isSelf?`<span class="badge badge-you">${t('you')}</span>`:''}
+            ${roleBadge(p)}
+            ${p.is_suspended?`<span class="badge lost">${t('suspended')}</span>`:`<span class="badge found">${t('activeAccount')}</span>`}
+          </div>
+          <p class="admin-meta">
+            ${place?`<span>${icon('pin')} ${esc(place)}</span>`:''}
+            <span>${icon('calendar')} ${t('memberSince')} ${fmtDate(p.created_at)}</span>
+            <span>${icon('list')} ${reportCounts.get(p.id)||0} ${t('statsReports')}</span>
+          </p>
+          ${p.bio?`<p class="admin-user-bio">${esc(p.bio)}</p>`:''}
+          <small class="admin-id" dir="ltr">${p.id}</small>
+        </div>
+      </div>
+      <div class="admin-user-actions">
+        <button class="btn sm ghost" data-edit-user="${p.id}">${icon('edit')} ${t('editUser')}</button>
+        ${!isSelf?`<button class="btn sm ${p.is_suspended?'primary':'danger-outline'}" data-suspend="${p.id}" data-val="${p.is_suspended?'0':'1'}">${p.is_suspended?t('activate'):t('suspend')}</button>`:''}
+        ${adminRole==='superadmin'&&!isSelf?(role
+          ? `<button class="btn sm ghost" data-role-remove="${p.id}">${icon('shield')} ${t('removeAdminRole')}</button>`
+          : `<button class="btn sm amber" data-role-add="${p.id}">${icon('shield')} ${t('makeAdmin')}</button>`):''}
+      </div>
+    </article>`;
+  };
+  const renderUsers=()=>{
+    const q=adminUserQuery.trim().toLowerCase();
+    const rows=profileRows.filter(p=>!q||[p.display_name,p.governorate,placeOf(p),p.id]
+      .some(v=>String(v||'').toLowerCase().includes(q)));
+    const list=$('#adminUserList'); if(!list) return;
+    list.innerHTML=rows.length?rows.map(userRow).join(''):emptyState(t('noUsersFound'));
+    const c=$('#adminUserCount'); if(c) c.textContent=`${rows.length} / ${profileRows.length}`;
+    bindUserActions();
+  };
 
-    <h2>${t('reports')}</h2><div class="table-wrap"><table class="table">
-      <tr><th>${t('title')}</th><th>${t('type')}</th><th>${t('area')}</th><th></th></tr>
-      ${(allReports.data||[]).map(r=>`<tr><td><a href="#/report/${r.id}">${esc(r.title)}</a> ${statusBadge(r)}</td>
-        <td>${t(r.type)}</td><td>${esc(r.governorate||'')}</td>
-        <td class="row gap">${r.status==='active'?`<button class="btn sm ghost" data-close-report="${r.id}">${t('close')}</button>`:''}
-        <button class="btn sm danger" data-del-report="${r.id}">${t('del')}</button></td></tr>`).join('')}
-    </table></div>
-
-    <h2>${t('flags')}</h2>
-    ${(flagRows.data||[]).length?flagRows.data.map(f=>`<div class="card pad">
-      <a href="#/report/${f.report_id}"><strong>${esc(f.reports?.title||'')}</strong></a>
-      <span class="badge">${t(f.status)}</span><p>${esc(f.reason)}</p>
-      ${f.status==='open'?`<div class="row gap">
-        <button class="btn sm primary" data-flag="${f.id}" data-act="resolved">${t('resolve')}</button>
-        <button class="btn sm ghost" data-flag="${f.id}" data-act="dismissed">${t('dismiss')}</button>
-        <button class="btn sm danger" data-flag-del="${f.report_id}" data-flag-id="${f.id}">${t('del')}</button></div>`:''}
-    </div>`).join(''):emptyState()}
-
-    <h2>${t('stories')}</h2>
-    ${(storyRows.data||[]).length?storyRows.data.map(s=>`<div class="card pad">
-      <strong>${esc(s.title)}</strong> <span class="badge">${t(s.status==='published'?'published':s.status)}</span>
-      <p>${esc(s.body)}</p>
-      ${s.status==='pending'?`<div class="row gap">
-        <button class="btn sm primary" data-story="${s.id}" data-act="published">${t('approve')}</button>
-        <button class="btn sm danger" data-story="${s.id}" data-act="rejected">${t('rejectStory')}</button></div>`:''}
-    </div>`).join(''):emptyState()}
-
-    <h2>${t('category')} / ${t('area')}</h2>
-    <div class="form-grid">
-      <form id="catForm" class="card pad"><h3>${t('addCategory')}</h3>
-        <div class="field"><label>${t('slug')}</label><input name="slug" required pattern="[a-z0-9-]+"></div>
-        <div class="field"><label>${t('nameAr')}</label><input name="name_ar" required></div>
-        <div class="field"><label>${t('nameEn')}</label><input name="name_en" required></div>
-        <div class="field"><label>${t('icon')}</label><input name="icon" maxlength="4" placeholder=""></div>
-        <button class="btn primary">${t('add')}</button>
-        <div class="chips mt">${categories.map(c=>`<span class="chip">${esc(c.name_ar)}
-          <button type="button" class="chip-x" data-del-cat="${c.id}" title="${t('del')}">✕</button></span>`).join('')}</div>
-      </form>
-      <form id="areaForm" class="card pad"><h3>${t('addArea')}</h3>
-        <div class="field"><label>${t('governorate')}</label><input name="governorate" required></div>
-        <div class="field"><label>${t('nameAr')}</label><input name="name_ar" required></div>
-        <div class="field"><label>${t('nameEn')}</label><input name="name_en"></div>
-        <button class="btn primary">${t('add')}</button>
-        <div class="chips mt">${areas.map(a=>`<span class="chip">${esc(a.name_ar)} — ${esc(a.governorate)}
-          <button type="button" class="chip-x" data-del-area="${a.id}" title="${t('del')}">✕</button></span>`).join('')}</div>
-      </form>
+  $('#app').innerHTML=`<section class="container page admin-page">
+    <div class="admin-hero">
+      <span class="admin-hero-ic">${icon('shield')}</span>
+      <div class="admin-hero-txt"><h1>${t('admin')}</h1><p>${t('adminPanelSub')}</p></div>
+      <span class="badge badge-super admin-hero-role">${esc(adminRole)}</span>
+    </div>
+    <div class="admin-stats">
+      ${stat(users,t('users'),'user')}${stat(repTotal,t('reports'),'list')}
+      ${stat(lost,t('lostCount'),'searchX','is-lost')}${stat(found,t('foundCount'),'pinCheck','is-found')}
+      ${stat(recovered,t('recoveredCount'),'check','is-gold')}${stat(convs,t('conversations'),'chat')}
+      ${stat(reqs,t('requests'),'hand')}${stat(flags,t('flags'),'flag','is-lost')}
+      ${stat(stories,t('stories'),'heart','is-gold')}
     </div>
 
-    ${adminRole==='superadmin'?`<h2>${t('admins')}</h2>
-    <div class="card pad">${(admins.data||[]).map(a=>`<div class="row between">
-      <span><small>${a.user_id}</small> <span class="badge found">${esc(a.role)}</span></span>
-      ${a.user_id!==user.id?`<button class="btn sm danger" data-del-admin="${a.user_id}">${t('remove')}</button>`:''}</div>`).join('')}
-      <form id="adminForm" class="mt"><div class="form-grid">
-        <div class="field"><label>${t('userId')}</label><input name="user_id" required></div>
-        <div class="field"><label>${t('role')}</label><select name="role">
-          <option value="admin">admin</option><option value="superadmin">superadmin</option></select></div></div>
-        <button class="btn primary">${t('add')}</button></form></div>`:''}
+    <section class="admin-section" id="adminUsersSection">
+      ${sectionHead(t('users'),`<span id="adminUserCount"></span>`)}
+      <div class="admin-search">${icon('search')}
+        <input id="adminUserSearch" type="search" value="${esc(adminUserQuery)}" placeholder="${t('searchUsers')}" autocomplete="off">
+      </div>
+      <div class="admin-user-list" id="adminUserList"></div>
+    </section>
 
-    <h2>${t('audit')}</h2><div class="table-wrap"><table class="table">
-      <tr><th>${t('reportedOn')}</th><th>Action</th><th>Target</th></tr>
-      ${(logs.data||[]).map(l=>`<tr><td>${fmtDate(l.created_at)}</td><td>${esc(l.action)}</td>
-        <td>${esc(l.target_type||'')} <small class="muted">${esc(l.target_id||'')}</small></td></tr>`).join('')}
-    </table></div>
+    <section class="admin-section">
+      ${sectionHead(t('reports'))}
+      <div class="admin-list">
+      ${(allReports.data||[]).length?(allReports.data||[]).map(r=>`<article class="card admin-item">
+        <div class="admin-item-main">
+          <a class="admin-item-title" href="#/report/${r.id}">${esc(r.title)}</a>
+          <span class="admin-badges">${typeBadge(r)}${statusBadge(r)}</span>
+          <p class="admin-meta">
+            <span>${icon('pin')} ${esc([r.governorate,r.area_id?areaName(r.area_id):''].filter(Boolean).join(' — ')||'—')}</span>
+            <span>${icon('calendar')} ${fmtDate(r.created_at)}</span>
+            ${profileMap.get(r.user_id)?`<span>${icon('user')} ${esc(profileMap.get(r.user_id).display_name||'')}</span>`:''}
+          </p>
+        </div>
+        <div class="admin-item-actions">
+          ${r.status==='active'?`<button class="btn sm ghost" data-close-report="${r.id}">${t('close')}</button>`:''}
+          <button class="btn sm danger-outline" data-del-report="${r.id}">${t('del')}</button>
+        </div></article>`).join(''):emptyState()}
+      </div>
+    </section>
+
+    <section class="admin-section">
+      ${sectionHead(t('flags'))}
+      <div class="admin-list">
+      ${(flagRows.data||[]).length?flagRows.data.map(f=>`<article class="card admin-item">
+        <div class="admin-item-main">
+          <a class="admin-item-title" href="#/report/${f.report_id}">${esc(f.reports?.title||'')}</a>
+          <span class="admin-badges"><span class="badge status-${f.status}">${t(f.status)}</span></span>
+          <p>${esc(f.reason)}</p>
+          <p class="admin-meta"><span>${icon('calendar')} ${fmtDate(f.created_at)}</span></p>
+        </div>
+        ${f.status==='open'?`<div class="admin-item-actions">
+          <button class="btn sm primary" data-flag="${f.id}" data-act="resolved">${t('resolve')}</button>
+          <button class="btn sm ghost" data-flag="${f.id}" data-act="dismissed">${t('dismiss')}</button>
+          <button class="btn sm danger-outline" data-flag-del="${f.report_id}" data-flag-id="${f.id}">${t('del')}</button>
+        </div>`:''}</article>`).join(''):emptyState()}
+      </div>
+    </section>
+
+    <section class="admin-section">
+      ${sectionHead(t('stories'))}
+      <div class="admin-list">
+      ${(storyRows.data||[]).length?storyRows.data.map(s=>`<article class="card admin-item">
+        <div class="admin-item-main">
+          <strong class="admin-item-title">${esc(s.title)}</strong>
+          <span class="admin-badges"><span class="badge status-${s.status}">${t(s.status==='published'?'published':s.status)}</span></span>
+          <p>${esc(s.body)}</p>
+          <p class="admin-meta"><span>${icon('calendar')} ${fmtDate(s.created_at)}</span></p>
+        </div>
+        ${s.status==='pending'?`<div class="admin-item-actions">
+          <button class="btn sm primary" data-story="${s.id}" data-act="published">${t('approve')}</button>
+          <button class="btn sm danger-outline" data-story="${s.id}" data-act="rejected">${t('rejectStory')}</button>
+        </div>`:''}</article>`).join(''):emptyState()}
+      </div>
+    </section>
+
+    <section class="admin-section">
+      ${sectionHead(t('category')+' / '+t('area'))}
+      <div class="form-grid admin-forms">
+        <form id="catForm" class="card pad admin-form"><h3>${t('addCategory')}</h3>
+          <div class="field"><label>${t('slug')}</label><input name="slug" required pattern="[a-z0-9-]+"></div>
+          <div class="field"><label>${t('nameAr')}</label><input name="name_ar" required></div>
+          <div class="field"><label>${t('nameEn')}</label><input name="name_en" required></div>
+          <div class="field"><label>${t('icon')}</label><input name="icon" maxlength="4" placeholder=""></div>
+          <button class="btn primary">${t('add')}</button>
+          <div class="chips mt">${categories.map(c=>`<span class="chip">${esc(lang==='ar'?c.name_ar:c.name_en)}
+            <button type="button" class="chip-x" data-del-cat="${c.id}" title="${t('del')}">✕</button></span>`).join('')}</div>
+        </form>
+        <form id="areaForm" class="card pad admin-form"><h3>${t('addArea')}</h3>
+          <div class="field"><label>${t('governorate')}</label><input name="governorate" required></div>
+          <div class="field"><label>${t('nameAr')}</label><input name="name_ar" required></div>
+          <div class="field"><label>${t('nameEn')}</label><input name="name_en"></div>
+          <button class="btn primary">${t('add')}</button>
+          <div class="chips mt">${areas.map(a=>`<span class="chip">${esc(lang==='ar'?a.name_ar:a.name_en)} — ${esc(a.governorate)}
+            <button type="button" class="chip-x" data-del-area="${a.id}" title="${t('del')}">✕</button></span>`).join('')}</div>
+        </form>
+      </div>
+    </section>
+
+    ${adminRole==='superadmin'?`<section class="admin-section">
+      ${sectionHead(t('admins'))}
+      <div class="card pad admin-form">
+        <div class="admin-list">
+        ${(admins.data||[]).map(a=>{ const p=profileMap.get(a.user_id); return `<div class="admin-admin-row">
+          ${p?avatarOf(p,'sm'):`<span class="avatar sm placeholder">؟</span>`}
+          <div class="admin-user-info"><strong>${esc(p?.display_name||t('users'))}</strong>
+            <small class="admin-id" dir="ltr">${a.user_id}</small></div>
+          <span class="badge ${a.role==='superadmin'?'badge-super':'badge-admin'}">${icon('shield')} ${esc(a.role)}</span>
+          ${a.user_id!==user.id?`<button class="btn sm danger-outline" data-del-admin="${a.user_id}">${t('remove')}</button>`:''}
+        </div>`;}).join('')}
+        </div>
+        <form id="adminForm" class="mt"><div class="form-grid">
+          <div class="field"><label>${t('userId')}</label><input name="user_id" required dir="ltr"></div>
+          <div class="field"><label>${t('role')}</label><select name="role">
+            <option value="admin">admin</option><option value="superadmin">superadmin</option></select></div></div>
+          <button class="btn primary">${t('add')}</button></form>
+      </div>
+    </section>`:''}
+
+    <section class="admin-section">
+      ${sectionHead(t('audit'))}
+      <div class="admin-list">
+      ${(logs.data||[]).length?(logs.data||[]).map(l=>`<article class="card admin-audit-row">
+        <span class="admin-audit-ic">${icon('list')}</span>
+        <div class="admin-user-info"><strong dir="ltr">${esc(l.action)}</strong>
+          <small class="admin-id">${esc(l.target_type||'')} · <span dir="ltr">${esc(l.target_id||'')}</span></small></div>
+        <span class="admin-audit-date">${fmtDate(l.created_at)}</span>
+      </article>`).join(''):emptyState()}
+      </div>
+    </section>
   </section>`;
-  const act=(sel,fn)=>$$(sel).forEach(b=>b.addEventListener('click',()=>fn(b).catch(fail)));
-  act('[data-suspend]',async b=>{ const v=b.dataset.val==='1';
-    const {error}=await sb.from('profiles').update({is_suspended:v}).eq('id',b.dataset.suspend);
-    if(error)throw error; await audit(v?'suspend_user':'activate_user','profile',b.dataset.suspend);
-    toast(t('savedOk')); pageAdmin(); });
+
+  const act=(sel,fn,root=document)=>$$(sel,root).forEach(b=>b.addEventListener('click',()=>fn(b).catch(fail)));
+
+  function openEditUser(p){
+    const govs=governorates();
+    if(p.governorate&&!govs.includes(p.governorate)) govs.unshift(p.governorate);
+    const areaOptions=gov=>areas.filter(a=>!gov||a.governorate===gov)
+      .map(a=>`<option value="${a.id}" ${a.id===p.area_id?'selected':''}>${esc(lang==='ar'?a.name_ar:a.name_en)} — ${esc(a.governorate)}</option>`).join('');
+    modal(`<div class="admin-edit-head">
+        ${avatarOf(p,'lg')}
+        <div class="admin-user-info">
+          <h3>${t('editUser')}</h3>
+          <strong>${esc(p.display_name||'')}</strong>
+          <div class="admin-badges">${roleBadge(p)}
+            ${p.is_suspended?`<span class="badge lost">${t('suspended')}</span>`:`<span class="badge found">${t('activeAccount')}</span>`}</div>
+          <small class="admin-id" dir="ltr">${p.id}</small>
+        </div>
+        <button type="button" class="icon-btn admin-modal-x" onclick="closeModal()" aria-label="${t('cancel')}">${icon('x')}</button>
+      </div>
+      <div class="admin-edit-meta">
+        <span>${icon('calendar')} ${t('memberSince')} ${fmtDate(p.created_at)}</span>
+        <span>${icon('list')} ${reportCounts.get(p.id)||0} ${t('statsReports')}</span>
+        ${placeOf(p)?`<span>${icon('pin')} ${esc(placeOf(p))}</span>`:''}
+      </div>
+      <form id="adminEditUserForm">
+        <div class="field"><label>${t('name')}</label>
+          <input name="display_name" maxlength="80" value="${esc(p.display_name||'')}"></div>
+        <div class="field"><label>${t('bio')}</label>
+          <textarea name="bio" maxlength="500" rows="3">${esc(p.bio||'')}</textarea></div>
+        <div class="form-grid">
+          <div class="field"><label>${t('governorate')}</label>
+            <select name="governorate" id="adminEditGov">
+              <option value="">—</option>
+              ${govs.map(g=>`<option value="${esc(g)}" ${g===p.governorate?'selected':''}>${esc(g)}</option>`).join('')}
+            </select></div>
+          <div class="field"><label>${t('area')}</label>
+            <select name="area_id" id="adminEditArea">
+              <option value="">—</option>${areaOptions(p.governorate||'')}
+            </select></div>
+        </div>
+        <label class="check admin-suspend-check">
+          <input type="checkbox" name="is_suspended" ${p.is_suspended?'checked':''} ${p.id===user.id?'disabled':''}>
+          <span>${t('suspended')}</span></label>
+        <div class="row gap wrap mt">
+          <button class="btn primary grow">${t('save')}</button>
+          <button type="button" class="btn ghost" onclick="closeModal()">${t('cancel')}</button>
+        </div>
+      </form>`);
+    const govSel=$('#adminEditGov'), areaSel=$('#adminEditArea');
+    govSel.addEventListener('change',()=>{
+      areaSel.innerHTML=`<option value="">—</option>`+areaOptions(govSel.value); });
+    areaSel.addEventListener('change',()=>{
+      const a=areas.find(x=>x.id===areaSel.value);
+      if(a&&govSel.value!==a.governorate){ govSel.value=a.governorate;
+        areaSel.innerHTML=`<option value="">—</option>`+areaOptions(govSel.value);
+        areaSel.value=a.id; } });
+    $('#adminEditUserForm').addEventListener('submit',async e=>{
+      e.preventDefault(); const fd=new FormData(e.target);
+      const btn=e.target.querySelector('button.primary'); btn.disabled=true;
+      const patch={
+        display_name:String(fd.get('display_name')||'').trim()||null,
+        bio:String(fd.get('bio')||'').trim()||null,
+        governorate:fd.get('governorate')||null,
+        area_id:fd.get('area_id')||null,
+        is_suspended:p.id===user.id?p.is_suspended:!!fd.get('is_suspended')};
+      const {error}=await sb.from('profiles').update(patch).eq('id',p.id);
+      if(error){ btn.disabled=false; return fail(error); }
+      await audit('edit_user','profile',p.id,{fields:Object.keys(patch)});
+      closeModal(); toast(t('savedOk')); pageAdmin();
+    });
+  }
+
+  function bindUserActions(){
+    const list=$('#adminUserList'); if(!list) return;
+    act('[data-edit-user]',async b=>{
+      const p=profileMap.get(b.dataset.editUser); if(p) openEditUser(p); },list);
+    act('[data-suspend]',async b=>{ const v=b.dataset.val==='1';
+      if(v&&!confirm(t('confirmSuspend'))) return;
+      const {error}=await sb.from('profiles').update({is_suspended:v}).eq('id',b.dataset.suspend);
+      if(error)throw error; await audit(v?'suspend_user':'activate_user','profile',b.dataset.suspend);
+      toast(t('savedOk')); pageAdmin(); },list);
+    act('[data-role-add]',async b=>{ if(!confirm(t('confirmMakeAdmin'))) return;
+      const {error}=await sb.from('admin_roles').upsert(
+        {user_id:b.dataset.roleAdd,role:'admin',created_by:user.id});
+      if(error)throw error; await audit('add_admin','admin_role',b.dataset.roleAdd);
+      toast(t('savedOk')); pageAdmin(); },list);
+    act('[data-role-remove]',async b=>{ if(!confirm(t('confirmRemoveAdmin'))) return;
+      const {error}=await sb.from('admin_roles').delete().eq('user_id',b.dataset.roleRemove);
+      if(error)throw error; await audit('remove_admin','admin_role',b.dataset.roleRemove);
+      toast(t('savedOk')); pageAdmin(); },list);
+  }
+
+  const searchInput=$('#adminUserSearch');
+  searchInput.addEventListener('input',()=>{ adminUserQuery=searchInput.value; renderUsers(); });
+  renderUsers();
+
   act('[data-close-report]',async b=>{
     const {error}=await sb.from('reports').update({status:'closed'}).eq('id',b.dataset.closeReport);
     if(error)throw error; await audit('close_report','report',b.dataset.closeReport); pageAdmin(); });
@@ -1145,7 +1347,7 @@ async function pageAdmin(){
     const {error}=await sb.from('areas').delete().eq('id',b.dataset.delArea);
     if(error)throw error; await audit('delete_area','area',b.dataset.delArea);
     await loadRefs(); pageAdmin(); });
-  act('[data-del-admin]',async b=>{ if(!confirm(t('confirmDelete')))return;
+  act('[data-del-admin]',async b=>{ if(!confirm(t('confirmRemoveAdmin')))return;
     const {error}=await sb.from('admin_roles').delete().eq('user_id',b.dataset.delAdmin);
     if(error)throw error; await audit('remove_admin','admin_role',b.dataset.delAdmin); pageAdmin(); });
   $('#catForm').addEventListener('submit',async e=>{e.preventDefault(); const fd=new FormData(e.target);
