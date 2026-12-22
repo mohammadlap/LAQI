@@ -4,7 +4,7 @@ import { cp, mkdir, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 
 const dest = process.argv[2] || 'www';
-const items = ['index.html', 'css', 'js', 'assets', 'manifest.webmanifest', 'sw.js'];
+const items = ['index.html', 'privacy.html', 'css', 'js', 'assets', 'manifest.webmanifest', 'sw.js'];
 
 await rm(dest, { recursive: true, force: true });
 await mkdir(dest, { recursive: true });
