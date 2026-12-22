@@ -1417,6 +1417,13 @@ async function route(){
     const r=(a.getAttribute('href')||'').replace(/^#\/?/,'').split('?')[0];
     a.classList.toggle('active', r===seg[0]||(r===''&&seg.length===0)); });
   if(!configured){ setupScreen(); return; }
+  const publicRoutes=['login','register','forgot','reset-password'];
+  document.body.classList.toggle('auth-gate', !user);
+  if(!user && !publicRoutes.includes(seg[0])){
+    if(seg.length) sessionStorage.setItem('laqi_after_login', location.hash);
+    if(location.hash!=='#/login') location.hash='#/login';
+    pageLogin(); window.scrollTo({top:0}); return;
+  }
   try{
     if(seg.length===0) await pageHome();
     else if(seg[0]==='reports') await pageReports(params);
@@ -1459,7 +1466,10 @@ async function init(){
     const prev=user?.id; user=session?.user||null;
     if(event==='PASSWORD_RECOVERY'){ location.hash='#/reset-password'; }
     if(prev!==user?.id){ await loadMe(); await loadSaved(); await refreshUnread();
-      subscribeNotifications(); initPush(); route(); }
+      subscribeNotifications(); initPush();
+      const intended=sessionStorage.getItem('laqi_after_login');
+      if(user && intended){ sessionStorage.removeItem('laqi_after_login'); location.hash=intended; }
+      route(); }
   });
   route();
 }

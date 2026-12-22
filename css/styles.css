@@ -829,3 +829,7 @@ html[data-theme="dark"] .admin-edit-meta{background:rgba(22,107,96,.16);border-c
   .admin-user,.admin-item{padding:14px}
   .admin-audit-date{display:none}
 }
+
+/* بوابة تسجيل الدخول: لا يظهر أي محتوى أو تنقّل قبل الدخول */
+body.auth-gate .topbar, body.auth-gate #bottomNav, body.auth-gate .site-footer{display:none !important}
+body.auth-gate main{padding-bottom:24px}
