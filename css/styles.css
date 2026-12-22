@@ -833,3 +833,125 @@ html[data-theme="dark"] .admin-edit-meta{background:rgba(22,107,96,.16);border-c
 /* بوابة تسجيل الدخول: لا يظهر أي محتوى أو تنقّل قبل الدخول */
 body.auth-gate .topbar, body.auth-gate #bottomNav, body.auth-gate .site-footer{display:none !important}
 body.auth-gate main{padding-bottom:24px}
+
+/* ============================================================
+   صفحة تسجيل الدخول — بطاقة مركزية فوق خلفية شبكية تفاعلية
+   (مبدأ المرجع المعتمد: #0D4B43 → #08322D · ذهبي #C49B4E)
+   ============================================================ */
+body.auth-view{background:#F4F6F5}
+html[data-theme="dark"] body.auth-view{background:#0A1413}
+body.auth-view .topbar, body.auth-view #bottomNav, body.auth-view .site-footer{display:none !important}
+body.auth-view main{padding:0}
+.auth-page{position:relative;width:100%;max-width:none;min-height:100dvh;display:flex;flex-direction:column;
+  padding:0;animation:pageIn .3s var(--ease) both;overflow:hidden}
+.auth-net{position:fixed;inset:0;z-index:0;pointer-events:none}
+.auth-topbar{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:18px clamp(16px,4vw,40px)}
+.auth-brandmark{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:1.05rem;
+  color:#0D4B43;text-decoration:none}
+html[data-theme="dark"] .auth-brandmark{color:#D5EAE5}
+.auth-brandmark img{border-radius:9px}
+.auth-brand-sep{color:var(--gold-500);font-weight:600}
+.auth-brandmark .auth-latin{letter-spacing:.14em;font-size:.92rem}
+.auth-prefs{display:inline-flex;align-items:center;gap:2px;padding:5px 8px;border-radius:999px;
+  background:rgba(255,255,255,.82);border:1px solid var(--line);box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(8px)}
+html[data-theme="dark"] .auth-prefs{background:rgba(18,33,31,.82)}
+.auth-pref-btn{border:0;background:transparent;cursor:pointer;font-family:inherit;font-weight:800;
+  font-size:.88rem;color:var(--ink-2);padding:5px 10px;border-radius:999px;line-height:1}
+.auth-pref-btn:hover{color:#0D4B43}
+html[data-theme="dark"] .auth-pref-btn:hover{color:var(--gold-400)}
+.auth-pref-icon{display:grid;place-items:center;padding:5px 7px}
+.auth-pref-icon .ic{width:17px;height:17px}
+.auth-pref-sep{width:1px;height:18px;background:var(--line-strong)}
+.auth-center{position:relative;z-index:1;flex:1;display:grid;place-items:center;
+  padding:8px 16px 36px}
+.auth-card{width:100%;max-width:420px;margin:0;padding:34px 32px 26px;border-radius:28px;
+  background:#FFFFFF;border:1px solid rgba(8,50,45,.05);
+  box-shadow:0 18px 48px rgba(8,50,45,.10),0 3px 12px rgba(8,50,45,.05);text-align:center}
+html[data-theme="dark"] .auth-card{background:#12211F;border-color:rgba(255,255,255,.06);
+  box-shadow:0 18px 48px rgba(0,0,0,.42),0 3px 12px rgba(0,0,0,.3)}
+.auth-logo-tile{display:inline-grid;place-items:center;width:84px;height:84px;border-radius:24px;
+  background:linear-gradient(160deg,#0D4B43,#08322D);border:1px solid rgba(196,155,78,.45);
+  box-shadow:0 12px 28px rgba(13,75,67,.30);margin-bottom:18px}
+.auth-logo{width:62px;height:62px;border-radius:16px}
+.auth-title{margin:0;font-size:1.55rem;font-weight:800;color:var(--ink);line-height:1.35}
+.auth-sub{margin:8px 0 24px;color:var(--muted);font-size:.94rem;line-height:1.7}
+.auth-card form{text-align:start}
+.auth-card .field{margin-bottom:15px}
+.auth-card .field label{font-size:.9rem;font-weight:700;color:var(--ink-2)}
+.auth-card .input-wrap input{height:52px;border-radius:14px;font-size:.98rem;
+  background:var(--input-bg);border:1.5px solid var(--line-strong);width:100%;box-sizing:border-box}
+.auth-card .input-wrap input:focus{border-color:#0D4B43;outline:none;
+  box-shadow:0 0 0 3.5px rgba(13,75,67,.14)}
+html[data-theme="dark"] .auth-card .input-wrap input:focus{border-color:var(--gold-500);
+  box-shadow:0 0 0 3.5px rgba(196,155,78,.18)}
+.auth-card .field.has-error .input-wrap input{border-color:#DC4C57;
+  box-shadow:0 0 0 3.5px rgba(220,76,87,.13)}
+.field-error{margin:7px 2px 0;color:#B93843;font-size:.83rem;font-weight:700;line-height:1.6}
+html[data-theme="dark"] .field-error{color:#FF99A0}
+.pw-toggle{position:absolute;inset-inline-end:8px;top:50%;transform:translateY(-50%);
+  display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:11px;
+  background:transparent;color:var(--muted);cursor:pointer}
+.pw-toggle:hover{color:#0D4B43;background:var(--brand-50)}
+html[data-theme="dark"] .pw-toggle:hover{color:var(--gold-400);background:rgba(255,255,255,.06)}
+.pw-toggle .ic{width:20px;height:20px}
+.auth-card .input-wrap:has(.pw-toggle) input{padding-inline-end:50px}
+.auth-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 20px}
+.remember-check{display:inline-flex;align-items:center;gap:9px;cursor:pointer;
+  font-weight:700;font-size:.92rem;color:var(--ink-2);user-select:none}
+.remember-check input{position:absolute;opacity:0;width:0;height:0}
+.remember-box{display:grid;place-items:center;width:21px;height:21px;border-radius:6px;flex:none;
+  border:1.5px solid var(--line-strong);background:var(--input-bg);color:transparent;transition:.16s}
+.remember-box .ic{width:14px;height:14px;stroke-width:3}
+.remember-check input:checked + .remember-box{background:#0D4B43;border-color:#0D4B43;color:#fff}
+.remember-check input:focus-visible + .remember-box{box-shadow:0 0 0 3.5px rgba(13,75,67,.2)}
+.auth-forgot{font-weight:700;font-size:.92rem;color:var(--ink-2);text-decoration:none}
+.auth-forgot:hover{color:#0D4B43;text-decoration:underline}
+html[data-theme="dark"] .auth-forgot:hover{color:var(--gold-400)}
+.btn.auth-submit{height:54px;border-radius:999px;border:0;color:#fff;font-size:1.05rem;font-weight:800;
+  background:linear-gradient(160deg,#0D4B43,#08322D);
+  box-shadow:0 12px 26px rgba(13,75,67,.32);transition:.18s}
+.btn.auth-submit:hover:not(:disabled){filter:brightness(1.1);color:#fff;transform:translateY(-1px)}
+.btn.auth-submit:disabled{opacity:.72;cursor:wait}
+.auth-submit-ic{width:19px;height:19px;color:var(--gold-400)}
+[dir="rtl"] .auth-submit-ic{transform:scaleX(-1)}
+.btn-spinner{width:19px;height:19px;flex:none;border-radius:50%;
+  border:2.5px solid rgba(255,255,255,.35);border-top-color:#fff;
+  animation:authSpin .7s linear infinite}
+@keyframes authSpin{to{transform:rotate(360deg)}}
+.auth-card .divider{margin:22px 0 16px}
+.auth-card .google-btn{height:52px;border-radius:999px;font-weight:700;font-size:.98rem}
+.auth-links{margin:18px 0 0}
+.auth-links a{color:#0D4B43;font-weight:800;text-decoration:none}
+html[data-theme="dark"] .auth-links a{color:var(--gold-400)}
+.auth-links a:hover{text-decoration:underline}
+.auth-alert{display:flex;align-items:center;gap:10px;text-align:start;margin:0 0 18px;
+  padding:12px 14px;border-radius:14px;background:#FEE2E2;color:#B93843;
+  border:1px solid rgba(185,56,67,.25);font-size:.9rem;font-weight:700;line-height:1.65;
+  animation:pageIn .25s var(--ease) both}
+html[data-theme="dark"] .auth-alert{background:rgba(220,76,87,.16);color:#FFB3B9;
+  border-color:rgba(220,76,87,.35)}
+.auth-alert span{flex:1}
+.auth-alert-x{display:grid;place-items:center;flex:none;width:28px;height:28px;border:0;
+  border-radius:9px;background:transparent;color:inherit;cursor:pointer}
+.auth-alert-x:hover{background:rgba(185,56,67,.12)}
+.auth-alert-x .ic{width:15px;height:15px}
+.auth-card .privacy-line{border-top:0;padding-top:0;margin-top:20px;font-size:.84rem;
+  align-items:center}
+.auth-card .privacy-line .privacy-ic{display:grid;place-items:center;width:auto;height:auto;
+  background:none;color:var(--muted)}
+.auth-card .privacy-line .privacy-ic .ic{width:16px;height:16px}
+@media (max-width:480px){
+  .auth-topbar{padding:14px 16px}
+  .auth-center{padding:4px 14px 26px;align-items:start}
+  .auth-card{padding:28px 20px 22px;border-radius:26px}
+  .auth-logo-tile{width:74px;height:74px;border-radius:21px;margin-bottom:14px}
+  .auth-logo{width:54px;height:54px}
+  .auth-title{font-size:1.38rem}
+  .auth-sub{margin-bottom:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  .auth-page,.auth-alert{animation:none}
+  .btn-spinner{animation-duration:1.6s}
+}
