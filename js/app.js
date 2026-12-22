@@ -1003,9 +1003,10 @@ function renderDeveloperContact(){
   const box=$('#developerContactLinks'); if(!box) return;
   const d=window.LAQI_CONFIG?.DEVELOPER||{};
   const links=[];
-  if(d.whatsapp) links.push(`<a href="https://wa.me/${String(d.whatsapp).replace(/[^0-9]/g,'')}" target="_blank" rel="noopener">واتساب</a>`);
+  if(d.whatsapp) links.push(`<a href="https://wa.me/${String(d.whatsapp).replace(/[^0-9]/g,'')}" target="_blank" rel="noopener">واتساب <span dir="ltr">+963 944 349 692</span></a>`);
   if(d.telegram) links.push(`<a href="https://t.me/${String(d.telegram).replace(/^@/,'')}" target="_blank" rel="noopener">تيليغرام</a>`);
-  if(d.facebook) links.push(`<a href="${d.facebook}" target="_blank" rel="noopener">فيسبوك</a>`);
+  if(d.facebook) links.push(`<a href="${d.facebook}" target="_blank" rel="noopener">فيسبوك · محمد الشيخ</a>`);
+  if(d.instagram) links.push(`<a href="https://www.instagram.com/${String(d.instagram).replace(/^@/,'')}" target="_blank" rel="noopener">إنستغرام <span dir="ltr">${d.instagram}</span></a>`);
   if(d.email) links.push(`<a href="mailto:${d.email}">البريد الإلكتروني</a>`);
   box.innerHTML=links.join('');
   const wrap=$('#developerContact'); if(wrap) wrap.style.display=links.length?'':'none';

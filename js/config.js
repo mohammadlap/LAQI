@@ -30,9 +30,10 @@ window.LAQI_CONFIG = {
   // بيانات التواصل مع المطوّر (تظهر في تذييل الموقع والتطبيق)
   DEVELOPER: {
     name: 'محمد الشيخ',
-    whatsapp: '',
+    whatsapp: '963944349692',
     telegram: '',
-    facebook: '',
+    facebook: 'https://www.facebook.com/profile.php?id=100069691036714',
+    instagram: 'mh_m.d6',
     email: ''
   }
 };
