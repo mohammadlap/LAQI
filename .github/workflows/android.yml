@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
+          java-version: 21
       - name: Install dependencies
         run: npm install --no-audit --no-fund
       - name: Prepare web assets and sync Capacitor
@@ -59,10 +59,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v1.0.0 >/dev/null 2>&1; then
-            gh release upload v1.0.0 LAQI.apk --clobber
-          else
-            gh release create v1.0.0 LAQI.apk \
-              --title "LAQI v1.0.0" \
-              --notes "تطبيق لاقِي LAQI لأندرويد — منصة المفقودات والموجودات. لأن لكل مفقود صاحبًا يبحث عنه."
-          fi
+          # Recreate the release cleanly so it only ever contains the current
+          # project's APK at the fixed download link.
+          gh release delete v1.0.0 --yes --cleanup-tag || true
+          gh release create v1.0.0 LAQI.apk --target main \
+            --title "LAQI v1.0.0" \
+            --notes "تطبيق لاقِي LAQI لأندرويد — منصة المفقودات والموجودات. لأن لكل مفقود صاحبًا يبحث عنه." 
