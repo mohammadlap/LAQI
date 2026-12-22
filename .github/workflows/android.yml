@@ -1,0 +1,68 @@
+name: Build LAQI Android APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Prepare web assets and sync Capacitor
+        run: |
+          node scripts/copy-web.mjs www
+          if [ ! -d android ]; then npx cap add android; fi
+          npx cap sync android
+      - name: Build release APK (signed when keystore secrets exist)
+        if: env.HAS_KEYSTORE == 'true'
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > /tmp/laqi-release.keystore
+          cd android && ./gradlew assembleRelease --no-daemon
+          cd ..
+          UNSIGNED=$(find android/app/build/outputs/apk/release -name '*.apk' | head -1)
+          BT=$(ls -d "$ANDROID_SDK_ROOT"/build-tools/* | sort -V | tail -1)
+          "$BT/zipalign" -f 4 "$UNSIGNED" /tmp/laqi-aligned.apk
+          "$BT/apksigner" sign --ks /tmp/laqi-release.keystore \
+            --ks-pass "pass:$ANDROID_KEYSTORE_PASSWORD" \
+            --ks-key-alias "$ANDROID_KEY_ALIAS" \
+            --key-pass "pass:$ANDROID_KEY_PASSWORD" \
+            --out LAQI.apk /tmp/laqi-aligned.apk
+          "$BT/apksigner" verify LAQI.apk
+      - name: Build debug APK (installable, until release signing is configured)
+        if: env.HAS_KEYSTORE != 'true'
+        run: |
+          cd android && ./gradlew assembleDebug --no-daemon
+          cd ..
+          cp android/app/build/outputs/apk/debug/app-debug.apk LAQI.apk
+      - name: Publish APK to the v1.0.0 release (fixed download link)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            gh release upload v1.0.0 LAQI.apk --clobber
+          else
+            gh release create v1.0.0 LAQI.apk \
+              --title "LAQI v1.0.0" \
+              --notes "تطبيق لاقِي LAQI لأندرويد — منصة المفقودات والموجودات. لأن لكل مفقود صاحبًا يبحث عنه."
+          fi

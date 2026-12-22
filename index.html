@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e7c7b">
+  <meta name="description" content="لاقِي LAQI — منصة للمفقودات والموجودات. لأن لكل مفقود صاحبًا يبحث عنه.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="LAQI">
+  <title>لاقِي LAQI — لأن لكل مفقود صاحبًا يبحث عنه</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+  <!-- خط عربي + بدائل نظام -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Leaflet (خرائط) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== الشريط العلوي ===== -->
+  <header id="topbar" class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#/" aria-label="LAQI">
+        <img class="brand-logo" src="assets/icon.svg" alt="" width="40" height="40">
+        <span class="brand-text">
+          <strong data-i18n="app.name">لاقِي</strong>
+          <span class="brand-latin">LAQI</span>
+        </span>
+      </a>
+
+      <!-- تنقّل سطح المكتب (يختفي على الهاتف) -->
+      <nav class="topnav" aria-label="التنقل الرئيسي">
+        <a class="topnav-link" href="#/" data-route="/" data-i18n="nav.home">الرئيسية</a>
+        <a class="topnav-link" href="#/reports" data-route="/reports" data-i18n="nav.reports">البلاغات</a>
+        <a class="topnav-link" href="#/map" data-route="/map" data-i18n="nav.map">الخريطة</a>
+        <a class="topnav-link" href="#/stories" data-route="/stories" data-i18n="nav.stories">قصص النجاح</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="searchBtn" class="icon-btn" type="button" data-i18n-aria="nav.search" aria-label="بحث">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <a id="notifBtn" class="icon-btn notif-btn" href="#/notifications" data-route="/notifications" data-i18n-aria="nav.notifications" aria-label="الإشعارات">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          <span id="notifBadge" class="notif-badge" hidden>0</span>
+        </a>
+        <button id="langBtn" class="icon-btn lang-btn" type="button" data-i18n-aria="nav.language" aria-label="اللغة">EN</button>
+        <button id="themeBtn" class="icon-btn" type="button" data-i18n-aria="nav.theme" aria-label="المظهر">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <a id="accountBtn" class="icon-btn" href="#/account" data-route="/account" data-i18n-aria="nav.account" aria-label="حسابي">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        </a>
+        <a class="btn btn-amber btn-sm topbar-cta" href="#/new" data-route="/new">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          <span data-i18n="nav.newReport">بلاغ جديد</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- شريط عدم الاتصال -->
+  <div id="offlineBanner" class="offline-banner" role="status" hidden>
+    <span data-i18n="app.offline">أنت غير متصل بالإنترنت — قد لا تكون البيانات محدّثة.</span>
+  </div>
+
+  <!-- ===== المحتوى: يرسمه js/app.js ===== -->
+  <main id="app" class="app-main" tabindex="-1">
+    <div class="boot-screen" role="status" aria-label="جارٍ التحميل">
+      <img class="boot-logo" src="assets/icon.svg" alt="" width="88" height="88">
+      <div class="boot-name">لاقِي <span>LAQI</span></div>
+      <div class="spinner" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <!-- ===== شريط التنقل السفلي (هاتف فقط) ===== -->
+  <nav id="bottomNav" class="bottom-nav" aria-label="التنقل الرئيسي">
+    <a class="bottom-nav-item" href="#/" data-route="/">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+      <span data-i18n="nav.home">الرئيسية</span>
+    </a>
+    <a class="bottom-nav-item" href="#/reports" data-route="/reports">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+      <span data-i18n="nav.reports">البلاغات</span>
+    </a>
+    <a class="bottom-nav-item bottom-nav-add" href="#/new" data-route="/new" data-i18n-aria="nav.newReport" aria-label="بلاغ جديد">
+      <span class="bottom-nav-add-circle">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </span>
+      <span data-i18n="nav.newReport">بلاغ جديد</span>
+    </a>
+    <a class="bottom-nav-item" href="#/chats" data-route="/chats">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span data-i18n="nav.chats">المحادثات</span>
+    </a>
+    <a class="bottom-nav-item" href="#/account" data-route="/account">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+      <span data-i18n="nav.account">حسابي</span>
+    </a>
+  </nav>
+
+  <!-- حاويات يملؤها app.js -->
+  <div id="toastWrap" class="toast-wrap" aria-live="polite" aria-atomic="false"></div>
+  <div id="modalRoot"></div>
+
+  <noscript>
+    <div class="noscript-box">
+      <p>يحتاج تطبيق «لاقِي» إلى تفعيل JavaScript ليعمل. / LAQI needs JavaScript enabled to work.</p>
+    </div>
+  </noscript>
+
+  <!-- المكتبات ثم الإعداد ثم التطبيق — بالترتيب، وكلها defer -->
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
