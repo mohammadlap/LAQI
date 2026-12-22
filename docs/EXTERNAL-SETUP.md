@@ -63,6 +63,20 @@ keytool -genkeypair -v -keystore laqi-release.keystore -alias laqi -keyalg RSA -
    - `ANDROID_KEY_PASSWORD`
 3. عند وجود هذه الأسرار يبني workflow نسخة Release موقّعة ويتحقق منها بـ `apksigner`؛ وبدونها يبني APK Debug قابلًا للتثبيت والتجربة. **لا ترفع ملف keystore أو كلمات مروره إلى المستودع أبدًا** (مستبعد في `.gitignore`).
 
+### أسماء الأسرار كما يقرأها `android.yml` حرفيًا
+
+| السر | القيمة |
+|---|---|
+| `ANDROID_KEYSTORE_BASE64` | محتوى ملف keystore بصيغة Base64 في سطر واحد |
+| `ANDROID_KEYSTORE_PASSWORD` | كلمة مرور ملف keystore |
+| `ANDROID_KEY_ALIAS` | اسم المفتاح داخل الملف (مثل `laqi`) |
+| `ANDROID_KEY_PASSWORD` | كلمة مرور المفتاح نفسه |
+
+- توليد Base64: لينكس/ماك `base64 -w0 laqi-release.keystore` (ماك: `base64 -i laqi-release.keystore | tr -d '\n'`)، وويندوز PowerShell: `[Convert]::ToBase64String([IO.File]::ReadAllBytes('laqi-release.keystore'))`.
+- وجود `ANDROID_KEYSTORE_BASE64` وحده هو ما يفعّل مسار Release في workflow؛ غيابه يعني APK Debug.
+- بعد أول بناء موقّع، تحقق في سجل خطوة «Build release APK» من نجاح `apksigner verify`.
+- **تحذير:** فقدان keystore أو كلمات مروره يعني عدم القدرة على تحديث التطبيق فوق النسخ المثبتة بنفس التوقيع؛ احفظ نسختين احتياطيتين خارج المستودع (مدير كلمات مرور + قرص خارجي).
+
 ## 6) GitHub Pages
 
 من إعدادات المستودع ← Pages اختر Source: **GitHub Actions**. بعدها ينشر workflow `pages.yml` الموقع تلقائيًا عند كل دفع إلى `main` على https://mohammadlap.github.io/LAQI/
@@ -74,3 +88,12 @@ keytool -genkeypair -v -keystore laqi-release.keystore -alias laqi -keyalg RSA -
 - Firebase FCM: مجاني.
 - Google OAuth: مجاني.
 - لا توجد خدمات مدفوعة إلزامية لإطلاق النسخة الأولى.
+
+## 8) تفعيل المطابقة عبر RPC و«راقب منطقتي» على Supabase منشور
+
+الكود يعمل قبل هذا التفعيل (مطابقة محلية بنفس الأوزان، ورسالة لطيفة في قسم المراقبة). للتفعيل على الخادم:
+
+1. افتح Supabase ← SQL Editor.
+2. شغّل **القسم 19** في نهاية `supabase/schema.sql` وحده (أو الملف كاملًا — فهو idempotent وآمن لإعادة التشغيل دون مساس بالبيانات).
+3. ينشئ القسم: دالة `find_report_matches(p_report_id, p_limit)` (security invoker، أوزان 25/25/20/10/10/10) وفهارس مرشّحي المطابقة، وجدول `watch_subscriptions` مع RLS (كل مستخدم اشتراكاته فقط)، ونوع إشعار `watch`، وtrigger باسم `trg_notify_watch_subscribers` ينشئ إشعارًا داخل التطبيق عند بلاغ جديد مطابق (دون إشعار صاحب البلاغ نفسه).
+4. لا حاجة لأي مفتاح إضافي في الواجهة، وممنوع وضع `service_role` فيها.

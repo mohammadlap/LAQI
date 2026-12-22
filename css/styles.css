@@ -1330,3 +1330,69 @@ html[data-theme="dark"] .menu-card .menu-ic{background:rgba(255,255,255,.07)!imp
 .conv-report,.conv-last{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
 .conv-top strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .conv-report>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ============================================================
+   تحسينات: شريط اتصال · بطاقة QR · مسودات · مراقبة · طمس
+   ============================================================ */
+/* مسافة سفلية كافية حتى لا يتداخل التنقل السفلي مع المحتوى/الفوتر */
+.app-main{padding-bottom:calc(var(--nav-h) + 42px + env(safe-area-inset-bottom))}
+@media (min-width:900px){.app-main{padding-bottom:30px}}
+.offline-banner{display:flex;align-items:center;justify-content:center;gap:10px;
+  transition:opacity .26s var(--ease),transform .26s var(--ease)}
+.offline-banner.leaving{opacity:0;transform:translateY(-100%)}
+.offline-close{display:grid;place-items:center;width:26px;height:26px;flex:none;border:0;
+  border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+.offline-close svg{width:14px;height:14px}
+.offline-close:hover{background:rgba(8,50,45,.10)}
+/* بطاقة مشاركة QR */
+.qr-card-box{display:grid;justify-items:center;gap:10px;padding:8px 0 4px}
+.qr-card-img{width:min(340px,100%);height:auto;border-radius:22px;
+  box-shadow:var(--shadow-card);border:1px solid var(--line)}
+.qr-card-box .spinner{width:34px;height:34px}
+.qr-card-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.qr-card-actions .btn{min-height:48px;border-radius:999px}
+/* مسودات بانتظار الإرسال */
+.draft-row{display:flex;align-items:center;gap:12px;padding:12px 2px;
+  border-top:1px solid var(--line)}
+.draft-row:first-child{border-top:0}
+.draft-row .grow{display:flex;flex-direction:column;gap:2px;min-width:0}
+.draft-actions{display:flex;flex-direction:column;gap:7px;flex:none}
+.draft-actions .btn{min-height:40px;border-radius:999px}
+/* راقب منطقتي */
+.watch-card{margin-top:18px}
+.watch-card .group-title{margin-top:0}
+.watch-form{display:grid;gap:10px;margin:12px 0}
+.watch-form .field{margin-bottom:0}
+.watch-form .btn{min-height:46px;border-radius:999px;justify-self:start;padding-inline:22px}
+@media (min-width:640px){.watch-form{grid-template-columns:1fr 1fr auto;align-items:end}}
+.watch-list{display:grid;gap:4px}
+.watch-row{display:flex;align-items:center;gap:12px;padding:10px 2px;border-top:1px solid var(--line)}
+.watch-row .grow{display:flex;flex-direction:column;min-width:0}
+.watch-ic{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:13px;
+  background:var(--brand-50);color:var(--brand-600)}
+html[data-theme="dark"] .watch-ic{background:rgba(22,107,96,.22);color:var(--brand-100)}
+.watch-ic .ic{width:19px;height:19px}
+.watch-row .btn{border-radius:999px;min-height:40px}
+/* صور النموذج: طمس/إزالة */
+.photo-thumb-wrap{display:flex;flex-direction:column;gap:6px}
+.photo-thumb-actions{display:flex;gap:6px}
+.photo-act{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:5px 10px;
+  border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);
+  color:var(--brand-700);font-family:inherit;font-weight:800;font-size:.78rem;cursor:pointer}
+html[data-theme="dark"] .photo-act{color:var(--gold-400)}
+.photo-act .ic{width:14px;height:14px}
+.photo-act.danger{color:var(--lost-600);padding:5px 9px}
+.photo-act:hover{border-color:var(--gold-500)}
+.form-submit-bar{display:flex;gap:9px}
+.form-submit-bar .btn{min-height:54px}
+.form-submit-bar .block{flex:1}
+/* نافذة الطمس */
+.blur-stage{display:grid;place-items:center;background:var(--surface-2);
+  border:1px solid var(--line);border-radius:18px;padding:10px;overflow:hidden}
+#blurCanvas{max-width:100%;height:auto;border-radius:12px;touch-action:none;cursor:crosshair}
+.blur-tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:12px}
+.blur-brush{display:flex;align-items:center;gap:9px;font-weight:800;font-size:.88rem;
+  color:var(--ink-2);flex:1;min-width:min(220px,100%)}
+.blur-brush input[type=range]{flex:1;accent-color:#0D4B43;min-height:36px}
+.blur-tools .btn{border-radius:999px;min-height:42px}
+@media (prefers-reduced-motion:reduce){.offline-banner{transition:none}}

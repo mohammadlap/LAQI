@@ -1191,3 +1191,240 @@ on conflict (country, governorate, name_ar) do update
 -- بعدها يستطيع الـ SuperAdmin منح أدوار admin/superadmin من داخل التطبيق
 -- (سياسات admin_roles تسمح بالكتابة للـ superadmin فقط).
 -- ============================================================================
+
+-- ----------------------------------------------------------------------------
+-- 19) إضافات: مطابقة ذكية عبر RPC + «راقب منطقتي»
+--     آمن لإعادة التشغيل (idempotent). إن كان المشروع منشورًا أصلًا يكفي
+--     تشغيل هذا القسم وحده في SQL Editor لتفعيل الميزتين على الخادم؛
+--     العميل يعمل بدونهما (مطابقة محلية + رسالة لطيفة للمراقبة).
+-- ----------------------------------------------------------------------------
+
+-- فهارس مرشّحي المطابقة (بلاغات نشطة من النوع المقابل)
+create index if not exists idx_reports_match_candidates
+  on public.reports (type, category_id, area_id, event_date)
+  where status = 'active';
+create index if not exists idx_reports_match_recent
+  on public.reports (type, created_at desc)
+  where status = 'active';
+create index if not exists idx_reports_color_lower
+  on public.reports (lower(btrim(color))) where color is not null;
+create index if not exists idx_reports_brand_lower
+  on public.reports (lower(btrim(brand))) where brand is not null;
+
+-- المطابقة الذكية على الخادم — الأوزان ثابتة: تصنيف 25، وصف 25، موقع 20،
+-- لون 10، تاريخ 10، علامة 10. security invoker: تحترم RLS القائمة
+-- (البلاغات مقروءة للعامة أصلًا) ولا تكشف أي بيانات شخصية.
+create or replace function public.find_report_matches(
+  p_report_id uuid,
+  p_limit integer default 6
+)
+returns table (report jsonb, total integer, parts jsonb)
+language plpgsql
+stable
+security invoker
+set search_path = public
+as $$
+declare
+  src public.reports%rowtype;
+  src_text text;
+begin
+  select * into src from public.reports where id = p_report_id;
+  if not found then
+    return;
+  end if;
+  src_text := lower(coalesce(src.title, '') || ' ' || coalesce(src.description, ''));
+
+  return query
+  with src_words as (
+    select distinct w
+    from regexp_split_to_table(src_text, '[^[:alnum:]]+') as w
+    where length(w) > 2
+  ),
+  candidates as (
+    select r.*
+    from public.reports r
+    where r.type = case when src.type = 'lost' then 'found' else 'lost' end
+      and r.status = 'active'
+      and r.user_id <> src.user_id
+      and r.id <> src.id
+    order by r.created_at desc
+    limit 500
+  ),
+  scored as (
+    select
+      c,
+      (case when src.category_id is not null and c.category_id = src.category_id
+            then 25 else 0 end) as p_category,
+      round(25 * greatest(
+        case when u.uni > 0 then u.inter::numeric / u.uni else 0 end,
+        similarity(src_text,
+                   lower(coalesce(c.title, '') || ' ' || coalesce(c.description, '')))::numeric
+      ))::integer as p_description,
+      greatest(
+        case
+          when src.area_id is not null and c.area_id = src.area_id then 20
+          when src.governorate is not null and c.governorate = src.governorate then 12
+          else 0
+        end,
+        case
+          when src.approx_lat is null or c.approx_lat is null then 0
+          when d.km < 2 then 20
+          when d.km < 5 then 16
+          when d.km < 10 then 12
+          when d.km < 25 then 7
+          when d.km < 50 then 3
+          else 0
+        end
+      ) as p_location,
+      (case when nullif(btrim(coalesce(src.color, '')), '') is not null
+             and lower(btrim(c.color)) = lower(btrim(src.color))
+            then 10 else 0 end) as p_color,
+      (case
+         when src.event_date is null or c.event_date is null then 0
+         when abs(c.event_date - src.event_date) <= 1 then 10
+         when abs(c.event_date - src.event_date) <= 3 then 8
+         when abs(c.event_date - src.event_date) <= 7 then 6
+         when abs(c.event_date - src.event_date) <= 14 then 4
+         when abs(c.event_date - src.event_date) <= 30 then 2
+         else 0
+       end) as p_date,
+      (case when nullif(btrim(coalesce(src.brand, '')), '') is not null
+             and lower(btrim(c.brand)) = lower(btrim(src.brand))
+            then 10 else 0 end) as p_brand
+    from candidates c
+    cross join lateral (
+      select
+        (select count(*) from (
+           select distinct w
+           from regexp_split_to_table(
+                  lower(coalesce(c.title, '') || ' ' || coalesce(c.description, '')),
+                  '[^[:alnum:]]+') as w
+           where length(w) > 2
+         ) cw join src_words sw on sw.w = cw.w) as inter,
+        (select count(*) from (
+           select w from src_words
+           union
+           select distinct w
+           from regexp_split_to_table(
+                  lower(coalesce(c.title, '') || ' ' || coalesce(c.description, '')),
+                  '[^[:alnum:]]+') as w
+           where length(w) > 2
+         ) uu) as uni
+    ) u
+    cross join lateral (
+      select case
+        when src.approx_lat is null or c.approx_lat is null then null
+        else 6371 * 2 * asin(sqrt(
+               power(sin(radians(c.approx_lat - src.approx_lat) / 2), 2)
+               + cos(radians(src.approx_lat)) * cos(radians(c.approx_lat))
+                 * power(sin(radians(c.approx_lng - src.approx_lng) / 2), 2)))
+      end as km
+    ) d
+  )
+  select
+    to_jsonb(s.c),
+    (s.p_category + s.p_description + s.p_location
+     + s.p_color + s.p_date + s.p_brand)::integer,
+    jsonb_build_object(
+      'category', s.p_category,
+      'description', s.p_description,
+      'location', s.p_location,
+      'color', s.p_color,
+      'date', s.p_date,
+      'brand', s.p_brand)
+  from scored s
+  where (s.p_category + s.p_description + s.p_location
+         + s.p_color + s.p_date + s.p_brand) >= 40
+  order by 2 desc, (s.c).created_at desc
+  limit greatest(1, least(coalesce(p_limit, 6), 20));
+end;
+$$;
+
+revoke all on function public.find_report_matches(uuid, integer) from public;
+grant execute on function public.find_report_matches(uuid, integer) to authenticated;
+
+-- «راقب منطقتي»: اشتراكات تنبيه بمنطقة و/أو تصنيف
+create table if not exists public.watch_subscriptions (
+  id          uuid primary key default gen_random_uuid(),
+  user_id     uuid not null references public.profiles(id) on delete cascade,
+  area_id     uuid references public.areas(id) on delete cascade,
+  category_id uuid references public.categories(id) on delete cascade,
+  created_at  timestamptz not null default now(),
+  constraint watch_subscriptions_target
+    check (area_id is not null or category_id is not null)
+);
+
+create unique index if not exists idx_watch_subscriptions_unique
+  on public.watch_subscriptions (
+    user_id,
+    coalesce(area_id, '00000000-0000-0000-0000-000000000000'::uuid),
+    coalesce(category_id, '00000000-0000-0000-0000-000000000000'::uuid));
+create index if not exists idx_watch_subscriptions_area
+  on public.watch_subscriptions (area_id) where area_id is not null;
+create index if not exists idx_watch_subscriptions_category
+  on public.watch_subscriptions (category_id) where category_id is not null;
+create index if not exists idx_watch_subscriptions_user
+  on public.watch_subscriptions (user_id, created_at desc);
+
+alter table public.watch_subscriptions enable row level security;
+grant select, insert, update, delete on public.watch_subscriptions to authenticated;
+grant all on public.watch_subscriptions to service_role;
+
+drop policy if exists "watch_subscriptions_select_own" on public.watch_subscriptions;
+create policy "watch_subscriptions_select_own" on public.watch_subscriptions
+  for select to authenticated using (user_id = auth.uid());
+drop policy if exists "watch_subscriptions_insert_own" on public.watch_subscriptions;
+create policy "watch_subscriptions_insert_own" on public.watch_subscriptions
+  for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists "watch_subscriptions_update_own" on public.watch_subscriptions;
+create policy "watch_subscriptions_update_own" on public.watch_subscriptions
+  for update to authenticated
+  using (user_id = auth.uid()) with check (user_id = auth.uid());
+drop policy if exists "watch_subscriptions_delete_own" on public.watch_subscriptions;
+create policy "watch_subscriptions_delete_own" on public.watch_subscriptions
+  for delete to authenticated using (user_id = auth.uid());
+
+-- نوع إشعار جديد لتنبيهات المراقبة
+alter table public.notifications
+  drop constraint if exists notifications_type_check;
+alter table public.notifications
+  add constraint notifications_type_check check (type in (
+    'match', 'message', 'recovery_request', 'recovery_accepted',
+    'recovery_rejected', 'report_status', 'system', 'watch'));
+
+-- بلاغ جديد مطابق لاشتراك مراقبة -> إشعار داخل التطبيق
+-- (security definer للإدراج الداخلي؛ لا إشعار لصاحب البلاغ نفسه،
+--  وإشعار واحد فقط لكل مستخدم مهما تعددت اشتراكاته المطابقة)
+create or replace function public.notify_watch_subscribers()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if new.status <> 'active' then
+    return new;
+  end if;
+  insert into public.notifications
+    (user_id, actor_id, type, title, body, link, related_report_id)
+  select distinct on (w.user_id)
+    w.user_id,
+    new.user_id,
+    'watch',
+    'بلاغ جديد يطابق مراقبتك',
+    left(new.title, 200),
+    '#/report/' || new.id::text,
+    new.id
+  from public.watch_subscriptions w
+  where w.user_id <> new.user_id
+    and (w.area_id is null or w.area_id = new.area_id)
+    and (w.category_id is null or w.category_id = new.category_id)
+  order by w.user_id, w.created_at;
+  return new;
+end;
+$$;
+
+drop trigger if exists trg_notify_watch_subscribers on public.reports;
+create trigger trg_notify_watch_subscribers
+  after insert on public.reports
+  for each row execute function public.notify_watch_subscribers();

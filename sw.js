@@ -1,14 +1,15 @@
 /*
  * Service Worker — لاقِي LAQI
  * استراتيجية بسيطة وآمنة:
- *  - هيكل التطبيق (نفس الأصل): cache-first مع تحديث في الخلفية.
+ *  - هيكل التطبيق (نفس الأصل): network-first حتى تصل التحديثات فورًا،
+ *    والكاش بديل عند انقطاع الاتصال فقط.
  *  - طلبات التنقّل (صفحات): network-first مع الرجوع إلى index.html المخزّنة.
  *  - أي طلب cross-origin (Supabase API، CDN، خطوط...): يُترك للشبكة مباشرة
  *    ولا يُخزَّن أبدًا، حتى لا تُحفظ بيانات المستخدمين أو ردود الـ API.
  */
 'use strict';
 
-var CACHE_NAME = 'laqi-v2';
+var CACHE_NAME = 'laqi-v3';
 
 // ملفات هيكل التطبيق التي تُخزَّن عند التثبيت
 var APP_SHELL = [
@@ -18,6 +19,7 @@ var APP_SHELL = [
   './js/config.js',
   './js/app.js',
   './manifest.webmanifest',
+  './privacy.html',
   './assets/icon.svg'
 ];
 
@@ -87,4 +89,9 @@ self.addEventListener('fetch', function (event) {
       return caches.match(request, { ignoreSearch: true });
     })
   );
+});
+
+// السماح للصفحة بطلب تفعيل النسخة الجديدة فورًا عند توفر تحديث
+self.addEventListener('message', function (event) {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
 });

@@ -5,8 +5,8 @@
 
 /* ================= i18n ================= */
 const I18N = {
-ar:{dir:'rtl',brand:'لاقِي',slogan:'لاقِي... لأن لكل مفقود صاحبًا يبحث عنه',home:'الرئيسية',reports:'البلاغات',map:'الخريطة',stories:'قصص النجاح',chats:'المحادثات',notifications:'الإشعارات',favorites:'المفضلة',profile:'حسابي',admin:'الإدارة',newReport:'بلاغ جديد',login:'تسجيل الدخول',register:'إنشاء حساب',logout:'تسجيل الخروج',logoutAll:'الخروج من كل الأجهزة',search:'ابحث عن غرض مفقود أو موجود…',searchBtn:'بحث',lost:'مفقود',found:'موجود',all:'الكل',nearMe:'القريبة مني',latest:'أحدث البلاغات',viewAll:'عرض الكل',howTitle:'كيف يعمل لاقِي؟',how1:'أنشئ بلاغًا',how1d:'صِف الغرض المفقود أو الموجود مع صورة وموقع تقريبي.',how2:'طابِق وتواصل',how2d:'نقترح البلاغات المتشابهة وتتواصل داخليًا دون كشف بياناتك.',how3:'استعِد بأمان',how3d:'تحقق من الملكية بأسئلة خاصة ثم أكّد الاستعادة من الطرفين.',statsReports:'بلاغ',statsRecovered:'غرض مستعاد',statsUsers:'مستخدم',title:'العنوان',description:'الوصف التفصيلي',category:'التصنيف',color:'اللون',brandName:'العلامة التجارية',eventDate:'تاريخ الفقد / العثور',governorate:'المحافظة',area:'المنطقة',photos:'الصور (حتى 5، كل صورة ≤ 5MB)',extra:'بيانات إضافية (اختياري)',verifyQ:'أسئلة التحقق من الملكية (اختياري — لا تُعرض للعامة في التفاصيل؟ تُعرض للطالب ليجيب عنها)',pickLocation:'حدّد الموقع التقريبي على الخريطة',approxNote:'نقرّب الإحداثيات قبل الحفظ فلا يُحفظ موقعك الدقيق أبدًا.',submit:'نشر البلاغ',save:'حفظ',cancel:'إلغاء',edit:'تعديل',del:'حذف',close:'إغلاق البلاغ',reopen:'إعادة فتح',markRecovered:'تعليم كمستعاد',active:'نشط',closed:'مغلق',recovered:'مستعاد',share:'مشاركة',fav:'حفظ في المفضلة',unfav:'إزالة من المفضلة',flag:'إبلاغ عن محتوى',startChat:'مراسلة صاحب البلاغ',requestRecovery:'طلب استعادة',matches:'بلاغات محتملة المطابقة',matchNote:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية.',similarity:'التشابه',email:'البريد الإلكتروني',password:'كلمة المرور',newPassword:'كلمة المرور الجديدة',name:'الاسم',bio:'نبذة',avatar:'الصورة الشخصية',google:'المتابعة عبر Google',googleSoon:'تسجيل الدخول عبر Google قيد التفعيل قريبًا — استخدم البريد الإلكتروني حاليًا.',forgot:'نسيت كلمة المرور؟',sendReset:'إرسال رابط الاستعادة',noAccount:'ليس لديك حساب؟',haveAccount:'لديك حساب؟',checkEmail:'تحقق من بريدك لتفعيل الحساب ثم سجّل الدخول.',resetSent:'أُرسل رابط استعادة كلمة المرور إلى بريدك.',welcome:'مرحبًا بعودتك',myReports:'بلاغاتي',filters:'تصفية',from:'من تاريخ',to:'إلى تاريخ',type:'النوع',apply:'تطبيق',reset:'تصفير',noResults:'لا نتائج مطابقة.',empty:'لا شيء هنا بعد.',loading:'جارٍ التحميل…',error:'حدث خطأ',loginRequired:'سجّل الدخول للمتابعة.',offline:'أنت غير متصل بالإنترنت — ستعمل بعض الميزات عند عودة الاتصال.',setupTitle:'إعداد Supabase مطلوب',setupBody:'لم يُربط المشروع بعد بقاعدة بيانات. أنشئ مشروع Supabase، شغّل supabase/schema.sql في SQL Editor، ثم املأ SUPABASE_URL و SUPABASE_ANON_KEY في js/config.js. التفاصيل في docs/EXTERNAL-SETUP.md. لا نعرض بيانات وهمية.',send:'إرسال',typeMessage:'اكتب رسالة…',attachImage:'إرفاق صورة',noChats:'لا محادثات بعد. ابدأ من صفحة بلاغ.',unread:'غير مقروء',markAllRead:'تعليم الكل كمقروء',recoveryTitle:'طلب استعادة',answers:'إجابات أسئلة التحقق',message:'رسالة لصاحب البلاغ',sendRequest:'إرسال الطلب',accept:'قبول',reject:'رفض',confirmReceived:'أؤكد الاستعادة',pending:'قيد الانتظار',accepted:'مقبول',rejected:'مرفوض',completed:'مكتمل',cancelled:'ملغي',incomingRequests:'طلبات استعادة واردة',myRequests:'طلباتي',storyTitle:'شارك قصة نجاح',consent:'أوافق صراحة على نشر قصتي بعد مراجعة الإدارة.',submitStory:'إرسال القصة',storyPending:'أُرسلت قصتك وستُنشر بعد موافقة الإدارة.',users:'المستخدمون',suspend:'إيقاف',activate:'تفعيل',suspended:'موقوف',flags:'بلاغات المحتوى',resolve:'حلّ',dismiss:'تجاهل',admins:'المشرفون',audit:'سجل العمليات',addCategory:'إضافة تصنيف',addArea:'إضافة منطقة',slug:'المعرّف (slug)',nameAr:'الاسم بالعربية',nameEn:'الاسم بالإنجليزية',icon:'أيقونة (رمز)',role:'الدور',userId:'معرّف المستخدم (UUID)',add:'إضافة',remove:'إزالة',distance:'يبعد',km:'كم',details:'التفاصيل',reportedOn:'نُشر',confirmDelete:'حذف نهائي؟ لا يمكن التراجع.',savedOk:'تم الحفظ بنجاح.',deletedOk:'تم الحذف.',imageTooBig:'صورة أكبر من 5MB أو نوع غير مدعوم.',maxPhotos:'الحد الأقصى 5 صور.',fillRequired:'املأ الحقول المطلوبة.',privacyNote:'لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',session:'الجلسة',published:'منشورة',approve:'اعتماد',rejectStory:'رفض',open:'مفتوح',resolved:'محلول',dismissed:'متجاهل',conversations:'المحادثات',requests:'طلبات الاستعادة',lostCount:'مفقودة',foundCount:'موجودة',recoveredCount:'مستعادة',flagReason:'سبب الإبلاغ',flagSent:'شكرًا، سيُراجع البلاغ.',ownReport:'هذا بلاغك',chatAbout:'محادثة حول',you:'أنت',setNewPassword:'تعيين كلمة مرور جديدة',updatePassword:'تحديث كلمة المرور',passwordUpdated:'حُدّثت كلمة المرور.',heroSub:'منصة خدمية للمفقودات والموجودات — تبدأ في إدلب، سوريا، وقابلة للتوسع لكل المناطق والدول.',ctaLost:'فقدت شيئًا',ctaFound:'وجدت شيئًا',or:'أو',ctaLostDesc:'انشر بلاغًا وسنطابقه مع الموجودات',ctaFoundDesc:'ساعد صاحبها بالعثور عليها',matchBreakdown:'تفصيل التشابه',catScore:'التصنيف',descScore:'الوصف',locScore:'الموقع',colorScore:'اللون',dateScore:'التاريخ',brandScore:'العلامة',editProfile:'تعديل البيانات',appearance:'المظهر',language:'اللغة',lightMode:'فاتح',darkMode:'داكن',activity:'نشاطي',accountSettings:'إعدادات الحساب',support:'الدعم والتواصل',contactDeveloper:'التواصل مع المطوّر',contactDeveloperSub:'واتساب · فيسبوك · إنستغرام',developerCredit:'برمجة وتطوير',whatsapp:'واتساب',facebook:'فيسبوك',instagram:'إنستغرام',telegram:'تيليغرام',privacyPolicy:'سياسة الخصوصية',verifiedEmail:'بريد مفعّل',memberSince:'عضو منذ',chooseContact:'اختر وسيلة التواصل المناسبة',developerRole:'مطوّر منصة لاقِي',recoveredMine:'استُعيدت',backToProfile:'عودة إلى حسابي',brandLoc:'إدلب، سوريا',homeHeroTitle:'ضاع منك غرض؟ أو لقيت شيئًا؟',homeHeroSub:'ابحث فورًا أو أنشئ بلاغًا مجانيًا في دقيقة',searchPh:'ابحث: هاتف، محفظة، مفاتيح...',ctaLostSub:'أنشئ بلاغ فقد',ctaFoundSub:'ساعد صاحبه',categories:'التصنيفات',showAll:'عرض الكل',showLess:'إظهار أقل',statsCat:'تصنيف',emptyHomeTitle:'لا توجد بلاغات هنا بعد',emptyHomeSub:'كن أول من يضيف بلاغًا مفقودًا أو موجودًا لمساعدة الآخرين.',emptyHomeCta:'أضف أول بلاغ',noMatchTitle:'لا توجد نتائج مطابقة',noMatchSub:'جرّب تغيير التصنيف أو كلمات البحث.',step1Sub:'وصف وصورة وموقع تقريبي',step2Sub:'محادثة آمنة داخل التطبيق',step3Sub:'تحقق من الملكية وأكّد',privacyStrip:'خصوصيتك محمية: لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',justNow:'الآن',minutesAgo:'قبل {n} دقيقة',hoursAgo:'قبل {n} ساعة',daysAgo:'قبل {n} يوم',yesterday:'أمس',adminPanelSub:'إدارة المستخدمين والبلاغات والمحتوى من مكان واحد',searchUsers:'ابحث بالاسم أو المحافظة أو المنطقة…',editUser:'تعديل المستخدم',activeAccount:'نشط',makeAdmin:'ترقية لمشرف',removeAdminRole:'إزالة الإشراف',confirmSuspend:'إيقاف هذا المستخدم؟ لن يتمكن من استخدام حسابه حتى إعادة تفعيله.',confirmMakeAdmin:'ترقية هذا المستخدم إلى مشرف؟',confirmRemoveAdmin:'إزالة صلاحية الإشراف عن هذا المستخدم؟',noUsersFound:'لا مستخدمين مطابقين لبحثك.',loginTitle:'تسجيل الدخول إلى لاقي',loginSub:'مرحبًا بعودتك! ساعد في إعادة المفقودات لأصحابها',registerTitle:'إنشاء حساب جديد',registerSub:'انضم إلى لاقي وساعد في إعادة المفقودات لأصحابها',forgotTitle:'استعادة كلمة المرور',forgotSub:'أدخل بريدك وسنرسل لك رابطًا لتعيين كلمة مرور جديدة',resetSub:'اختر كلمة مرور جديدة لحسابك',rememberMe:'تذكرني',showPassword:'إظهار كلمة المرور',hidePassword:'إخفاء كلمة المرور',createAccount:'إنشاء حساب جديد',authPrivacy:'لا نعرض بريدك أو هاتفك لأي مستخدم آخر',errEmailRequired:'يرجى إدخال البريد الإلكتروني',errEmailInvalid:'يرجى إدخال بريد إلكتروني صحيح',errPasswordRequired:'يرجى إدخال كلمة المرور',errPasswordShort:'كلمة المرور قصيرة — 8 أحرف على الأقل',errNameRequired:'يرجى إدخال الاسم',errWrongCredentials:'البريد الإلكتروني أو كلمة المرور غير صحيحة',errEmailNotConfirmed:'بريدك غير مؤكد بعد — تحقق من رسالة التفعيل في بريدك ثم سجّل الدخول',errRateLimit:'محاولات كثيرة — يرجى الانتظار قليلًا ثم المحاولة مجددًا',errServer:'تعذّر الاتصال بالخادم حاليًا، يرجى المحاولة بعد قليل',errAlreadyRegistered:'يوجد حساب بهذا البريد — جرّب تسجيل الدخول',errWeakPassword:'كلمة المرور ضعيفة — اختر كلمة أطول وأقوى',errSamePassword:'كلمة المرور الجديدة مطابقة للقديمة — اختر كلمة مختلفة',errLinkExpired:'انتهت صلاحية الرابط — اطلب رابطًا جديدًا',errGeneric:'حدث خطأ غير متوقع، يرجى المحاولة بعد قليل',reportsSub:'ابحث وصفِّ بين بلاغات المفقودات والموجودات',results:'نتيجة',advancedFilters:'تصفية متقدمة',mapSub:'مواقع تقريبية للبلاغات النشطة حولك',nearbyReports:'بلاغات قريبة',onMap:'على الخريطة',reportDetails:'تفاصيل البلاغ',back:'رجوع',descriptionLabel:'الوصف',owner:'صاحب البلاغ',formTypeTitle:'نوع البلاغ',formDetailsTitle:'تفاصيل الغرض',formPhotosTitle:'الصور',formLocationTitle:'الموقع والتوقيت',formExtraTitle:'بيانات إضافية',addPhotos:'إضافة صور',photosHint:'حتى 5 صور، كل صورة 5MB كحد أقصى',publishing:'جارٍ النشر…',saving:'جارٍ الحفظ…',chatsSub:'محادثاتك الآمنة داخل لاقي',noMessages:'لا رسائل بعد — ابدأ المحادثة',photoMessage:'صورة',notificationsSub:'آخر تحديثات بلاغاتك ومحادثاتك',favoritesSub:'البلاغات التي حفظتها للرجوع إليها',noFavorites:'لا مفضلة بعد — احفظ بلاغًا من صفحة تفاصيله',storiesSub:'أغراض عادت إلى أصحابها بمساعدة المجتمع',noStories:'لا قصص منشورة بعد',shareStorySub:'شارك تجربتك بعد استعادة غرضك',matchDisclaimer:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية — تحقق دائمًا بأسئلة الملكية قبل التسليم.',approxLocation:'الموقع التقريبي',allTypes:'كل الأنواع',showMore:'عرض المزيد',overview:'نظرة عامة',content:'المحتوى',settings:'الإعدادات',tabAccount:'حسابي',tabSupport:'الدعم',tabAudit:'السجل'},
-en:{dir:'ltr',brand:'LAQI',slogan:'LAQI… because every lost item has an owner searching for it',home:'Home',reports:'Reports',map:'Map',stories:'Success stories',chats:'Chats',notifications:'Notifications',favorites:'Favorites',profile:'My account',admin:'Admin',newReport:'New report',login:'Sign in',register:'Create account',logout:'Sign out',logoutAll:'Sign out everywhere',search:'Search for a lost or found item…',searchBtn:'Search',lost:'Lost',found:'Found',all:'All',nearMe:'Near me',latest:'Latest reports',viewAll:'View all',howTitle:'How LAQI works',how1:'Post a report',how1d:'Describe the lost or found item with a photo and approximate location.',how2:'Match & chat',how2d:'We suggest similar reports; chat internally without exposing your details.',how3:'Recover safely',how3d:'Verify ownership with private questions, then both sides confirm.',statsReports:'Reports',statsRecovered:'Recovered items',statsUsers:'Users',title:'Title',description:'Detailed description',category:'Category',color:'Color',brandName:'Brand',eventDate:'Date lost / found',governorate:'Governorate',area:'Area',photos:'Photos (up to 5, each ≤ 5MB)',extra:'Extra details (optional)',verifyQ:'Ownership verification questions (optional — shown to the claimant to answer)',pickLocation:'Pick the approximate location on the map',approxNote:'Coordinates are rounded before saving; your exact location is never stored.',submit:'Publish report',save:'Save',cancel:'Cancel',edit:'Edit',del:'Delete',close:'Close report',reopen:'Reopen',markRecovered:'Mark recovered',active:'Active',closed:'Closed',recovered:'Recovered',share:'Share',fav:'Save to favorites',unfav:'Remove from favorites',flag:'Report content',startChat:'Message the reporter',requestRecovery:'Request recovery',matches:'Possible matches',matchNote:'Similarity is a helpful suggestion only, not proof of ownership.',similarity:'Similarity',email:'Email',password:'Password',newPassword:'New password',name:'Name',bio:'Bio',avatar:'Profile photo',google:'Continue with Google',googleSoon:'Google sign-in is being enabled soon — please use email for now.',forgot:'Forgot password?',sendReset:'Send reset link',noAccount:'No account yet?',haveAccount:'Already have an account?',checkEmail:'Check your email to confirm your account, then sign in.',resetSent:'A password reset link was sent to your email.',welcome:'Welcome back',myReports:'My reports',filters:'Filters',from:'From date',to:'To date',type:'Type',apply:'Apply',reset:'Reset',noResults:'No matching results.',empty:'Nothing here yet.',loading:'Loading…',error:'Something went wrong',loginRequired:'Please sign in to continue.',offline:'You are offline — some features resume when connection returns.',setupTitle:'Supabase setup required',setupBody:'This deployment is not connected to a database yet. Create a Supabase project, run supabase/schema.sql in the SQL Editor, then fill SUPABASE_URL and SUPABASE_ANON_KEY in js/config.js. See docs/EXTERNAL-SETUP.md. We never show fake data.',send:'Send',typeMessage:'Type a message…',attachImage:'Attach image',noChats:'No chats yet. Start from a report page.',unread:'Unread',markAllRead:'Mark all read',recoveryTitle:'Recovery request',answers:'Answers to verification questions',message:'Message to the reporter',sendRequest:'Send request',accept:'Accept',reject:'Reject',confirmReceived:'I confirm recovery',pending:'Pending',accepted:'Accepted',rejected:'Rejected',completed:'Completed',cancelled:'Cancelled',incomingRequests:'Incoming recovery requests',myRequests:'My requests',storyTitle:'Share a success story',consent:'I explicitly consent to publishing my story after admin review.',submitStory:'Submit story',storyPending:'Your story was sent and will be published after admin approval.',users:'Users',suspend:'Suspend',activate:'Activate',suspended:'Suspended',flags:'Content flags',resolve:'Resolve',dismiss:'Dismiss',admins:'Admins',audit:'Audit log',addCategory:'Add category',addArea:'Add area',slug:'Slug',nameAr:'Arabic name',nameEn:'English name',icon:'Icon (symbol)',role:'Role',userId:'User ID (UUID)',add:'Add',remove:'Remove',distance:'away',km:'km',details:'Details',reportedOn:'Posted',confirmDelete:'Delete permanently? This cannot be undone.',savedOk:'Saved successfully.',deletedOk:'Deleted.',imageTooBig:'Image over 5MB or unsupported type.',maxPhotos:'Maximum 5 photos.',fillRequired:'Please fill required fields.',privacyNote:'We never show your email, phone, or exact location to other users.',session:'Session',published:'Published',approve:'Approve',rejectStory:'Reject',open:'Open',resolved:'Resolved',dismissed:'Dismissed',conversations:'Conversations',requests:'Recovery requests',lostCount:'Lost',foundCount:'Found',recoveredCount:'Recovered',flagReason:'Reason for flagging',flagSent:'Thanks, this will be reviewed.',ownReport:'This is your report',chatAbout:'Chat about',you:'You',setNewPassword:'Set a new password',updatePassword:'Update password',passwordUpdated:'Password updated.',heroSub:'A community service for lost & found — starting in Idlib, Syria, ready to expand everywhere.',ctaLost:'Lost item',ctaFound:'Found item',or:'or',ctaLostDesc:'Post a report and we will match it with found items',ctaFoundDesc:'Help its owner find it',matchBreakdown:'Similarity breakdown',catScore:'Category',descScore:'Description',locScore:'Location',colorScore:'Color',dateScore:'Date',brandScore:'Brand',editProfile:'Edit details',appearance:'Appearance',language:'Language',lightMode:'Light',darkMode:'Dark',activity:'My activity',accountSettings:'Account settings',support:'Support & contact',contactDeveloper:'Contact the developer',contactDeveloperSub:'WhatsApp · Facebook · Instagram',developerCredit:'Designed & developed by',whatsapp:'WhatsApp',facebook:'Facebook',instagram:'Instagram',telegram:'Telegram',privacyPolicy:'Privacy policy',verifiedEmail:'Verified email',memberSince:'Member since',chooseContact:'Choose how to reach us',developerRole:'Developer of the LAQI platform',recoveredMine:'Recovered',backToProfile:'Back to my account',brandLoc:'Idlib, Syria',homeHeroTitle:'Lost something? Or found an item?',homeHeroSub:'Search fast or post a free report in under a minute',searchPh:'Search: phone, wallet, keys...',ctaLostSub:'Report lost',ctaFoundSub:'Help return it',categories:'Categories',showAll:'Show all',showLess:'Show less',statsCat:'categories',emptyHomeTitle:'No reports yet',emptyHomeSub:'Be the first to post a lost or found item to help your community.',emptyHomeCta:'Post first report',noMatchTitle:'No matching reports',noMatchSub:'Try clearing filters or using a different keyword.',step1Sub:'Photo, notes & rough area',step2Sub:'Private in-app messaging',step3Sub:'Verify & confirm handover',privacyStrip:'Your privacy is protected: email, phone, and exact location are never shown.',justNow:'Just now',minutesAgo:'{n}m ago',hoursAgo:'{n}h ago',daysAgo:'{n}d ago',yesterday:'Yesterday',adminPanelSub:'Manage users, reports, and content in one place',searchUsers:'Search by name, governorate, or area…',editUser:'Edit user',activeAccount:'Active',makeAdmin:'Make admin',removeAdminRole:'Remove admin',confirmSuspend:'Suspend this user? They will not be able to use their account until reactivated.',confirmMakeAdmin:'Promote this user to admin?',confirmRemoveAdmin:'Remove admin access from this user?',noUsersFound:'No users match your search.',loginTitle:'Sign in to LAQI',loginSub:'Welcome back! Help return lost items to their owners',registerTitle:'Create a new account',registerSub:'Join LAQI and help return lost items to their owners',forgotTitle:'Reset your password',forgotSub:'Enter your email and we will send you a link to set a new password',resetSub:'Choose a new password for your account',rememberMe:'Remember me',showPassword:'Show password',hidePassword:'Hide password',createAccount:'Create a new account',authPrivacy:'We never show your email or phone to any other user',errEmailRequired:'Please enter your email',errEmailInvalid:'Please enter a valid email address',errPasswordRequired:'Please enter your password',errPasswordShort:'Password is too short — at least 8 characters',errNameRequired:'Please enter your name',errWrongCredentials:'Incorrect email or password',errEmailNotConfirmed:'Your email is not confirmed yet — check the activation message in your inbox, then sign in',errRateLimit:'Too many attempts — please wait a little and try again',errServer:'Could not reach the server right now, please try again shortly',errAlreadyRegistered:'An account with this email already exists — try signing in',errWeakPassword:'Password is too weak — choose a longer, stronger one',errSamePassword:'The new password matches the old one — choose a different password',errLinkExpired:'This link has expired — request a new one',errGeneric:'Something unexpected happened, please try again shortly',reportsSub:'Search and filter lost & found reports',results:'results',advancedFilters:'Advanced filters',mapSub:'Approximate locations of active reports around you',nearbyReports:'Nearby reports',onMap:'on the map',reportDetails:'Report details',back:'Back',descriptionLabel:'Description',owner:'Reporter',formTypeTitle:'Report type',formDetailsTitle:'Item details',formPhotosTitle:'Photos',formLocationTitle:'Location & date',formExtraTitle:'Extra details',addPhotos:'Add photos',photosHint:'Up to 5 photos, 5MB each max',publishing:'Publishing…',saving:'Saving…',chatsSub:'Your safe in-app conversations',noMessages:'No messages yet — start the conversation',photoMessage:'Photo',notificationsSub:'Latest updates on your reports and chats',favoritesSub:'Reports you saved to revisit',noFavorites:'No favorites yet — save a report from its details page',storiesSub:'Items returned to their owners with community help',noStories:'No published stories yet',shareStorySub:'Share your experience after recovering your item',matchDisclaimer:'Similarity is a helpful suggestion only, not proof of ownership — always verify with ownership questions before handover.',approxLocation:'Approximate location',allTypes:'All types',showMore:'Show more',overview:'Overview',content:'Content',settings:'Settings',tabAccount:'Account',tabSupport:'Support',tabAudit:'Audit'}
+ar:{dir:'rtl',brand:'لاقِي',slogan:'لاقِي... لأن لكل مفقود صاحبًا يبحث عنه',home:'الرئيسية',reports:'البلاغات',map:'الخريطة',stories:'قصص النجاح',chats:'المحادثات',notifications:'الإشعارات',favorites:'المفضلة',profile:'حسابي',admin:'الإدارة',newReport:'بلاغ جديد',login:'تسجيل الدخول',register:'إنشاء حساب',logout:'تسجيل الخروج',logoutAll:'الخروج من كل الأجهزة',search:'ابحث عن غرض مفقود أو موجود…',searchBtn:'بحث',lost:'مفقود',found:'موجود',all:'الكل',nearMe:'القريبة مني',latest:'أحدث البلاغات',viewAll:'عرض الكل',howTitle:'كيف يعمل لاقِي؟',how1:'أنشئ بلاغًا',how1d:'صِف الغرض المفقود أو الموجود مع صورة وموقع تقريبي.',how2:'طابِق وتواصل',how2d:'نقترح البلاغات المتشابهة وتتواصل داخليًا دون كشف بياناتك.',how3:'استعِد بأمان',how3d:'تحقق من الملكية بأسئلة خاصة ثم أكّد الاستعادة من الطرفين.',statsReports:'بلاغ',statsRecovered:'غرض مستعاد',statsUsers:'مستخدم',title:'العنوان',description:'الوصف التفصيلي',category:'التصنيف',color:'اللون',brandName:'العلامة التجارية',eventDate:'تاريخ الفقد / العثور',governorate:'المحافظة',area:'المنطقة',photos:'الصور (حتى 5، كل صورة ≤ 5MB)',extra:'بيانات إضافية (اختياري)',verifyQ:'أسئلة التحقق من الملكية (اختياري — لا تُعرض للعامة في التفاصيل؟ تُعرض للطالب ليجيب عنها)',pickLocation:'حدّد الموقع التقريبي على الخريطة',approxNote:'نقرّب الإحداثيات قبل الحفظ فلا يُحفظ موقعك الدقيق أبدًا.',submit:'نشر البلاغ',save:'حفظ',cancel:'إلغاء',edit:'تعديل',del:'حذف',close:'إغلاق البلاغ',reopen:'إعادة فتح',markRecovered:'تعليم كمستعاد',active:'نشط',closed:'مغلق',recovered:'مستعاد',share:'مشاركة',fav:'حفظ في المفضلة',unfav:'إزالة من المفضلة',flag:'إبلاغ عن محتوى',startChat:'مراسلة صاحب البلاغ',requestRecovery:'طلب استعادة',matches:'بلاغات محتملة المطابقة',matchNote:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية.',similarity:'التشابه',email:'البريد الإلكتروني',password:'كلمة المرور',newPassword:'كلمة المرور الجديدة',name:'الاسم',bio:'نبذة',avatar:'الصورة الشخصية',google:'المتابعة عبر Google',googleSoon:'تسجيل الدخول عبر Google قيد التفعيل قريبًا — استخدم البريد الإلكتروني حاليًا.',forgot:'نسيت كلمة المرور؟',sendReset:'إرسال رابط الاستعادة',noAccount:'ليس لديك حساب؟',haveAccount:'لديك حساب؟',checkEmail:'تحقق من بريدك لتفعيل الحساب ثم سجّل الدخول.',resetSent:'أُرسل رابط استعادة كلمة المرور إلى بريدك.',welcome:'مرحبًا بعودتك',myReports:'بلاغاتي',filters:'تصفية',from:'من تاريخ',to:'إلى تاريخ',type:'النوع',apply:'تطبيق',reset:'تصفير',noResults:'لا نتائج مطابقة.',empty:'لا شيء هنا بعد.',loading:'جارٍ التحميل…',error:'حدث خطأ',loginRequired:'سجّل الدخول للمتابعة.',offline:'أنت غير متصل بالإنترنت — ستعمل بعض الميزات عند عودة الاتصال.',setupTitle:'إعداد Supabase مطلوب',setupBody:'لم يُربط المشروع بعد بقاعدة بيانات. أنشئ مشروع Supabase، شغّل supabase/schema.sql في SQL Editor، ثم املأ SUPABASE_URL و SUPABASE_ANON_KEY في js/config.js. التفاصيل في docs/EXTERNAL-SETUP.md. لا نعرض بيانات وهمية.',send:'إرسال',typeMessage:'اكتب رسالة…',attachImage:'إرفاق صورة',noChats:'لا محادثات بعد. ابدأ من صفحة بلاغ.',unread:'غير مقروء',markAllRead:'تعليم الكل كمقروء',recoveryTitle:'طلب استعادة',answers:'إجابات أسئلة التحقق',message:'رسالة لصاحب البلاغ',sendRequest:'إرسال الطلب',accept:'قبول',reject:'رفض',confirmReceived:'أؤكد الاستعادة',pending:'قيد الانتظار',accepted:'مقبول',rejected:'مرفوض',completed:'مكتمل',cancelled:'ملغي',incomingRequests:'طلبات استعادة واردة',myRequests:'طلباتي',storyTitle:'شارك قصة نجاح',consent:'أوافق صراحة على نشر قصتي بعد مراجعة الإدارة.',submitStory:'إرسال القصة',storyPending:'أُرسلت قصتك وستُنشر بعد موافقة الإدارة.',users:'المستخدمون',suspend:'إيقاف',activate:'تفعيل',suspended:'موقوف',flags:'بلاغات المحتوى',resolve:'حلّ',dismiss:'تجاهل',admins:'المشرفون',audit:'سجل العمليات',addCategory:'إضافة تصنيف',addArea:'إضافة منطقة',slug:'المعرّف (slug)',nameAr:'الاسم بالعربية',nameEn:'الاسم بالإنجليزية',icon:'أيقونة (رمز)',role:'الدور',userId:'معرّف المستخدم (UUID)',add:'إضافة',remove:'إزالة',distance:'يبعد',km:'كم',details:'التفاصيل',reportedOn:'نُشر',confirmDelete:'حذف نهائي؟ لا يمكن التراجع.',savedOk:'تم الحفظ بنجاح.',deletedOk:'تم الحذف.',imageTooBig:'صورة أكبر من 5MB أو نوع غير مدعوم.',maxPhotos:'الحد الأقصى 5 صور.',fillRequired:'املأ الحقول المطلوبة.',privacyNote:'لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',session:'الجلسة',published:'منشورة',approve:'اعتماد',rejectStory:'رفض',open:'مفتوح',resolved:'محلول',dismissed:'متجاهل',conversations:'المحادثات',requests:'طلبات الاستعادة',lostCount:'مفقودة',foundCount:'موجودة',recoveredCount:'مستعادة',flagReason:'سبب الإبلاغ',flagSent:'شكرًا، سيُراجع البلاغ.',ownReport:'هذا بلاغك',chatAbout:'محادثة حول',you:'أنت',setNewPassword:'تعيين كلمة مرور جديدة',updatePassword:'تحديث كلمة المرور',passwordUpdated:'حُدّثت كلمة المرور.',heroSub:'منصة خدمية للمفقودات والموجودات — تبدأ في إدلب، سوريا، وقابلة للتوسع لكل المناطق والدول.',ctaLost:'فقدت شيئًا',ctaFound:'وجدت شيئًا',or:'أو',ctaLostDesc:'انشر بلاغًا وسنطابقه مع الموجودات',ctaFoundDesc:'ساعد صاحبها بالعثور عليها',matchBreakdown:'تفصيل التشابه',catScore:'التصنيف',descScore:'الوصف',locScore:'الموقع',colorScore:'اللون',dateScore:'التاريخ',brandScore:'العلامة',editProfile:'تعديل البيانات',appearance:'المظهر',language:'اللغة',lightMode:'فاتح',darkMode:'داكن',activity:'نشاطي',accountSettings:'إعدادات الحساب',support:'الدعم والتواصل',contactDeveloper:'التواصل مع المطوّر',contactDeveloperSub:'واتساب · فيسبوك · إنستغرام',developerCredit:'برمجة وتطوير',whatsapp:'واتساب',facebook:'فيسبوك',instagram:'إنستغرام',telegram:'تيليغرام',privacyPolicy:'سياسة الخصوصية',verifiedEmail:'بريد مفعّل',memberSince:'عضو منذ',chooseContact:'اختر وسيلة التواصل المناسبة',developerRole:'مطوّر منصة لاقِي',recoveredMine:'استُعيدت',backToProfile:'عودة إلى حسابي',brandLoc:'إدلب، سوريا',homeHeroTitle:'ضاع منك غرض؟ أو لقيت شيئًا؟',homeHeroSub:'ابحث فورًا أو أنشئ بلاغًا مجانيًا في دقيقة',searchPh:'ابحث: هاتف، محفظة، مفاتيح...',ctaLostSub:'أنشئ بلاغ فقد',ctaFoundSub:'ساعد صاحبه',categories:'التصنيفات',showAll:'عرض الكل',showLess:'إظهار أقل',statsCat:'تصنيف',emptyHomeTitle:'لا توجد بلاغات هنا بعد',emptyHomeSub:'كن أول من يضيف بلاغًا مفقودًا أو موجودًا لمساعدة الآخرين.',emptyHomeCta:'أضف أول بلاغ',noMatchTitle:'لا توجد نتائج مطابقة',noMatchSub:'جرّب تغيير التصنيف أو كلمات البحث.',step1Sub:'وصف وصورة وموقع تقريبي',step2Sub:'محادثة آمنة داخل التطبيق',step3Sub:'تحقق من الملكية وأكّد',privacyStrip:'خصوصيتك محمية: لا نعرض بريدك أو هاتفك أو موقعك الدقيق لأي مستخدم آخر.',justNow:'الآن',minutesAgo:'قبل {n} دقيقة',hoursAgo:'قبل {n} ساعة',daysAgo:'قبل {n} يوم',yesterday:'أمس',adminPanelSub:'إدارة المستخدمين والبلاغات والمحتوى من مكان واحد',searchUsers:'ابحث بالاسم أو المحافظة أو المنطقة…',editUser:'تعديل المستخدم',activeAccount:'نشط',makeAdmin:'ترقية لمشرف',removeAdminRole:'إزالة الإشراف',confirmSuspend:'إيقاف هذا المستخدم؟ لن يتمكن من استخدام حسابه حتى إعادة تفعيله.',confirmMakeAdmin:'ترقية هذا المستخدم إلى مشرف؟',confirmRemoveAdmin:'إزالة صلاحية الإشراف عن هذا المستخدم؟',noUsersFound:'لا مستخدمين مطابقين لبحثك.',loginTitle:'تسجيل الدخول إلى لاقي',loginSub:'مرحبًا بعودتك! ساعد في إعادة المفقودات لأصحابها',registerTitle:'إنشاء حساب جديد',registerSub:'انضم إلى لاقي وساعد في إعادة المفقودات لأصحابها',forgotTitle:'استعادة كلمة المرور',forgotSub:'أدخل بريدك وسنرسل لك رابطًا لتعيين كلمة مرور جديدة',resetSub:'اختر كلمة مرور جديدة لحسابك',rememberMe:'تذكرني',showPassword:'إظهار كلمة المرور',hidePassword:'إخفاء كلمة المرور',createAccount:'إنشاء حساب جديد',authPrivacy:'لا نعرض بريدك أو هاتفك لأي مستخدم آخر',errEmailRequired:'يرجى إدخال البريد الإلكتروني',errEmailInvalid:'يرجى إدخال بريد إلكتروني صحيح',errPasswordRequired:'يرجى إدخال كلمة المرور',errPasswordShort:'كلمة المرور قصيرة — 8 أحرف على الأقل',errNameRequired:'يرجى إدخال الاسم',errWrongCredentials:'البريد الإلكتروني أو كلمة المرور غير صحيحة',errEmailNotConfirmed:'بريدك غير مؤكد بعد — تحقق من رسالة التفعيل في بريدك ثم سجّل الدخول',errRateLimit:'محاولات كثيرة — يرجى الانتظار قليلًا ثم المحاولة مجددًا',errServer:'تعذّر الاتصال بالخادم حاليًا، يرجى المحاولة بعد قليل',errAlreadyRegistered:'يوجد حساب بهذا البريد — جرّب تسجيل الدخول',errWeakPassword:'كلمة المرور ضعيفة — اختر كلمة أطول وأقوى',errSamePassword:'كلمة المرور الجديدة مطابقة للقديمة — اختر كلمة مختلفة',errLinkExpired:'انتهت صلاحية الرابط — اطلب رابطًا جديدًا',errGeneric:'حدث خطأ غير متوقع، يرجى المحاولة بعد قليل',reportsSub:'ابحث وصفِّ بين بلاغات المفقودات والموجودات',results:'نتيجة',advancedFilters:'تصفية متقدمة',mapSub:'مواقع تقريبية للبلاغات النشطة حولك',nearbyReports:'بلاغات قريبة',onMap:'على الخريطة',reportDetails:'تفاصيل البلاغ',back:'رجوع',descriptionLabel:'الوصف',owner:'صاحب البلاغ',formTypeTitle:'نوع البلاغ',formDetailsTitle:'تفاصيل الغرض',formPhotosTitle:'الصور',formLocationTitle:'الموقع والتوقيت',formExtraTitle:'بيانات إضافية',addPhotos:'إضافة صور',photosHint:'حتى 5 صور، كل صورة 5MB كحد أقصى',publishing:'جارٍ النشر…',saving:'جارٍ الحفظ…',chatsSub:'محادثاتك الآمنة داخل لاقي',noMessages:'لا رسائل بعد — ابدأ المحادثة',photoMessage:'صورة',notificationsSub:'آخر تحديثات بلاغاتك ومحادثاتك',favoritesSub:'البلاغات التي حفظتها للرجوع إليها',noFavorites:'لا مفضلة بعد — احفظ بلاغًا من صفحة تفاصيله',storiesSub:'أغراض عادت إلى أصحابها بمساعدة المجتمع',noStories:'لا قصص منشورة بعد',shareStorySub:'شارك تجربتك بعد استعادة غرضك',matchDisclaimer:'نسبة التشابه اقتراح للمساعدة فقط وليست إثباتًا للملكية — تحقق دائمًا بأسئلة الملكية قبل التسليم.',approxLocation:'الموقع التقريبي',allTypes:'كل الأنواع',showMore:'عرض المزيد',overview:'نظرة عامة',content:'المحتوى',settings:'الإعدادات',tabAccount:'حسابي',tabSupport:'الدعم',tabAudit:'السجل',qrCard:'بطاقة مشاركة QR',qrCardTitle:'بطاقة مشاركة البلاغ',qrScan:'امسح الرمز لفتح البلاغ في لاقي',qrDownload:'تنزيل الصورة',qrShare:'مشاركة البطاقة',qrPreparing:'جارٍ تجهيز البطاقة…',qrFailed:'تعذّر تجهيز بطاقة المشاركة حاليًا — تحقق من الاتصال وحاول مجددًا.',qrPrivacy:'البطاقة لا تتضمن أي بيانات شخصية — المنطقة التقريبية فقط.',drafts:'مسودات بانتظار الإرسال',draftsSub:'بلاغات محفوظة على جهازك ستُنشر عند عودة الاتصال',draftSaved:'حُفظ البلاغ كمسودة على جهازك — سيُنشر عند عودة الاتصال.',draftPublish:'نشر الآن',draftEmpty:'لا مسودات بانتظار الإرسال.',draftPublished:'نُشرت المسودة بنجاح.',draftFailed:'تعذّر نشر المسودة الآن — ستبقى محفوظة لإعادة المحاولة.',saveDraft:'حفظ كمسودة',watchTitle:'راقب منطقتي',watchSub:'يصلك إشعار داخل التطبيق عند نشر بلاغ جديد يطابق منطقتك أو تصنيفك',watchAdd:'إضافة تنبيه',watchAnyArea:'كل المناطق',watchAnyCat:'كل التصنيفات',watchEmpty:'لا تنبيهات مراقبة بعد — أضف منطقة أو تصنيفًا يهمّك.',watchAdded:'أُضيف تنبيه المراقبة.',watchRemoved:'حُذف تنبيه المراقبة.',watchExists:'هذا التنبيه موجود أصلًا.',watchNeedPick:'اختر منطقة أو تصنيفًا على الأقل.',watchUnavailable:'ميزة المراقبة تُفعَّل قريبًا على الخادم — حاول لاحقًا.',blurTool:'طمس معلومات حساسة',blurHint:'مرّر الفرشاة فوق الرقم أو المعلومة الحساسة قبل الرفع — تُرفع النسخة المطموسة فقط.',blurUndo:'تراجع',blurReset:'إعادة الأصل',blurApply:'حفظ الصورة المطموسة',blurBrush:'حجم الفرشاة',blurDone:'طُمست الصورة — ستُرفع النسخة المطموسة فقط.',blurFailed:'تعذّر فتح الصورة للطمس.',onlineBack:'عاد الاتصال بالإنترنت.',watch:'تنبيه منطقة'},
+en:{dir:'ltr',brand:'LAQI',slogan:'LAQI… because every lost item has an owner searching for it',home:'Home',reports:'Reports',map:'Map',stories:'Success stories',chats:'Chats',notifications:'Notifications',favorites:'Favorites',profile:'My account',admin:'Admin',newReport:'New report',login:'Sign in',register:'Create account',logout:'Sign out',logoutAll:'Sign out everywhere',search:'Search for a lost or found item…',searchBtn:'Search',lost:'Lost',found:'Found',all:'All',nearMe:'Near me',latest:'Latest reports',viewAll:'View all',howTitle:'How LAQI works',how1:'Post a report',how1d:'Describe the lost or found item with a photo and approximate location.',how2:'Match & chat',how2d:'We suggest similar reports; chat internally without exposing your details.',how3:'Recover safely',how3d:'Verify ownership with private questions, then both sides confirm.',statsReports:'Reports',statsRecovered:'Recovered items',statsUsers:'Users',title:'Title',description:'Detailed description',category:'Category',color:'Color',brandName:'Brand',eventDate:'Date lost / found',governorate:'Governorate',area:'Area',photos:'Photos (up to 5, each ≤ 5MB)',extra:'Extra details (optional)',verifyQ:'Ownership verification questions (optional — shown to the claimant to answer)',pickLocation:'Pick the approximate location on the map',approxNote:'Coordinates are rounded before saving; your exact location is never stored.',submit:'Publish report',save:'Save',cancel:'Cancel',edit:'Edit',del:'Delete',close:'Close report',reopen:'Reopen',markRecovered:'Mark recovered',active:'Active',closed:'Closed',recovered:'Recovered',share:'Share',fav:'Save to favorites',unfav:'Remove from favorites',flag:'Report content',startChat:'Message the reporter',requestRecovery:'Request recovery',matches:'Possible matches',matchNote:'Similarity is a helpful suggestion only, not proof of ownership.',similarity:'Similarity',email:'Email',password:'Password',newPassword:'New password',name:'Name',bio:'Bio',avatar:'Profile photo',google:'Continue with Google',googleSoon:'Google sign-in is being enabled soon — please use email for now.',forgot:'Forgot password?',sendReset:'Send reset link',noAccount:'No account yet?',haveAccount:'Already have an account?',checkEmail:'Check your email to confirm your account, then sign in.',resetSent:'A password reset link was sent to your email.',welcome:'Welcome back',myReports:'My reports',filters:'Filters',from:'From date',to:'To date',type:'Type',apply:'Apply',reset:'Reset',noResults:'No matching results.',empty:'Nothing here yet.',loading:'Loading…',error:'Something went wrong',loginRequired:'Please sign in to continue.',offline:'You are offline — some features resume when connection returns.',setupTitle:'Supabase setup required',setupBody:'This deployment is not connected to a database yet. Create a Supabase project, run supabase/schema.sql in the SQL Editor, then fill SUPABASE_URL and SUPABASE_ANON_KEY in js/config.js. See docs/EXTERNAL-SETUP.md. We never show fake data.',send:'Send',typeMessage:'Type a message…',attachImage:'Attach image',noChats:'No chats yet. Start from a report page.',unread:'Unread',markAllRead:'Mark all read',recoveryTitle:'Recovery request',answers:'Answers to verification questions',message:'Message to the reporter',sendRequest:'Send request',accept:'Accept',reject:'Reject',confirmReceived:'I confirm recovery',pending:'Pending',accepted:'Accepted',rejected:'Rejected',completed:'Completed',cancelled:'Cancelled',incomingRequests:'Incoming recovery requests',myRequests:'My requests',storyTitle:'Share a success story',consent:'I explicitly consent to publishing my story after admin review.',submitStory:'Submit story',storyPending:'Your story was sent and will be published after admin approval.',users:'Users',suspend:'Suspend',activate:'Activate',suspended:'Suspended',flags:'Content flags',resolve:'Resolve',dismiss:'Dismiss',admins:'Admins',audit:'Audit log',addCategory:'Add category',addArea:'Add area',slug:'Slug',nameAr:'Arabic name',nameEn:'English name',icon:'Icon (symbol)',role:'Role',userId:'User ID (UUID)',add:'Add',remove:'Remove',distance:'away',km:'km',details:'Details',reportedOn:'Posted',confirmDelete:'Delete permanently? This cannot be undone.',savedOk:'Saved successfully.',deletedOk:'Deleted.',imageTooBig:'Image over 5MB or unsupported type.',maxPhotos:'Maximum 5 photos.',fillRequired:'Please fill required fields.',privacyNote:'We never show your email, phone, or exact location to other users.',session:'Session',published:'Published',approve:'Approve',rejectStory:'Reject',open:'Open',resolved:'Resolved',dismissed:'Dismissed',conversations:'Conversations',requests:'Recovery requests',lostCount:'Lost',foundCount:'Found',recoveredCount:'Recovered',flagReason:'Reason for flagging',flagSent:'Thanks, this will be reviewed.',ownReport:'This is your report',chatAbout:'Chat about',you:'You',setNewPassword:'Set a new password',updatePassword:'Update password',passwordUpdated:'Password updated.',heroSub:'A community service for lost & found — starting in Idlib, Syria, ready to expand everywhere.',ctaLost:'Lost item',ctaFound:'Found item',or:'or',ctaLostDesc:'Post a report and we will match it with found items',ctaFoundDesc:'Help its owner find it',matchBreakdown:'Similarity breakdown',catScore:'Category',descScore:'Description',locScore:'Location',colorScore:'Color',dateScore:'Date',brandScore:'Brand',editProfile:'Edit details',appearance:'Appearance',language:'Language',lightMode:'Light',darkMode:'Dark',activity:'My activity',accountSettings:'Account settings',support:'Support & contact',contactDeveloper:'Contact the developer',contactDeveloperSub:'WhatsApp · Facebook · Instagram',developerCredit:'Designed & developed by',whatsapp:'WhatsApp',facebook:'Facebook',instagram:'Instagram',telegram:'Telegram',privacyPolicy:'Privacy policy',verifiedEmail:'Verified email',memberSince:'Member since',chooseContact:'Choose how to reach us',developerRole:'Developer of the LAQI platform',recoveredMine:'Recovered',backToProfile:'Back to my account',brandLoc:'Idlib, Syria',homeHeroTitle:'Lost something? Or found an item?',homeHeroSub:'Search fast or post a free report in under a minute',searchPh:'Search: phone, wallet, keys...',ctaLostSub:'Report lost',ctaFoundSub:'Help return it',categories:'Categories',showAll:'Show all',showLess:'Show less',statsCat:'categories',emptyHomeTitle:'No reports yet',emptyHomeSub:'Be the first to post a lost or found item to help your community.',emptyHomeCta:'Post first report',noMatchTitle:'No matching reports',noMatchSub:'Try clearing filters or using a different keyword.',step1Sub:'Photo, notes & rough area',step2Sub:'Private in-app messaging',step3Sub:'Verify & confirm handover',privacyStrip:'Your privacy is protected: email, phone, and exact location are never shown.',justNow:'Just now',minutesAgo:'{n}m ago',hoursAgo:'{n}h ago',daysAgo:'{n}d ago',yesterday:'Yesterday',adminPanelSub:'Manage users, reports, and content in one place',searchUsers:'Search by name, governorate, or area…',editUser:'Edit user',activeAccount:'Active',makeAdmin:'Make admin',removeAdminRole:'Remove admin',confirmSuspend:'Suspend this user? They will not be able to use their account until reactivated.',confirmMakeAdmin:'Promote this user to admin?',confirmRemoveAdmin:'Remove admin access from this user?',noUsersFound:'No users match your search.',loginTitle:'Sign in to LAQI',loginSub:'Welcome back! Help return lost items to their owners',registerTitle:'Create a new account',registerSub:'Join LAQI and help return lost items to their owners',forgotTitle:'Reset your password',forgotSub:'Enter your email and we will send you a link to set a new password',resetSub:'Choose a new password for your account',rememberMe:'Remember me',showPassword:'Show password',hidePassword:'Hide password',createAccount:'Create a new account',authPrivacy:'We never show your email or phone to any other user',errEmailRequired:'Please enter your email',errEmailInvalid:'Please enter a valid email address',errPasswordRequired:'Please enter your password',errPasswordShort:'Password is too short — at least 8 characters',errNameRequired:'Please enter your name',errWrongCredentials:'Incorrect email or password',errEmailNotConfirmed:'Your email is not confirmed yet — check the activation message in your inbox, then sign in',errRateLimit:'Too many attempts — please wait a little and try again',errServer:'Could not reach the server right now, please try again shortly',errAlreadyRegistered:'An account with this email already exists — try signing in',errWeakPassword:'Password is too weak — choose a longer, stronger one',errSamePassword:'The new password matches the old one — choose a different password',errLinkExpired:'This link has expired — request a new one',errGeneric:'Something unexpected happened, please try again shortly',reportsSub:'Search and filter lost & found reports',results:'results',advancedFilters:'Advanced filters',mapSub:'Approximate locations of active reports around you',nearbyReports:'Nearby reports',onMap:'on the map',reportDetails:'Report details',back:'Back',descriptionLabel:'Description',owner:'Reporter',formTypeTitle:'Report type',formDetailsTitle:'Item details',formPhotosTitle:'Photos',formLocationTitle:'Location & date',formExtraTitle:'Extra details',addPhotos:'Add photos',photosHint:'Up to 5 photos, 5MB each max',publishing:'Publishing…',saving:'Saving…',chatsSub:'Your safe in-app conversations',noMessages:'No messages yet — start the conversation',photoMessage:'Photo',notificationsSub:'Latest updates on your reports and chats',favoritesSub:'Reports you saved to revisit',noFavorites:'No favorites yet — save a report from its details page',storiesSub:'Items returned to their owners with community help',noStories:'No published stories yet',shareStorySub:'Share your experience after recovering your item',matchDisclaimer:'Similarity is a helpful suggestion only, not proof of ownership — always verify with ownership questions before handover.',approxLocation:'Approximate location',allTypes:'All types',showMore:'Show more',overview:'Overview',content:'Content',settings:'Settings',tabAccount:'Account',tabSupport:'Support',tabAudit:'Audit',qrCard:'QR share card',qrCardTitle:'Report share card',qrScan:'Scan to open this report in LAQI',qrDownload:'Download image',qrShare:'Share card',qrPreparing:'Preparing card…',qrFailed:'Could not prepare the share card right now — check your connection and try again.',qrPrivacy:'The card contains no personal data — approximate area only.',drafts:'Drafts awaiting sending',draftsSub:'Reports saved on your device, published when connection returns',draftSaved:'Report saved as a draft on your device — it will publish when connection returns.',draftPublish:'Publish now',draftEmpty:'No drafts awaiting sending.',draftPublished:'Draft published successfully.',draftFailed:'Could not publish the draft now — it stays saved for retry.',saveDraft:'Save as draft',watchTitle:'Watch my area',watchSub:'Get an in-app notification when a new report matches your area or category',watchAdd:'Add alert',watchAnyArea:'All areas',watchAnyCat:'All categories',watchEmpty:'No watch alerts yet — add an area or category you care about.',watchAdded:'Watch alert added.',watchRemoved:'Watch alert removed.',watchExists:'This alert already exists.',watchNeedPick:'Pick at least an area or a category.',watchUnavailable:'Watch alerts are being enabled on the server soon — try again later.',blurTool:'Blur sensitive info',blurHint:'Brush over the number or sensitive detail before uploading — only the blurred copy is uploaded.',blurUndo:'Undo',blurReset:'Restore original',blurApply:'Save blurred photo',blurBrush:'Brush size',blurDone:'Photo blurred — only the blurred copy will be uploaded.',blurFailed:'Could not open this photo for blurring.',onlineBack:'Back online.',watch:'Area alert'}
 };
 let lang = localStorage.getItem('laqi_lang') || (window.LAQI_CONFIG && window.LAQI_CONFIG.DEFAULT_LANG) || 'ar';
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.ar[k] || k;
@@ -66,8 +66,27 @@ function applyLang(){ document.documentElement.lang=lang; document.documentEleme
   $$('[data-i18n]').forEach(el=>{ el.textContent=t(map[el.dataset.i18n]||el.dataset.i18n); });
   $$('[data-i18n-aria]').forEach(el=>{ el.setAttribute('aria-label',t(map[el.dataset.i18nAria]||el.dataset.i18nAria)); });
   const b=$('#langBtn'); if(b) b.textContent = lang==='ar' ? 'EN' : 'عربي'; }
-function applyOffline(){ const b=$('#offlineBanner'); if(b){ b.hidden=navigator.onLine; const sp=b.querySelector('span'); if(sp) sp.textContent=t('offline'); } }
-addEventListener('online',applyOffline); addEventListener('offline',applyOffline);
+/* شريط عدم الاتصال: لا يظهر عند التحميل الأولي قبل أول استجابة ناجحة،
+   ويُغلق بنعومة، وعند عودة الاتصال يُخفى مع إعادة محاولة المسودات. */
+let offlineReady=false, offlineDismissed=false, offlineTimer=null;
+function applyOffline(){
+  const b=$('#offlineBanner'); if(!b) return;
+  const sp=b.querySelector('span'); if(sp) sp.textContent=t('offline');
+  if(!offlineReady){ b.hidden=true; return; }
+  if(navigator.onLine){ offlineDismissed=false;
+    if(!b.hidden){ b.classList.add('leaving');
+      setTimeout(()=>{ b.hidden=true; b.classList.remove('leaving'); },260); }
+    return; }
+  if(offlineDismissed){ b.hidden=true; return; }
+  b.classList.remove('leaving'); b.hidden=false;
+}
+addEventListener('offline',()=>{ clearTimeout(offlineTimer);
+  offlineTimer=setTimeout(applyOffline,600); });
+addEventListener('online',()=>{ clearTimeout(offlineTimer);
+  const wasVisible=!$('#offlineBanner')?.hidden;
+  applyOffline();
+  if(wasVisible||offlineReady) toast(t('onlineBack'));
+  retryDrafts(); refreshUnread(); });
 
 
 /* ================= أيقونات SVG خطية موحّدة ================= */
@@ -117,7 +136,11 @@ shield:'<path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 1
   eye:'<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
   eyeOff:'<path d="M3 3l18 18"/><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c6 0 9.5 6 9.5 6a17.6 17.6 0 0 1-3.2 3.7M6.6 6.9A16.9 16.9 0 0 0 2.5 12S6 18 12 18c1.2 0 2.3-.2 3.3-.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
   mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/>',
-  plus:'<path d="M12 5v14M5 12h14"/>'
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  qr:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/>',
+  download:'<path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/>',
+  eraser:'<path d="m7 20-3.5-3.5a2 2 0 0 1 0-2.8L13 4.2a2 2 0 0 1 2.8 0l4 4a2 2 0 0 1 0 2.8L13 17.8"/><path d="M7 20h13M9.5 11.5l5 5"/>',
+  trash:'<path d="M4 7h16M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2M6 7l1 13h10l1-13M10 11v6M14 11v6"/>'
 };
 const icon=(name,cls='')=>`<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name]||ICON_PATHS.package}</svg>`;
 const CAT_ICONS={phones:'phone',bags:'wallet',documents:'file',keys:'key',jewelry:'gem',clothes:'shirt',animals:'paw',vehicles:'car',misc:'package'};
@@ -202,7 +225,7 @@ function paginate(boxId,items,renderItem,pageSize=8,wrapCls='rows-card'){
   let shown=Math.min(pageSize,items.length);
   const draw=()=>{
     box.innerHTML=items.length
-      ? `<div class="${wrapCls}">${items.slice(0,shown).map(renderItem).join('')}</div>`+
+      ? `<div class="${wrapCls}">${items.slice(0,shown).map(item=>renderItem(item)).join('')}</div>`+
         (shown<items.length?`<button type="button" class="btn ghost show-more-btn" data-more>${icon('list')} ${t('showMore')} (${items.length-shown})</button>`:'')
       : '';
     const btn=box.querySelector('[data-more]');
@@ -256,6 +279,13 @@ function matchScore(a,b){ // a,b بلاغان متقابلان lost/found
   return {total, parts};
 }
 async function findMatches(report, limit=6){
+  /* المطابقة على الخادم عبر RPC إن نُشرت الدالة، وإلا الحساب المحلي نفسه */
+  if(report.id){ try{
+    const {data,error}=await sb.rpc('find_report_matches',
+      {p_report_id:report.id,p_limit:limit});
+    if(!error&&Array.isArray(data))
+      return data.map(row=>({report:row.report,total:row.total,parts:row.parts}));
+  }catch(e){ console.warn('match rpc fallback',e); } }
   const opposite = report.type==='lost' ? 'found' : 'lost';
   const {data,error}=await sb.from('reports').select('*').eq('type',opposite).eq('status','active')
     .neq('user_id',report.user_id).order('created_at',{ascending:false}).limit(200);
@@ -286,6 +316,307 @@ function matchHtml(m){
       ${row(t('dateScore'),p.date,10)}${row(t('brandScore'),p.brand,10)}
       </div></div></div>`;
 }
+
+/* ================= مسودات دون إنترنت (IndexedDB — الصور كـ Blob) ================= */
+const DRAFT_DB='laqi-drafts';
+function draftDb(){ return new Promise((resolve,reject)=>{
+  const req=indexedDB.open(DRAFT_DB,1);
+  req.onupgradeneeded=()=>{ req.result.createObjectStore('drafts',{keyPath:'id'}); };
+  req.onsuccess=()=>resolve(req.result); req.onerror=()=>reject(req.error); }); }
+async function draftStore(mode,fn){ const db=await draftDb();
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction('drafts',mode), store=tx.objectStore('drafts');
+    const req=fn(store);
+    tx.oncomplete=()=>resolve(req?.result); tx.onerror=()=>reject(tx.error); }); }
+const saveDraftRecord=d=>draftStore('readwrite',s=>s.put(d));
+const deleteDraftRecord=id=>draftStore('readwrite',s=>s.delete(id));
+async function listDrafts(){ if(!user) return [];
+  try{ const all=await draftStore('readonly',s=>s.getAll())||[];
+    return all.filter(d=>d.user_id===user.id)
+      .sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  }catch(e){ console.warn('drafts',e); return []; } }
+async function saveDraft(payload,files){
+  const draft={id:crypto.randomUUID(),user_id:user.id,
+    client_ref:crypto.randomUUID(),payload,
+    photos:(files||[]).map(f=>({name:f.name,type:f.type,blob:f})),
+    created_at:new Date().toISOString(),attempts:0};
+  await saveDraftRecord(draft); return draft; }
+const publishingDrafts=new Set();
+async function publishDraft(draft){
+  if(publishingDrafts.has(draft.id)) return null;
+  publishingDrafts.add(draft.id);
+  try{
+    /* منع النشر المكرر: إن وصل البلاغ سابقًا (انقطع الرد بعد الحفظ) لا نكرّره */
+    const {data:existing}=await sb.from('reports').select('id')
+      .eq('user_id',user.id).eq('extra->>client_ref',draft.client_ref).maybeSingle();
+    if(existing){ await deleteDraftRecord(draft.id); return existing; }
+    const files=draft.photos.map(p=>new File([p.blob],p.name,{type:p.type}));
+    const images=files.length?await uploadImages(files,'report-images',5):[];
+    const payload={...draft.payload,user_id:user.id,images,
+      extra:{...(draft.payload.extra||{}),client_ref:draft.client_ref}};
+    const {data,error}=await sb.from('reports').insert(payload).select().single();
+    if(error) throw error;
+    await deleteDraftRecord(draft.id);
+    notifyMatches(data);
+    return data;
+  }finally{ publishingDrafts.delete(draft.id); } }
+async function retryDrafts(){
+  if(!user||!navigator.onLine||!sb) return;
+  const drafts=await listDrafts(); let published=0;
+  for(const d of drafts){ try{ if(await publishDraft(d)) published++; }
+    catch(e){ console.warn('draft retry',e); break; } }
+  if(published){ toast(t('draftPublished'));
+    if(location.hash.startsWith('#/profile')||location.hash.startsWith('#/account')) route(); } }
+
+/* ================= بطاقة مشاركة QR ================= */
+let qrLibPromise=null;
+function loadQrLib(){ if(window.qrcode) return Promise.resolve();
+  if(qrLibPromise) return qrLibPromise;
+  qrLibPromise=new Promise((resolve,reject)=>{
+    const sc=document.createElement('script');
+    sc.src='https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js';
+    sc.onload=()=>window.qrcode?resolve():reject(new Error('qr'));
+    sc.onerror=()=>{ qrLibPromise=null; reject(new Error('qr')); };
+    document.head.appendChild(sc); });
+  return qrLibPromise; }
+function reportPublicUrl(id){
+  const base=(cfg.SITE_URL||cfg.PUBLIC_URL||
+    (/^https?:$/.test(location.protocol)&&!/localhost|127\.0\.0\.1/.test(location.hostname)
+      ? location.origin+location.pathname : 'https://mohammadlap.github.io/LAQI/'));
+  return base.replace(/#.*$/,'')+'#/report/'+id; }
+function rr(ctx,x,y,w,h,r){ ctx.beginPath();
+  ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r);
+  ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
+function wrapCanvasText(ctx,text,maxWidth,maxLines){
+  const words=String(text||'').split(/\s+/).filter(Boolean), lines=[]; let line='';
+  for(const w of words){ const test=line?line+' '+w:w;
+    if(ctx.measureText(test).width>maxWidth&&line){ lines.push(line); line=w;
+      if(lines.length===maxLines) break; } else line=test; }
+  if(lines.length<maxLines&&line) lines.push(line);
+  if(lines.length===maxLines&&words.join(' ').length>lines.join(' ').length)
+    lines[maxLines-1]=lines[maxLines-1].replace(/\s*\S*$/,'')+'…';
+  return lines; }
+function loadCardImage(url){ return new Promise(resolve=>{
+  if(!url) return resolve(null);
+  const img=new Image(); img.crossOrigin='anonymous';
+  const to=setTimeout(()=>resolve(null),7000);
+  img.onload=()=>{ clearTimeout(to); resolve(img); };
+  img.onerror=()=>{ clearTimeout(to); resolve(null); };
+  img.src=url; }); }
+async function drawShareCard(r){
+  await loadQrLib();
+  const W=1080,H=1350,canvas=document.createElement('canvas');
+  canvas.width=W; canvas.height=H;
+  const ctx=canvas.getContext('2d');
+  const grad=ctx.createLinearGradient(0,0,W,H);
+  grad.addColorStop(0,'#0D4B43'); grad.addColorStop(.65,'#08322D'); grad.addColorStop(1,'#05221E');
+  ctx.fillStyle=grad; ctx.fillRect(0,0,W,H);
+  /* شبكة نقاط خفيفة بهوية صفحة الدخول */
+  ctx.strokeStyle='rgba(196,155,78,.18)'; ctx.lineWidth=2;
+  const pts=[[90,120],[300,60],[520,140],[760,70],[980,150],[120,1240],[420,1290],[820,1230],[1010,1100],[60,700],[1020,640]];
+  for(let i=0;i<pts.length-1;i++){ ctx.beginPath();
+    ctx.moveTo(pts[i][0],pts[i][1]); ctx.lineTo(pts[i+1][0],pts[i+1][1]); ctx.stroke(); }
+  pts.forEach((p,i)=>{ ctx.beginPath();
+    ctx.fillStyle=i%3?'rgba(213,234,229,.5)':'rgba(196,155,78,.75)';
+    ctx.arc(p[0],p[1],7,0,7); ctx.fill(); });
+  /* البطاقة البيضاء */
+  ctx.save(); ctx.shadowColor='rgba(0,0,0,.35)'; ctx.shadowBlur=48; ctx.shadowOffsetY=18;
+  rr(ctx,60,56,W-120,H-112,48); ctx.fillStyle='#FFFFFF'; ctx.fill(); ctx.restore();
+  const cx=W/2, rtl=lang==='ar';
+  ctx.textAlign='center'; ctx.direction=rtl?'rtl':'ltr';
+  /* الترويسة: شعار + حالة */
+  rr(ctx,cx-64,96,128,128,34);
+  const lg=ctx.createLinearGradient(cx-64,96,cx+64,224);
+  lg.addColorStop(0,'#166B60'); lg.addColorStop(1,'#08322D');
+  ctx.fillStyle=lg; ctx.fill();
+  ctx.strokeStyle='rgba(196,155,78,.8)'; ctx.lineWidth=3; ctx.stroke();
+  ctx.fillStyle='#FFFFFF';
+  ctx.beginPath(); ctx.arc(cx,148,30,Math.PI*.75,Math.PI*2.25);
+  ctx.lineTo(cx,196); ctx.closePath(); ctx.fill();
+  ctx.fillStyle='#0D4B43'; ctx.beginPath(); ctx.arc(cx,148,14,0,7); ctx.fill();
+  ctx.fillStyle='#C49B4E'; ctx.beginPath(); ctx.arc(cx,148,6,0,7); ctx.fill();
+  ctx.fillStyle='#08322D'; ctx.font='800 46px Cairo, Inter, sans-serif';
+  ctx.fillText(rtl?'لاقِي | LAQI':'LAQI | لاقِي',cx,282);
+  const lost=r.type==='lost';
+  ctx.font='800 34px Cairo, Inter, sans-serif';
+  const statusTxt=t(r.type), sw=ctx.measureText(statusTxt).width+72;
+  rr(ctx,cx-sw/2,306,sw,58,29);
+  ctx.fillStyle=lost?'#FEF2F2':'#ECFDF5'; ctx.fill();
+  ctx.strokeStyle=lost?'rgba(220,76,87,.4)':'rgba(13,148,104,.4)'; ctx.lineWidth=2; ctx.stroke();
+  ctx.fillStyle=lost?'#DC4C57':'#0D9468';
+  ctx.fillText(statusTxt,cx,346);
+  /* صورة الغرض أو بديل أيقوني */
+  const px=120,py=392,pw=W-240,ph=330;
+  ctx.save(); rr(ctx,px,py,pw,ph,34); ctx.clip();
+  const img=await loadCardImage(r.images&&r.images[0]);
+  if(img){ const scale=Math.max(pw/img.width,ph/img.height);
+    const dw=img.width*scale,dh=img.height*scale;
+    ctx.drawImage(img,px+(pw-dw)/2,py+(ph-dh)/2,dw,dh); }
+  else{ const pg=ctx.createLinearGradient(px,py,px+pw,py+ph);
+    pg.addColorStop(0,lost?'#FEF2F2':'#ECFDF5'); pg.addColorStop(1,'#EEF6F4');
+    ctx.fillStyle=pg; ctx.fillRect(px,py,pw,ph);
+    ctx.fillStyle=lost?'#DC4C57':'#0D9468';
+    ctx.beginPath(); ctx.arc(cx,py+128,54,Math.PI*.75,Math.PI*2.25);
+    ctx.lineTo(cx,py+216); ctx.closePath(); ctx.fill();
+    ctx.fillStyle='#FFFFFF'; ctx.beginPath(); ctx.arc(cx,py+128,25,0,7); ctx.fill();
+    ctx.fillStyle='#08322D'; ctx.font='800 40px Cairo, Inter, sans-serif';
+    ctx.fillText(catName(r.category_id),cx,py+282); }
+  ctx.restore();
+  ctx.strokeStyle='rgba(8,50,45,.10)'; ctx.lineWidth=2; rr(ctx,px,py,pw,ph,34); ctx.stroke();
+  /* العنوان والبيانات التقريبية فقط */
+  ctx.fillStyle='#112421'; ctx.font='800 54px Cairo, Inter, sans-serif';
+  const lines=wrapCanvasText(ctx,r.title,W-260,2);
+  lines.forEach((ln,i)=>ctx.fillText(ln,cx,792+i*68));
+  const place=[r.governorate,r.area_id?areaName(r.area_id):''].filter(Boolean).join(' · ');
+  const meta=[catName(r.category_id),place,fmtDate(r.event_date)].filter(Boolean).join('  •  ');
+  ctx.fillStyle='#6B7F7A'; ctx.font='700 34px Cairo, Inter, sans-serif';
+  ctx.fillText(meta,cx,792+lines.length*68+16);
+  /* رمز QR */
+  const qr=qrcode(0,'M'); qr.addData(reportPublicUrl(r.id),'Byte'); qr.make();
+  const count=qr.getModuleCount(), box=232, qx=cx-box/2, qy=982;
+  rr(ctx,qx-20,qy-20,box+40,box+40,28); ctx.fillStyle='#FFFFFF'; ctx.fill();
+  ctx.strokeStyle='rgba(196,155,78,.55)'; ctx.lineWidth=3; ctx.stroke();
+  const cell=box/count; ctx.fillStyle='#08322D';
+  for(let row=0;row<count;row++) for(let col=0;col<count;col++)
+    if(qr.isDark(row,col)) ctx.fillRect(qx+col*cell,qy+row*cell,Math.ceil(cell),Math.ceil(cell));
+  ctx.fillStyle='#33524C'; ctx.font='700 30px Cairo, Inter, sans-serif';
+  ctx.fillText(t('qrScan'),cx,qy+box+56);
+  return canvas; }
+async function openQrCard(r){
+  modal(`<h3 class="modal-title">${icon('qr')} ${t('qrCardTitle')}</h3>
+    <div class="qr-card-box"><span class="spinner"></span><p class="muted">${t('qrPreparing')}</p></div>`);
+  try{
+    const canvas=await drawShareCard(r);
+    const blob=await new Promise(res=>canvas.toBlob(res,'image/png'));
+    if(!blob) throw new Error('qr');
+    const url=URL.createObjectURL(blob), link=reportPublicUrl(r.id);
+    const shareText=`${t(r.type)}: ${r.title} — LAQI`;
+    modal(`<h3 class="modal-title">${icon('qr')} ${t('qrCardTitle')}</h3>
+      <div class="qr-card-box"><img class="qr-card-img" src="${url}" alt="">
+      <p class="muted small">${icon('shield')} ${t('qrPrivacy')}</p></div>
+      <div class="qr-card-actions">
+        <a class="btn primary" href="${url}" download="laqi-report-${r.id.slice(0,8)}.png">${icon('download')} ${t('qrDownload')}</a>
+        <button type="button" class="btn amber" id="qrShareBtn">${icon('share')} ${t('qrShare')}</button>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(shareText+' '+link)}">${icon('whatsapp')} ${t('whatsapp')}</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}">${icon('facebook')} ${t('facebook')}</a>
+      </div>`);
+    $('#qrShareBtn').addEventListener('click',async()=>{
+      const file=new File([blob],'laqi-report.png',{type:'image/png'});
+      try{
+        if(navigator.canShare&&navigator.canShare({files:[file]}))
+          await navigator.share({files:[file],title:r.title,text:shareText});
+        else if(window.Capacitor?.Plugins?.Share)
+          await window.Capacitor.Plugins.Share.share({title:r.title,text:shareText,url:link});
+        else if(navigator.share) await navigator.share({title:r.title,text:shareText,url:link});
+        else { await navigator.clipboard.writeText(link); toast(t('savedOk')); }
+      }catch(e){ if(e.name!=='AbortError') fail(e); } });
+  }catch(e){ console.warn('qr card',e); closeModal(); toast(t('qrFailed'),'error'); } }
+
+/* ================= طمس الصور الحساسة قبل الرفع ================= */
+function openBlurTool(entry,onDone){
+  modal(`<h3 class="modal-title">${icon('eraser')} ${t('blurTool')}</h3>
+    <p class="muted small">${t('blurHint')}</p>
+    <div class="blur-stage"><canvas id="blurCanvas"></canvas></div>
+    <div class="blur-tools">
+      <label class="blur-brush">${t('blurBrush')}
+        <input type="range" id="blurSize" min="14" max="110" value="56"></label>
+      <button type="button" class="btn ghost sm" id="blurUndoBtn">${icon('chev')} ${t('blurUndo')}</button>
+      <button type="button" class="btn ghost sm" id="blurResetBtn">${t('blurReset')}</button>
+    </div>
+    <div class="row gap wrap mt">
+      <button type="button" class="btn primary" id="blurApplyBtn">${icon('check')} ${t('blurApply')}</button>
+      <button type="button" class="btn ghost" onclick="closeModal()">${t('cancel')}</button>
+    </div>`);
+  const canvas=$('#blurCanvas'), ctx=canvas.getContext('2d');
+  const img=new Image(); let original=null; const undoStack=[];
+  img.onload=()=>{
+    const scale=Math.min(1,1000/Math.max(img.width,img.height));
+    canvas.width=Math.round(img.width*scale); canvas.height=Math.round(img.height*scale);
+    ctx.drawImage(img,0,0,canvas.width,canvas.height);
+    original=canvas.toDataURL('image/png');
+  };
+  img.onerror=()=>{ closeModal(); toast(t('blurFailed'),'error'); };
+  img.src=entry.url;
+  const stamp=(x,y,radius)=>{
+    const size=radius*2, tmp=document.createElement('canvas');
+    tmp.width=tmp.height=4;
+    const tctx=tmp.getContext('2d');
+    tctx.drawImage(canvas,x-radius,y-radius,size,size,0,0,4,4);
+    ctx.save(); ctx.beginPath(); ctx.arc(x,y,radius,0,7); ctx.clip();
+    ctx.imageSmoothingEnabled=false;
+    ctx.drawImage(tmp,x-radius,y-radius,size,size);
+    ctx.restore(); ctx.imageSmoothingEnabled=true; };
+  let drawing=false,last=null;
+  const pos=e=>{ const rect=canvas.getBoundingClientRect();
+    return {x:(e.clientX-rect.left)*canvas.width/rect.width,
+            y:(e.clientY-rect.top)*canvas.height/rect.height,
+            r:+$('#blurSize').value*canvas.width/rect.width/2}; };
+  canvas.addEventListener('pointerdown',e=>{ e.preventDefault();
+    try{ canvas.setPointerCapture(e.pointerId); }catch(err){} drawing=true;
+    if(original){ undoStack.push(canvas.toDataURL('image/png'));
+      if(undoStack.length>8) undoStack.shift(); }
+    const p=pos(e); last=p; stamp(p.x,p.y,p.r); });
+  canvas.addEventListener('pointermove',e=>{ if(!drawing) return;
+    const p=pos(e), steps=Math.max(1,Math.round(Math.hypot(p.x-last.x,p.y-last.y)/(p.r/2||1)));
+    for(let i=1;i<=steps;i++)
+      stamp(last.x+(p.x-last.x)*i/steps,last.y+(p.y-last.y)*i/steps,p.r);
+    last=p; });
+  const stop=()=>{ drawing=false; };
+  canvas.addEventListener('pointerup',stop); canvas.addEventListener('pointercancel',stop);
+  const restore=dataUrl=>{ const im=new Image();
+    im.onload=()=>ctx.drawImage(im,0,0,canvas.width,canvas.height); im.src=dataUrl; };
+  $('#blurUndoBtn').addEventListener('click',()=>{
+    const prev=undoStack.pop(); if(prev) restore(prev); });
+  $('#blurResetBtn').addEventListener('click',()=>{ if(original) restore(original); });
+  $('#blurApplyBtn').addEventListener('click',()=>{
+    canvas.toBlob(blob=>{ if(!blob){ toast(t('blurFailed'),'error'); return; }
+      const name=(entry.file.name||'photo').replace(/\.[^.]+$/,'')+'-blurred.jpg';
+      onDone(new File([blob],name,{type:'image/jpeg'}));
+      closeModal(); toast(t('blurDone')); },'image/jpeg',.92); }); }
+
+/* ================= راقب منطقتي ================= */
+async function renderWatchSection(box){
+  if(!box) return;
+  box.innerHTML=`<div class="row between section-head-row">
+      <h2 class="group-title">${icon('pin')} ${t('watchTitle')}</h2></div>
+    <p class="muted small">${t('watchSub')}</p><div id="watchBody">
+    <div class="home-rows-loading"><span class="spinner sm"></span></div></div>`;
+  const body=$('#watchBody',box);
+  const {data,error}=await sb.from('watch_subscriptions').select('*')
+    .eq('user_id',user.id).order('created_at',{ascending:false});
+  if(error){ body.innerHTML=`<div class="empty-state compact">
+    <p>${t('watchUnavailable')}</p></div>`; return; }
+  const subs=data||[];
+  const areaOpts=governorates().map(g=>`<optgroup label="${esc(g)}">${
+    areas.filter(a=>a.governorate===g).map(a=>
+      `<option value="${a.id}">${esc(lang==='ar'?a.name_ar:a.name_en)}</option>`).join('')}</optgroup>`).join('');
+  body.innerHTML=`
+    <form id="watchForm" class="watch-form">
+      <div class="field"><label>${t('area')}</label>
+        <select name="area_id"><option value="">${t('watchAnyArea')}</option>${areaOpts}</select></div>
+      <div class="field"><label>${t('category')}</label>
+        <select name="category_id"><option value="">${t('watchAnyCat')}</option>
+        ${categories.map(c=>`<option value="${c.id}">${esc(lang==='ar'?c.name_ar:c.name_en)}</option>`).join('')}</select></div>
+      <button class="btn primary sm" type="submit">${icon('plus')} ${t('watchAdd')}</button>
+    </form>
+    <div class="watch-list">${subs.length?subs.map(w=>`
+      <div class="watch-row">
+        <span class="watch-ic">${icon(w.area_id?'pin':'list')}</span>
+        <span class="grow"><strong>${esc(w.area_id?areaName(w.area_id):t('watchAnyArea'))}</strong>
+        <small class="muted">${esc(w.category_id?catName(w.category_id):t('watchAnyCat'))}</small></span>
+        <button type="button" class="btn ghost sm danger-text" data-watch-del="${w.id}">${icon('trash')} ${t('del')}</button>
+      </div>`).join(''):`<p class="muted small">${t('watchEmpty')}</p>`}</div>`;
+  $('#watchForm',body).addEventListener('submit',async e=>{
+    e.preventDefault(); const fd=new FormData(e.target);
+    const area_id=fd.get('area_id')||null, category_id=fd.get('category_id')||null;
+    if(!area_id&&!category_id){ toast(t('watchNeedPick'),'error'); return; }
+    const {error:err}=await sb.from('watch_subscriptions')
+      .insert({user_id:user.id,area_id,category_id});
+    if(err){ toast(err.code==='23505'?t('watchExists'):t('watchUnavailable'),'error'); return; }
+    toast(t('watchAdded')); renderWatchSection(box); });
+  $$('[data-watch-del]',body).forEach(b=>b.addEventListener('click',async()=>{
+    const {error:err}=await sb.from('watch_subscriptions').delete().eq('id',b.dataset.watchDel);
+    if(err) return fail(err); toast(t('watchRemoved')); renderWatchSection(box); })); }
 
 /* ================= الصفحات: الرئيسية والبحث ================= */
 /* وقت نسبي خفيف لبطاقات الرئيسية */
@@ -418,7 +749,7 @@ async function pageHome(){
     if(state.cat) q=q.eq('category_id',state.cat);
     const {data,error}=await q;
     if(error){ rowsEl.innerHTML=emptyState(t('error')); return; }
-    if(data&&data.length){ rowsEl.innerHTML=data.map(homeReportRow).join(''); return; }
+    if(data&&data.length){ rowsEl.innerHTML=data.map(r=>homeReportRow(r)).join(''); return; }
     rowsEl.innerHTML=(state.type==='all'&&!state.cat)
       ? `<div class="empty-state home-empty"><div class="empty-icon">${icon('inbox')}</div>
            <h3>${t('emptyHomeTitle')}</h3><p>${t('emptyHomeSub')}</p>
@@ -625,6 +956,7 @@ async function pageReport(id){
       ${r.status==='active'?`<button class="btn amber" id="recoverBtn">${icon('hand')} ${t('requestRecovery')}</button>`:''}
       <button class="btn ghost" id="favBtn">${icon('star')} ${saved?t('unfav'):t('fav')}</button>`:''}
       <button class="btn ghost" id="shareBtn">${icon('share')} ${t('share')}</button>
+      <button class="btn ghost" id="qrCardBtn">${icon('qr')} ${t('qrCard')}</button>
       ${user&&!mine?`<button class="btn ghost danger-text" id="flagBtn">${icon('flag')} ${t('flag')}</button>`:''}
       ${mine?`<a class="btn ghost" href="#/edit/${r.id}">${icon('edit')} ${t('edit')}</a>
       ${r.status==='active'?`<button class="btn ghost" id="closeBtn">${t('close')}</button>
@@ -653,6 +985,7 @@ async function pageReport(id){
     }catch(e){ if(e.name!=='AbortError') fail(e); }
   });
   const on=(id,fn)=>{const el=$(id); if(el) el.addEventListener('click',()=>fn().catch(fail));};
+  on('#qrCardBtn',async()=>openQrCard(r));
   on('#favBtn',async()=>{
     if(savedIds.has(r.id)){ await sb.from('saved_reports').delete().eq('user_id',user.id).eq('report_id',r.id); savedIds.delete(r.id); }
     else { const {error}=await sb.from('saved_reports').insert({user_id:user.id,report_id:r.id}); if(error)throw error; savedIds.add(r.id); }
@@ -759,17 +1092,38 @@ async function pageReportForm(params, editId){
         <div class="field"><label>${t('verifyQ')}</label><textarea name="verification_questions" rows="2">${esc(r?.verification_questions||'')}</textarea></div>
       </section>
       <div class="form-submit-bar">
+        ${r?'':`<button class="btn ghost lg pill-btn" type="button" id="saveDraftBtn">${icon('file')} ${t('saveDraft')}</button>`}
         <button class="btn primary lg block pill-btn" type="submit" id="reportSubmitBtn">
           <span class="btn-label">${r?t('save'):t('submit')}</span></button>
       </div>
     </form></section>`;
+  /* صور مختارة محليًا: قابلة للطمس/الإزالة قبل أي رفع */
+  const selectedPhotos=[];
+  const maxNew=5-(r?.images?.length||0);
+  function renderPhotoPreviews(){
+    const box=$('#photoPreviews');
+    box.innerHTML=selectedPhotos.map((ph,i)=>`
+      <span class="photo-thumb-wrap">
+        <span class="photo-thumb"><img src="${ph.url}" alt=""></span>
+        <span class="photo-thumb-actions">
+          <button type="button" class="photo-act" data-blur="${i}">${icon('eraser')} ${t('blurTool')}</button>
+          <button type="button" class="photo-act danger" data-remove-photo="${i}" aria-label="${t('del')}">${icon('trash')}</button>
+        </span></span>`).join('');
+    $$('[data-blur]',box).forEach(b=>b.addEventListener('click',()=>{
+      const entry=selectedPhotos[+b.dataset.blur];
+      openBlurTool(entry,newFile=>{ URL.revokeObjectURL(entry.url);
+        entry.file=newFile; entry.url=URL.createObjectURL(newFile);
+        renderPhotoPreviews(); }); }));
+    $$('[data-remove-photo]',box).forEach(b=>b.addEventListener('click',()=>{
+      const [gone]=selectedPhotos.splice(+b.dataset.removePhoto,1);
+      if(gone) URL.revokeObjectURL(gone.url); renderPhotoPreviews(); }));
+  }
   $('#photosInput').addEventListener('change',e=>{
-    const box=$('#photoPreviews'); box.innerHTML='';
-    [...e.target.files].slice(0,5).forEach(f=>{
+    [...e.target.files].forEach(f=>{
       if(!f.type.startsWith('image/')) return;
-      const url=URL.createObjectURL(f);
-      box.insertAdjacentHTML('beforeend',`<span class="photo-thumb"><img src="${url}" alt=""></span>`);
-    });
+      if(selectedPhotos.length>=maxNew){ toast(t('maxPhotos'),'error'); return; }
+      selectedPhotos.push({file:f,url:URL.createObjectURL(f)}); });
+    e.target.value=''; renderPhotoPreviews();
   });
   const govSel=$('#govSel'), areaSel=$('#areaSel');
   const fillAreas=()=>{ areaSel.innerHTML=`<option value="">—</option>`+areas.filter(a=>a.governorate===govSel.value)
@@ -791,33 +1145,55 @@ async function pageReportForm(params, editId){
     },fail);
     $('#geoBtnSlot').appendChild(geoBtn);
   }
-  $('#reportForm').addEventListener('submit',async e=>{
-    e.preventDefault(); const fd=new FormData(e.target); const btn=e.target.querySelector('[type=submit]');
+  const buildPayload=fd=>({user_id:user.id,type:fd.get('type'),title:fd.get('title').trim(),
+    category_id:fd.get('category_id'),description:fd.get('description').trim(),
+    color:fd.get('color')||null,brand:fd.get('brand')||null,event_date:fd.get('event_date'),
+    governorate:fd.get('governorate'),area_id:fd.get('area_id')||null,
+    approx_lat:lat,approx_lng:lng,
+    extra:{note:fd.get('note')||''},verification_questions:fd.get('verification_questions')||null});
+  const validateForm=form=>{ const fd=new FormData(form);
     const missing=['title','category_id','description','event_date','governorate']
       .filter(k=>!String(fd.get(k)||'').trim());
     $$('#reportForm [name]').forEach(el=>el.classList.toggle('field-invalid',missing.includes(el.name)));
     if(missing.length){ toast(t('fillRequired'),'error');
-      e.target.querySelector(`[name="${missing[0]}"]`)?.focus(); return; }
+      form.querySelector(`[name="${missing[0]}"]`)?.focus(); return null; }
+    return fd; };
+  const draftBtn=$('#saveDraftBtn');
+  if(draftBtn) draftBtn.addEventListener('click',async()=>{
+    const fd=validateForm($('#reportForm')); if(!fd) return;
+    try{ await saveDraft(buildPayload(fd),selectedPhotos.map(ph=>ph.file));
+      toast(t('draftSaved')); location.hash='#/profile';
+    }catch(err){ fail(err); } });
+  $('#reportForm').addEventListener('submit',async e=>{
+    e.preventDefault(); const fd=validateForm(e.target); if(!fd) return;
+    const btn=e.target.querySelector('[type=submit]');
+    /* دون اتصال: احفظ مسودة محلية بدل فقدان البلاغ */
+    if(!r&&!navigator.onLine){
+      try{ await saveDraft(buildPayload(fd),selectedPhotos.map(ph=>ph.file));
+        toast(t('draftSaved')); location.hash='#/profile';
+      }catch(err){ fail(err); } return; }
     btn.disabled=true; btn.classList.add('is-loading');
     btn.innerHTML=`<span class="btn-spinner"></span><span>${r?t('saving'):t('publishing')}</span>`;
     try{
-      const files=fd.getAll('photos').filter(f=>f&&f.size>0);
+      const files=selectedPhotos.map(ph=>ph.file);
       if(files.length>5) throw new Error(t('maxPhotos'));
       let images=r?.images||[];
       if(files.length) images=[...images,...await uploadImages(files,'report-images',5-images.length)].slice(0,5);
-      const payload={user_id:user.id,type:fd.get('type'),title:fd.get('title').trim(),
-        category_id:fd.get('category_id'),description:fd.get('description').trim(),
-        color:fd.get('color')||null,brand:fd.get('brand')||null,event_date:fd.get('event_date'),
-        governorate:fd.get('governorate'),area_id:fd.get('area_id')||null,
-        approx_lat:lat,approx_lng:lng,images,
-        extra:{note:fd.get('note')||''},verification_questions:fd.get('verification_questions')||null};
+      const payload={...buildPayload(fd),images};
       let saved;
       if(r){ const {data,error}=await sb.from('reports').update(payload).eq('id',r.id).select().single();
         if(error)throw error; saved=data; }
       else{ const {data,error}=await sb.from('reports').insert(payload).select().single();
         if(error)throw error; saved=data; notifyMatches(saved); }
       toast(t('savedOk')); location.hash='#/report/'+saved.id;
-    }catch(err){ fail(err); btn.disabled=false; btn.classList.remove('is-loading');
+    }catch(err){
+      /* فشل شبكة أثناء نشر بلاغ جديد: مسودة محلية لا فقدان بيانات */
+      const netFail=!r&&(!navigator.onLine||
+        /failed to fetch|network|load failed|timeout/i.test(String(err?.message||'')));
+      if(netFail){ try{ await saveDraft(buildPayload(fd),selectedPhotos.map(ph=>ph.file));
+          toast(t('draftSaved')); location.hash='#/profile'; return;
+        }catch(e2){ console.warn('draft save',e2); } }
+      fail(err); btn.disabled=false; btn.classList.remove('is-loading');
       btn.innerHTML=`<span class="btn-label">${r?t('save'):t('submit')}</span>`; }
   });
 }
@@ -1262,10 +1638,19 @@ async function pageProfile(){
     ${(reqOut&&reqOut.length)?reqOut.map(q=>reqRow(q,false)).join(''):emptyState(t('empty'),'send')}
     </div>
 
+    <div id="draftsSection" hidden>
+    <div class="row between section-head-row"><h2 class="group-title">${icon('file')} ${t('drafts')}</h2>
+      <span class="results-count" id="draftsCount"></span></div>
+    <p class="muted small">${t('draftsSub')}</p>
+    <div id="draftsList"></div>
+    </div>
+
     <div id="myReportsSection">
     <div class="row between section-head-row"><h2 class="group-title">${t('myReports')}</h2><a class="btn primary sm" href="#/new">${icon('list')} ${t('newReport')}</a></div>
     <div id="myReportsList"></div>
     </div>
+
+    <div id="watchSection" class="card pad watch-card"></div>
 
     <div class="card pad session-card"><h3>${t('session')}</h3>
       <div class="row gap wrap">
@@ -1277,12 +1662,42 @@ async function pageProfile(){
   const groups=$$('.group-title',sec);
   const menuCards=$$('.menu-card',sec);
   const activateProfile=tabify($('.profile-hero',sec),[
-    {label:t('activity'),icon:'list',nodes:[groups[0],menuCards[0],$('#myReportsSection'),$('#requestsSection')]},
-    {label:t('tabAccount'),icon:'user',nodes:[groups[1],menuCards[1],$('.session-card',sec),$('#logoutBtn')]},
+    {label:t('activity'),icon:'list',nodes:[groups[0],menuCards[0],$('#draftsSection'),$('#myReportsSection'),$('#requestsSection')]},
+    {label:t('tabAccount'),icon:'user',nodes:[groups[1],menuCards[1],$('#watchSection'),$('.session-card',sec),$('#logoutBtn')]},
     {label:t('tabSupport'),icon:'headset',nodes:[groups[2],menuCards[2],$('#developerSection')]},
   ]);
   if(myReports.length) paginate('myReportsList',myReports,r=>homeReportRow(r),6,'rows-card');
   else $('#myReportsList').innerHTML=emptyState(t('emptyHomeTitle'),'inbox',`<a class="btn primary sm" href="#/new">${icon('plus')} ${t('newReport')}</a>`);
+  renderWatchSection($('#watchSection'));
+  (async()=>{ const drafts=await listDrafts();
+    const sec2=$('#draftsSection'); if(!sec2) return;
+    if(!drafts.length){ sec2.hidden=true; return; }
+    sec2.hidden=false; $('#draftsCount').textContent=drafts.length;
+    $('#draftsList').innerHTML=`<div class="rows-card">${drafts.map(d=>{
+      const thumb=d.photos&&d.photos[0]
+        ? `<img class="home-row-thumb" src="${URL.createObjectURL(d.photos[0].blob)}" alt="">`
+        : `<span class="home-row-ic ${d.payload.type}">${catIcon(d.payload.category_id)}</span>`;
+      return `<div class="draft-row">${thumb}
+        <span class="grow"><span class="home-row-top">${typeBadge(d.payload)}
+          <span class="home-row-time">${fmtRelative(d.created_at)}</span></span>
+          <span class="home-row-title">${esc(d.payload.title)}</span>
+          <small class="muted">${esc([d.payload.governorate,
+            d.payload.area_id?areaName(d.payload.area_id):''].filter(Boolean).join(' · '))}</small></span>
+        <span class="draft-actions">
+          <button type="button" class="btn primary sm" data-draft-publish="${d.id}">${icon('send')} ${t('draftPublish')}</button>
+          <button type="button" class="btn ghost sm danger-text" data-draft-del="${d.id}">${icon('trash')} ${t('del')}</button>
+        </span></div>`; }).join('')}</div>`;
+    $$('[data-draft-publish]').forEach(b=>b.addEventListener('click',async()=>{
+      b.disabled=true;
+      try{ const draft=drafts.find(x=>x.id===b.dataset.draftPublish);
+        const saved=await publishDraft(draft);
+        toast(t('draftPublished'));
+        if(saved) location.hash='#/report/'+saved.id; else pageProfile();
+      }catch(err){ console.warn(err); toast(t('draftFailed'),'error'); b.disabled=false; } }));
+    $$('[data-draft-del]').forEach(b=>b.addEventListener('click',async()=>{
+      if(!confirm(t('confirmDelete'))) return;
+      await deleteDraftRecord(b.dataset.draftDel); toast(t('deletedOk')); pageProfile(); }));
+  })();
   $$('[data-scroll]').forEach(b=>b.addEventListener('click',()=>{
     const id=b.dataset.scroll;
     if(id==='editProfileSection'){
@@ -1338,7 +1753,7 @@ async function pageNotifications(){
   if(!requireAuth()) return; loading();
   const {data}=await sb.from('notifications').select('*').eq('user_id',user.id)
     .order('created_at',{ascending:false}).limit(100);
-  const icons={match:'target',message:'chat',recovery_request:'hand',recovery_accepted:'check',recovery_rejected:'x',report_status:'bell',system:'info'};
+  const icons={match:'target',message:'chat',recovery_request:'hand',recovery_accepted:'check',recovery_rejected:'x',report_status:'bell',system:'info',watch:'pin'};
   $('#app').innerHTML=`<section class="container page narrow">
     ${pageHead('bell',t('notifications'),t('notificationsSub'),
       `<button class="btn ghost sm" id="readAll">${icon('check')} ${t('markAllRead')}</button>`)}
@@ -1957,6 +2372,12 @@ async function route(){
 }
 async function init(){
   applyTheme(); applyLang(); applyOffline();
+  const oc=$('#offlineClose'); if(oc) oc.addEventListener('click',()=>{
+    offlineDismissed=true; const b=$('#offlineBanner');
+    if(b){ b.classList.add('leaving');
+      setTimeout(()=>{ b.hidden=true; b.classList.remove('leaving'); },260); } });
+  /* إن لم تصل أي استجابة (انقطاع فعلي من البداية) أظهر الشريط بعد مهلة قصيرة */
+  setTimeout(()=>{ if(!offlineReady){ offlineReady=true; applyOffline(); } },4000);
   const tb=$('#themeBtn'); if(tb) tb.addEventListener('click',()=>{
     const cur=document.documentElement.dataset.theme==='dark'?'light':'dark';
     localStorage.setItem('laqi_theme',cur); applyTheme(); });
@@ -1970,6 +2391,7 @@ async function init(){
   const {data:{session}}=await sb.auth.getSession();
   user=session?.user||null;
   await loadRefs(); await loadMe(); await loadSaved(); await refreshUnread();
+  offlineReady=true; applyOffline(); retryDrafts();
   subscribeNotifications(); initPush();
   sb.auth.onAuthStateChange(async(event,session)=>{
     const prev=user?.id; user=session?.user||null;
